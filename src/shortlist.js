@@ -214,6 +214,49 @@ const OUTSIDE_WEIGHT = 0.75;
 /* outside Buncombe, by its name or address (for the Area filter) */
 export const isOutside = (r) => OUTSIDE.test(norm(`${r.name} ${r.address}`));
 
+/* Shorthand people type, spelled out before searching: "OT" was matching
+   every word with "ot" in it, and "Black Mtn" found Black hair care. */
+const SHORTHAND = [
+  [/\bot\b/g, "occupational therapy"], [/\bpt\b/g, "physical therapy"], [/\bslp\b/g, "speech therapy"],
+  [/\bmtn\b/g, "mountain"], [/\bavl\b/g, "asheville"], [/\bdv\b/g, "domestic violence"],
+  [/\bhendo\b/g, "hendersonville"], [/\bw ?ash(eville)?\b/g, "west asheville"],
+];
+export const expandShorthand = (text) => SHORTHAND.reduce((t, [re, w]) => t.replace(re, w), norm(text));
+
+/* slips common enough to fix outright, where the nearest directory word
+   would be the wrong one ("medicade" is one letter from "medicare") */
+const COMMON_SLIPS = {
+  medicade: "medicaid", medicaide: "medicaid", medicad: "medicaid", medicaids: "medicaid",
+  carseat: "car seat", carseats: "car seats", foodstamps: "food stamps", foodbank: "food bank",
+  daycares: "daycare", chilcare: "childcare", childcares: "childcare", lawer: "lawyer", lawers: "lawyers",
+  diapper: "diaper", diappers: "diapers", formla: "formula",
+};
+/* is w a subsequence of c (letters only left out, the commonest slip) */
+const leftOut = (w, c) => { let i = 0; for (const ch of c) if (ch === w[i]) i++; return i === w.length; };
+
+/* Spelling help: the number of single-letter slips (a missing, extra or
+   wrong letter, or two letters swapped) between two words, stopping once it
+   passes max */
+export function slips(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev2 = null, prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let low = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+      cur.push(v);
+      if (v < low) low = v;
+    }
+    if (low > max) return max + 1;
+    prev2 = prev;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
 /* SNIFF keys typed out, as in a pasted SNIFF: "VIII:12a" */
 const KEY_RE = /\b(I|II|III|IV|V|VI|VII|VIII|IX|X):(\d+a?)\b/g;
 
@@ -251,6 +294,13 @@ export function buildIndex(resources, needs) {
     }
   });
   const vocab = makeVocab(posting);
+  /* every whole word the directory uses, and how often, for spelling help */
+  const spelled = new Map();
+  for (const r of resources) {
+    for (const f of ["name", "tags", "detail", "address", "origSection"]) {
+      for (const w of norm(r[f]).split(" ")) if (w.length >= 3 && !/\d/.test(w)) spelled.set(w, (spelled.get(w) || 0) + 1);
+    }
+  }
   const keysOf = resources.map((r) => new Set(r.needs));
   /* A row filed under many needs (a diaper bank filed under domestic
      violence because Helpmate hands out its diapers) counts a little less
@@ -262,6 +312,10 @@ export function buildIndex(resources, needs) {
   });
   const spanish = resources.map((r) => /^[🟢🟡🟠]/u.test(r.spanish || ""));
   const notFirst = resources.map((r) => NOT_FIRST.test(r.detail || ""));
+  /* a program families cannot go to themselves (a diaper bank that only
+     supplies partner agencies) comes after the ones they can */
+  const INDIRECT = /(cannot get [^.]{0,40} directly|(gives?|supplies|distributes?)[^.]{0,60}through partner agencies|does not (give|serve|supply) [^.]{0,40}(families|the public) directly|supplies partner agencies)/i;
+  const indirect = resources.map((r) => INDIRECT.test(`${r.name || ""} ${r.detail || ""}`));
   /* a program the directory keeps only to say it closed ("CLOSED May 2022") */
   const closed = resources.map((r) => /\bclosed\b/i.test(r.name || ""));
   const outside = resources.map((r) => OUTSIDE.test(norm(`${r.name} ${r.address}`)));
@@ -290,8 +344,9 @@ export function buildIndex(resources, needs) {
   const always = resources.map((r, i) => i).filter((i) => ALWAYS_KEYS.some((k) => keysOf[i].has(k)));
   const where = resources.map((r) => " " + norm(r.address + " " + r.detail) + " ");
   /* every resource's score for a text, and what the text raised */
-  function scoreText(text) {
-    const flat = " " + norm(text) + " ";
+  function scoreText(raw) {
+    const text = expandShorthand(raw);
+    const flat = " " + text + " ";
     const places = PLACES.filter((p) => flat.includes(" " + p + " "));
     const placeWords = new Set(places.flatMap((p) => p.split(" ").map(stem)));
     /* a word that is part of a phrase meaning something else ("food" in
@@ -343,6 +398,7 @@ export function buildIndex(resources, needs) {
       if (!places.length && outside[i]) score[i] *= OUTSIDE_WEIGHT;
       /* still listed, so it can be found by name, but after the others */
       if (notFirst[i]) score[i] *= 0.4;
+      if (indirect[i]) score[i] *= 0.5;
       if (closed[i]) score[i] *= 0.1;
     }
     return { score, spotted, q, places };
@@ -390,9 +446,46 @@ export function buildIndex(resources, needs) {
     out.weight = (id) => {
       const i = idOf.get(id);
       if (i === undefined) return 1;
-      return (!places.length && outside[i] ? OUTSIDE_WEIGHT : 1) * (notFirst[i] ? 0.4 : 1) * (closed[i] ? 0.1 : 1);
+      return (!places.length && outside[i] ? OUTSIDE_WEIGHT : 1) * (notFirst[i] ? 0.4 : 1) * (indirect[i] ? 0.5 : 1) * (closed[i] ? 0.1 : 1);
     };
     return out;
+  };
+  /* A search with a misspelled word ("dipers", "medicade", "carseat"):
+     the same search with each word the directory does not know swapped for
+     the closest one it does, or "" when nothing needs changing. A known
+     word, a number or a short word is left as typed. */
+  search.suggest = (text) => {
+    const typed = expandShorthand(text).split(" ").filter(Boolean);
+    let changed = false;
+    const known = (w) => spelled.has(w) || spelled.has(w.replace(/s$/, "")) || spelled.has(w + "s") || vocab.has(stem(w))
+      || NEED_WORDS.some(([re]) => re.test(` ${w} `)) || SAME_AS.some(([re]) => re.test(` ${w} `))
+      || SPANISH_TEXT.test(` ${w} `) || PLACES.some((p) => p.split(" ").includes(w));
+    const out = typed.map((w) => {
+      if (COMMON_SLIPS[w]) { changed = true; return COMMON_SLIPS[w]; }
+      if (w.length < 4 || /\d/.test(w) || STOP.has(w) || known(w)) return w;
+      /* two words run together: "carseat", "daycare" */
+      for (let i = 3; i <= w.length - 3; i++) {
+        const a = w.slice(0, i), b = w.slice(i);
+        if (spelled.has(a) && (spelled.has(b) || spelled.has(b + "s"))) { changed = true; return `${a} ${b}`; }
+      }
+      const max = w.length <= 5 ? 1 : 2;
+      /* fewest slips, then a word the typed one is inside (a letter left
+         out), then the same first letter, then the commoner word */
+      const rank = (c, d, n) => [d, leftOut(w, c) ? 0 : 1, c[0] === w[0] ? 0 : 1, -n];
+      const better = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] < b[i]; return false; };
+      let best = "", bestKey = null;
+      for (const [cand, n] of spelled) {
+        if (n < 2 || Math.abs(cand.length - w.length) > max) continue;
+        const d = slips(w, cand, max);
+        if (d > max) continue;
+        const key = rank(cand, d, n);
+        if (!bestKey || better(key, bestKey)) { best = cand; bestKey = key; }
+      }
+      if (!best) return w;
+      changed = true;
+      return best;
+    });
+    return changed ? out.join(" ") : "";
   };
   return search;
 }

@@ -15,7 +15,7 @@ export const GO_TO = ["wnc-free-food-map", "nc-211", "manna-food-helpline", "cod
  * tiles. The crisis lines are one tap away in the header on every screen.
  */
 export default function Home({ date, today, resById, foodToday, weekEvents, eventsLoading, planCount, onGo, countOf,
-  go, openPage, onEvent, mine, openCollection }) {
+  go, openPage, onEvent, mine, openCollection, showGuide, onGuideDone, bigText, setBigText }) {
   const map = resById.get("wnc-free-food-map");
   const mapUrl = map && map.web ? "https://" + map.web.replace(/^https?:\/\//, "") : "";
   /* what starts this week, the team's own picks before calendar listings;
@@ -36,6 +36,22 @@ export default function Home({ date, today, resById, foodToday, weekEvents, even
         <p className="home-date">{date.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}</p>
         <h2>Find help for a family</h2>
       </div>
+
+      {showGuide && (
+        <section className="guide" aria-label="How this works">
+          <h2>How this works</h2>
+          <ol>
+            <li><strong>Pick what the family needs</strong> from the colored boxes below, or type a word in the search box. Spelling does not have to be perfect.</li>
+            <li><strong>Tap a phone number to call.</strong> Tap <em>Details</em> on a program for its address, hours and Directions.</li>
+            <li><strong>Tap Send to a family</strong> to text or email them the phone, address and hours.</li>
+          </ol>
+          <p className="guide-note">The red <strong>Crisis lines</strong> button is at the top of every screen. Back and Home are under the search box.</p>
+          <div className="row-btns">
+            <button className="btn primary" onClick={onGuideDone}>Got it</button>
+            <button className="btn" onClick={() => setBigText(!bigText)}>{bigText ? "Normal text size" : "Make the text bigger"}</button>
+          </div>
+        </section>
+      )}
 
       <div className="quick">
         {tiles.map((t) => {

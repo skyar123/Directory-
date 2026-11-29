@@ -18,9 +18,21 @@ export const MORE_GROUPS = [
 ];
 export const MORE_TITLE = Object.fromEntries(MORE_GROUPS.flatMap(([, items]) => items.map(([id, t]) => [id, t])));
 
-export default function MoreView({ go }) {
+export default function MoreView({ go, bigText, setBigText, showGuide }) {
   return (
     <section className="pane more">
+      <div className="more-group">
+        <h2>Display</h2>
+        <div className="more-list">
+          <button className="more-link" onClick={() => setBigText(!bigText)} aria-pressed={bigText ? "true" : "false"}>
+            <strong>Larger text: {bigText ? "On" : "Off"}</strong>
+            <span>{bigText ? "Tap to go back to the normal size" : "Tap to make everything bigger and easier to read"}. Remembered on this device.</span>
+          </button>
+          <button className="more-link" onClick={showGuide}>
+            <strong>How this works</strong><span>Show the three-step guide on Home again</span>
+          </button>
+        </div>
+      </div>
       {MORE_GROUPS.map(([g, items]) => (
         <div key={g} className="more-group">
           <h2>{g}</h2>

@@ -122,6 +122,21 @@ the program and the call button; tap it for the rest. Each program has its own p
 Saved list, and Find also lists the last eight opened (both in this browser only).
 `docs/usability-test.md` is a short script for testing all this with the team.
 
+**For teammates who are less comfortable with technology** (29 Nov 2026,
+`docs/ease-of-use-plan.md`). A need tile on Home opens a plain page for that
+need (`#/n/<SNIFF key>`), not the SNIFF reference list. Search fixes spelling
+("dipers" shows diapers, with a link to search the word as typed), spells out
+OT, PT, SLP, Mtn, AVL and DV, and matches one- and two-letter words only as
+whole words; the no-results message lists what to try. Cards say "Checked Aug
+2026", drop the workbook's section codes, and their one-line summary skips web
+addresses, phone numbers and fragments. A listing has a call button for each
+number, Directions for a street address, and **Send to a family** (the phone's
+share menu, or a copy on a computer); Edit and Mark checked sit under **Staff
+tools**. The phone's Back button closes the crisis panel. More has a **Larger
+text** switch, and Home shows a three-step "How this works" card until it is
+dismissed (both remembered on that device only). Today lists events starting
+this week first and folds older sign-up windows under "Still open".
+
 **The Find tab opens on the need.** Before anything is typed, it shows the
 crisis lines (911, then 988, Helpmate, Our VOICE, 211 and Code Purple's
 recorded message) and a short list of needs: food today, diapers, a safe place

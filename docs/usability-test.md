@@ -22,6 +22,12 @@ own phones, and fix wherever they get stuck. About 20 minutes each.
 5. A mother needs diapers and has no ID. Find a place, then go back to the list
    you were looking at.
 
+6. A family needs a dentist that takes Medicaid. Type "dentest" (misspelled on
+   purpose) and find one.
+7. Send a family the phone number and address of a food pantry, as a text.
+8. Make the text on the screen bigger, then put it back.
+9. Open the crisis lines, then close them with the phone's own Back button.
+
 ## After five people
 
 List the places two or more people got stuck. Those are the next fixes. Tasks

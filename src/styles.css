@@ -999,7 +999,7 @@ ul.plan-list { padding-left: 0; list-style: none; }
   .tabs { display: none; }
   .top { padding-bottom: 10px; }
   .bottom-nav {
-    display: grid; grid-template-columns: repeat(5, 1fr);
+    display: grid; grid-template-columns: repeat(4, 1fr);
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
     background: rgba(255, 255, 255, .97); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     border-top: 1px solid var(--line);
@@ -1229,3 +1229,32 @@ ul.plan-list { padding-left: 0; list-style: none; }
   background: #fff; color: var(--accent); border-radius: 999px; padding: 6px 12px; font-weight: 650; font-size: 14px;
   cursor: pointer; min-height: 36px; }
 .crumb-back:hover, .crumb-home:hover { border-color: var(--accent); background: var(--accent-tint); }
+
+/* ease of use, 29 Nov 2026 */
+.spell-fix { margin: 4px 0 2px; padding: 10px 12px; border-radius: 10px; background: var(--accent-tint); color: var(--ink); font-size: 15px; }
+.no-results { text-align: left; }
+.no-results ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.need-more { margin-top: 18px; }
+.no-results { color: var(--ink-2); }
+.no-results a { color: var(--accent-ink); font-weight: 600; }
+.card-caret { display: inline-flex; align-items: center; height: 28px; width: auto; gap: 4px; padding: 0 10px; font-size: 13px; font-weight: 600; color: var(--accent-ink); white-space: nowrap; }
+.call-txt { display: inline-flex; flex-direction: column; line-height: 1.2; text-align: left; }
+.call-txt small { font-size: 12px; font-weight: 500; opacity: .85; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+.btn.primary:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
+.staff-tools { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.staff-tools summary { cursor: pointer; font-size: 13.5px; color: var(--ink-3); padding: 6px 0; }
+.staff-tools[open] summary { color: var(--ink-2); }
+.crisis-list a { grid-template-columns: 1fr; }
+.crisis-list em { grid-column: 1; grid-row: auto; align-self: start; margin-top: 4px; font-size: 16px; }
+.today .badge.sp { white-space: normal; text-align: left; }
+.still-open { margin: 14px 0 10px; }
+.still-open summary { cursor: pointer; font-weight: 600; color: var(--accent-ink); padding: 10px 0; }
+.still-open .cards { margin-top: 6px; }
+.wnc.big-text { zoom: 1.18; }
+.guide { background: var(--surface); border: 1px solid #C5DDE5; border-left: 4px solid var(--accent); border-radius: 14px; padding: 16px 18px; margin: 4px 0 18px; }
+.guide h2 { margin: 0 0 8px; font-size: 19px; }
+.guide ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: 15.5px; line-height: 1.45; color: var(--ink); }
+.guide-note { margin: 10px 0 0; font-size: 14.5px; color: var(--ink-2); }
+.guide .row-btns { margin-top: 12px; }
+@media print { .staff-tools, .guide, .still-open summary { display: none; } }

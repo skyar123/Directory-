@@ -5,9 +5,9 @@ import {
 } from "./data.js";
 import { useStore } from "./storage.js";
 import { searchResources } from "./search.js";
-import { buildIndex, queryStems, norm as fold } from "./shortlist.js";
+import { buildIndex, queryStems, norm as fold, isOutside } from "./shortlist.js";
 import { arrange, soon, localToday, AGE_FILTERS, forAge } from "./events.js";
-import { Chip } from "./components/bits.jsx";
+import { Chip, monthYear } from "./components/bits.jsx";
 import Icon, { Logo } from "./components/Icon.jsx";
 import ResourceCard from "./components/ResourceCard.jsx";
 import CraRow from "./components/CraRow.jsx";
@@ -16,7 +16,7 @@ import AskPanel from "./components/AskPanel.jsx";
 import EventMonth from "./components/EventMonth.jsx";
 import CalendarNotes from "./components/CalendarNotes.jsx";
 import PlanView from "./components/PlanView.jsx";
-import NeedStart from "./components/NeedStart.jsx";
+import NeedStart, { NEED_ROUTES } from "./components/NeedStart.jsx";
 import FilterSheet from "./components/FilterSheet.jsx";
 import CrisisSheet from "./components/CrisisSheet.jsx";
 import Home from "./components/Home.jsx";
@@ -35,7 +35,7 @@ const TOP = [
 ];
 /* where each other view lives, for the highlighted tab and the back link */
 const PARENT = {
-  resource: "find", ask: "find", collection: "find", food: "today", events: "today",
+  resource: "find", ask: "find", collection: "find", need: "find", food: "today", events: "today",
   sniff: "more", assessment: "more", changed: "more", gaps: "more", people: "more", data: "more",
 };
 const TITLE = { ...MORE_TITLE, food: "Food by day", events: "All events", resource: "Program", ask: "Ask AI" };
@@ -44,15 +44,15 @@ const FACET_KEYS = FACETS.map(([k]) => k);
 
 /* The address bar holds where you are, so Back steps back through searches
    and a program or a search can be shared: #/find?q=food&f=free,today&sec=VIII,
-   #/r/<id>, #/today. */
+   #/r/<id>, #/n/<SNIFF key> (a need tile's page), #/today. */
 export function parseHash(hash) {
   const h = String(hash || "").replace(/^#\/?/, "");
   const [path, qs] = h.split("?");
   const p = new URLSearchParams(qs || "");
   const [v, id] = path.split("/");
-  const view = v === "r" ? "resource" : v === "c" ? "collection" : ALL_VIEWS.includes(v) ? v : "find";
+  const view = v === "r" ? "resource" : v === "c" ? "collection" : v === "n" ? "need" : ALL_VIEWS.includes(v) ? v : "find";
   return {
-    view, id: v === "r" || v === "c" ? decodeURIComponent(id || "") : "",
+    view, id: v === "r" || v === "c" || v === "n" ? decodeURIComponent(id || "") : "",
     q: p.get("q") || "", sec: p.get("sec") || "", gaps: p.get("gaps") === "1",
     f: (p.get("f") || "").split(",").filter((k) => FACET_KEYS.includes(k)),
   };
@@ -60,6 +60,7 @@ export function parseHash(hash) {
 export function buildHash({ view, id, q, sec, gaps, f }) {
   if (view === "resource") return "#/r/" + encodeURIComponent(id || "");
   if (view === "collection") return "#/c/" + encodeURIComponent(id || "");
+  if (view === "need") return "#/n/" + encodeURIComponent(id || "");
   if (view !== "find") return "#/" + view;
   const p = new URLSearchParams();
   if (q) p.set("q", q);
@@ -96,6 +97,23 @@ export default function App() {
   const [pageId, setPageId] = useState(start.id);
   const [filterOpen, setFilterOpen] = useState(false);
   const [crisisOpen, setCrisisOpen] = useState(false);
+  /* The crisis panel takes a step in the browser history, so a phone's Back
+     button closes it instead of leaving the page. */
+  const crisisStep = useRef(false);
+  const ignorePop = useRef(false);
+  const openCrisis = () => {
+    setCrisisOpen(true);
+    if (crisisStep.current) return;
+    crisisStep.current = true;
+    window.history.pushState({ ...(window.history.state || {}), sheet: 1 }, "", window.location.hash || "#/find");
+  };
+  const closeCrisis = () => {
+    setCrisisOpen(false);
+    if (!crisisStep.current) return;
+    crisisStep.current = false;
+    ignorePop.current = true;
+    window.history.back();
+  };
   /* result groups opened past their first few ("See all 23") */
   const [moreOf, setMoreOf] = useState([]);
   const [openId, setOpenId] = useState("");
@@ -119,6 +137,13 @@ export default function App() {
     window.scrollTo(0, 0);
   };
   const [toast, setToast] = useState("");
+  /* Per device, in this browser: larger text, and whether the "How this
+     works" card on Home has been dismissed. Nothing about a family. */
+  const local = (k, v) => { try { if (v === undefined) return window.localStorage.getItem(k); window.localStorage.setItem(k, v); } catch (e) { /* private window */ } return null; };
+  const [bigText, setBigTextState] = useState(() => local("wnc-big-text") === "1");
+  const setBigText = (on) => { setBigTextState(on); local("wnc-big-text", on ? "1" : "0"); };
+  const [guideDone, setGuideDoneState] = useState(() => local("wnc-guide-done") === "1");
+  const setGuideDone = (done) => { setGuideDoneState(done); local("wnc-guide-done", done ? "1" : "0"); };
   const tabsRef = useRef(null);
   /* the header's height, so the Back and Home bar can stay pinned under it */
   const topRef = useRef(null);
@@ -184,15 +209,24 @@ export default function App() {
   }, [resources, dayKey]); // eslint-disable-line react-hooks/exhaustive-deps
   /* the search and the gaps switch; the section and the Filter panel's
      choices come after, so each choice can say how many it would leave */
-  const searched = useMemo(() => {
-    const list = searchResources(resources, q, index.rank)
+  /* A misspelled search ("dipers") runs again with the spelling fixed when
+     that finds clearly more, and says so above the results. */
+  const [noFix, setNoFix] = useState("");
+  const { searched, qUsed } = useMemo(() => {
+    const run = (text) => searchResources(resources, text, index.rank)
       .filter((x) => !onlyGaps || !x.r.phone || !x.r.web || !x.r.verified);
+    let list = run(q), used = q;
+    const fix = q.trim() && noFix !== q ? index.suggest(q) : "";
+    if (fix) {
+      const fixed = run(fix);
+      if (fixed.length && (!list.length || (list.length < 10 && fixed.length >= 2 * list.length))) { list = fixed; used = fix; }
+    }
     list.sort((a, b) =>
       b.s - a.s
       || (b.r.startHere ? 1 : 0) - (a.r.startHere ? 1 : 0)
       || a.r.name.localeCompare(b.r.name));
-    return list.map((x) => x.r);
-  }, [resources, q, index, onlyGaps]);
+    return { searched: list.map((x) => x.r), qUsed: used };
+  }, [resources, q, index, onlyGaps, noFix]);
   const inSec = (r, sec) => !sec || r.sec === sec || (r.secs || []).includes(sec);
   const passes = (r, fs) => fs.every((k) => facts.get(r.id)?.[k]);
   const results = useMemo(() => searched.filter((r) => inSec(r, secFilter) && passes(r, facets)),
@@ -214,7 +248,7 @@ export default function App() {
      name, a phone number or a narrow search stays one list. */
   const groups = useMemo(() => {
     if (!q.trim() || secFilter || results.length <= 12) return null;
-    const keys = (index(q).needs || []).filter((k) => /^(I|II|III|IV|V|VI|VII|VIII|IX|X):/.test(k) && NEEDBY[k]);
+    const keys = (index(qUsed).needs || []).filter((k) => /^(I|II|III|IV|V|VI|VII|VIII|IX|X):/.test(k) && NEEDBY[k]);
     if (!keys.length) return null;
     const taken = new Set();
     const out = keys.map((k) => {
@@ -225,7 +259,7 @@ export default function App() {
     const rest = results.filter((r) => !taken.has(r.id));
     if (rest.length) out.push({ key: "other", label: "Other matches", items: rest });
     return out.length > 1 ? out : null;
-  }, [q, secFilter, results, index]);
+  }, [q, qUsed, secFilter, results, index]);
   useEffect(() => { setMoreOf([]); }, [q, secFilter, facets]);
 
   /* saved programs and recently opened ones, kept in this browser */
@@ -257,6 +291,14 @@ export default function App() {
   }, [view, pageId, q, secFilter, onlyGaps, facets.join()]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     const onPop = (e) => {
+      /* the step the crisis panel added: closing it, by its Close button or
+         the phone's Back button, changes nothing else */
+      if (ignorePop.current) { ignorePop.current = false; return; }
+      if (crisisStep.current) {
+        crisisStep.current = false;
+        setCrisisOpen(false);
+        if (buildHash(parseHash(window.location.hash)) === buildHash(lastRoute.current)) return;
+      }
       const r = parseHash(window.location.hash);
       if (buildHash(r) !== buildHash(lastRoute.current)) fromHistory.current = true;
       setView(r.view); setPageId(r.id); setQ(r.q); setSecFilter(r.sec); setOnlyGaps(r.gaps); setFacets(r.f);
@@ -268,7 +310,7 @@ export default function App() {
     return () => window.removeEventListener("popstate", onPop);
   }, []);
   /* go somewhere new, at the top of the page */
-  const go = (v) => { setView(v); setFilterOpen(false); window.scrollTo(0, 0); };
+  const go = (v) => { setView(v); setFilterOpen(false); setCrisisOpen(false); crisisStep.current = false; window.scrollTo(0, 0); };
   /* Home: the home screen, with the search and filters cleared, from anywhere */
   const goHome = () => {
     setQ(""); setFacets([]); setSecFilter(""); setOnlyGaps(false); setBrowseAll(false); setPageId(""); setOpenId("");
@@ -298,7 +340,7 @@ export default function App() {
       edits: { ...state.edits, [id]: { ...prev, verified: TODAY, verifiedBy: "SB" } },
       log: [{ t: new Date().toISOString(), id, key: "verified" }, ...(state.log || [])].slice(0, 400),
     });
-    say("Marked verified " + TODAY);
+    say("Marked checked today (" + TODAY + ")");
   };
 
   const craEntry = (id) => (state.cra || {})[id] || {};
@@ -334,7 +376,8 @@ export default function App() {
     if (go.food) {
       setView("today");
     } else if (go.need) {
-      showNeed(go.need);
+      /* a plain page for the need, under Home, not the SNIFF reference list */
+      setPageId(go.need); setView("need");
     } else if (go.q) {
       setQ(go.q); setSecFilter(""); setOnlyGaps(false); setView("find");
     }
@@ -510,6 +553,19 @@ export default function App() {
       starred={stars.includes(r.id)} onStar={() => toggleStar(r.id)} onPage={() => openPage(r.id)} />
   );
   const todayCount = useMemo(() => [...facts.values()].filter((f) => f.today).length, [facts]);
+  /* A need tile's page: the programs filed under that need, the ones marked
+     "Start here" first, then those with a number to call, then those in
+     Buncombe, then the ones most about this need (filed under fewer others). */
+  const [needToday, setNeedToday] = useState(false);
+  useEffect(() => { setNeedToday(false); }, [pageId]);
+  const needItems = useMemo(() => {
+    if (view !== "need" || !pageId) return [];
+    const rank = (r) => (r.startHere ? 0 : 4) + (r.phone ? 0 : 2) + (isOutside(r) ? 1 : 0);
+    return resources.filter((r) => r.needs.includes(pageId) && !/\bclosed\b/i.test(r.name))
+      .sort((a, b) => rank(a) - rank(b) || a.needs.length - b.needs.length || a.name.localeCompare(b.name));
+  }, [view, pageId, resources]);
+  const needShown = needToday ? needItems.filter((r) => facts.get(r.id)?.today) : needItems;
+  const needTile = NEED_ROUTES.find((n) => n.go.need === pageId);
   /* the next seven days of events, for Today */
   const weekEnd = (() => { const d = new Date(evToday + "T12:00:00"); d.setDate(d.getDate() + 6); return d.toISOString().slice(0, 10); })();
   const weekEvents = allEvents.filter((e) => e.date <= weekEnd && (e.end || e.date) >= evToday)
@@ -523,17 +579,17 @@ export default function App() {
   };
 
   return (
-    <div className="wnc" style={{ "--top-h": topH + "px" }}>
+    <div className={"wnc" + (bigText ? " big-text" : "")} style={{ "--top-h": topH + "px" }}>
       <header className="top" ref={topRef}>
         <div className="brand">
-          <button className="crisis-btn" onClick={() => setCrisisOpen(true)} aria-haspopup="dialog">Crisis lines</button>
+          <button className="crisis-btn" onClick={openCrisis} aria-haspopup="dialog">Crisis lines</button>
           <button className="home-link" onClick={goHome} aria-label="Home screen">
             <span className="mark"><Logo /></span>
           </button>
           <div>
             <h1><button className="home-link title-link" onClick={goHome}>WNC Family Resource Directory</button> <span className="internal-tag">Internal use only</span></h1>
             <p>
-              {resources.length} resources, in the order the SNIFF asks.{" "}
+              {resources.length} programs for families in Western North Carolina.{" "}
               {saving && <em>{saving}</em>}
             </p>
           </div>
@@ -592,6 +648,7 @@ export default function App() {
           <span aria-current="page">
             {view === "resource" ? (resById.get(pageId)?.name || "Program")
               : view === "collection" ? (COLLECTIONS[pageId]?.title || "Collection")
+              : view === "need" ? (NEED_ROUTES.find((n) => n.go.need === pageId)?.label || NEEDBY[pageId]?.label || "Programs")
               : view === "find" ? (q.trim() ? `Results for “${q.trim()}”` : "The whole directory")
               : TITLE[view] || TOP.find(([id]) => id === view)?.[1]}
           </span>
@@ -608,6 +665,7 @@ export default function App() {
               eventsLoading={!cal} planCount={plan.items.length} onGo={goNeed} countOf={tileCount} go={go}
               openPage={openPage} onEvent={(e) => { setEvQ(e.what); go("events"); }}
               openCollection={(id) => { setPageId(id); go("collection"); }}
+              showGuide={!guideDone} onGuideDone={() => setGuideDone(true)} bigText={bigText} setBigText={setBigText}
               mine={(<>
             {(!!stars.length || !!recent.length) && (
             <div className="mine">
@@ -660,6 +718,12 @@ export default function App() {
               Show all {resources.length} resources
             </button>
           ) : (<>
+          {qUsed !== q && (
+            <p className="spell-fix">
+              Showing results for <strong>{qUsed}</strong>.{" "}
+              <button className="linkish" onClick={() => setNoFix(q)}>Search for “{q.trim()}” instead</button>
+            </p>
+          )}
           <p className="count">{results.length} {results.length === 1 ? "result" : "results"}</p>
           {terms.length >= 4 && (
             <button className="ask-hint" onClick={() => openAsk(q)}>
@@ -687,11 +751,16 @@ export default function App() {
             <p className="count">Showing the first 260. Keep typing or add a filter to narrow it down.</p>
           )}
           {!results.length && (
-            <p className="empty">
-              Nothing matches{facets.length || secFilter || onlyGaps ? " with these filters" : ""}.
-              {(facets.length > 0 || secFilter || onlyGaps) && <> <button className="linkish" onClick={clearFilters}>Clear the filters</button></>}
-              {" "}Or <button className="linkish" onClick={() => openAsk(q)}>ask Ask AI</button>.
-            </p>
+            <div className="empty no-results">
+              <p><strong>Nothing matches “{q.trim()}”{facets.length || secFilter || onlyGaps ? " with these filters" : ""}.</strong> Things to try:</p>
+              <ul>
+                {(facets.length > 0 || secFilter || onlyGaps) && <li><button className="linkish" onClick={clearFilters}>Clear the filters</button></li>}
+                <li>Use one or two simple words, like “rent”, “diapers” or “dentist”.</li>
+                <li>Tap <button className="linkish" onClick={goHome}>Home</button> and pick what the family needs.</li>
+                <li><button className="linkish" onClick={() => openAsk(q)}>Ask AI</button> with the family's situation in your own words.</li>
+                <li>Call NC 211 (dial <a href="tel:211">211</a>): any need, any time.</li>
+              </ul>
+            </div>
           )}
           </>)}
           <FilterSheet open={filterOpen} onClose={() => setFilterOpen(false)} facets={facets} toggle={toggleFacet}
@@ -701,7 +770,7 @@ export default function App() {
       )}
 
       {view === "today" && (
-        <TodayView date={new Date()} openCount={todayCount}
+        <TodayView date={new Date()} today={evToday} openCount={todayCount}
           onOpenToday={() => { setQ(""); setSecFilter(""); setOnlyGaps(false); setFacets(["today"]); setBrowseAll(true); go("find"); }}
           onWeek={() => {
             const t = new Date().toLocaleDateString("en-US", { weekday: "long" });
@@ -716,7 +785,33 @@ export default function App() {
           )} />
       )}
 
-      {view === "more" && <MoreView go={go} />}
+      {view === "more" && <MoreView go={go} bigText={bigText} setBigText={setBigText}
+        showGuide={() => { setGuideDone(false); goHome(); }} />}
+
+      {view === "need" && (
+        <section className="pane need-page">
+          <h2 className="today-title">{needTile?.label || NEEDBY[pageId]?.label || "Programs"}</h2>
+          {needTile?.sub && <p className="lede">{needTile.sub}</p>}
+          <p className="handling">Hours and openings change. Call before you send a family.</p>
+          <div className="find-tools">
+            <Chip active={needToday} onClick={() => setNeedToday((v) => !v)}>Open today</Chip>
+          </div>
+          <p className="count">{needShown.length} {needShown.length === 1 ? "program" : "programs"}{needToday ? " open today" : ""}</p>
+          <div className="cards">{needShown.map(card)}</div>
+          {!needShown.length && (
+            <p className="empty">
+              {needToday ? "None of these list hours for today. " : "Nothing is listed for this yet. "}
+              {needToday && <button className="linkish" onClick={() => setNeedToday(false)}>Show them all</button>}
+              {" "}NC 211 (dial 211) can help with any need, any time.
+            </p>
+          )}
+          <p className="tiny need-more">
+            Not quite it?{" "}
+            <button className="linkish" onClick={() => { setQ(needTile?.label || NEEDBY[pageId]?.label || ""); setView("find"); window.scrollTo(0, 0); }}>Search the whole directory</button>
+            {" "}or <button className="linkish" onClick={() => openAsk(needTile?.label || "")}>ask Ask AI about the family's situation</button>.
+          </p>
+        </section>
+      )}
 
       {view === "collection" && COLLECTIONS[pageId] && (
         <section className="pane collection">
@@ -934,8 +1029,8 @@ export default function App() {
                     </div>
                     <div className="card-badges">
                       {s.lv
-                        ? <span className="badge ok">Verified {s.lv}</span>
-                        : <span className="badge muted">Not verified yet</span>}
+                        ? <span className="badge ok" title={"Checked " + s.lv}>Checked {monthYear(s.lv)}</span>
+                        : <span className="badge muted">Not checked yet</span>}
                       {s.goodToKnow && <span className="badge sp">{s.goodToKnow}</span>}
                     </div>
                   </article>
@@ -1214,7 +1309,7 @@ export default function App() {
         </section>
       )}
 
-      <CrisisSheet open={crisisOpen} onClose={() => setCrisisOpen(false)} resById={resById} />
+      <CrisisSheet open={crisisOpen} onClose={closeCrisis} resById={resById} />
       {toast && <div className="toast">{toast}</div>}
     </div>
   );
