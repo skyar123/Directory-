@@ -1,4 +1,5 @@
 import { norm } from "./data.js";
+import { expandShorthand } from "./shortlist.js";
 
 /* weighted so a name hit beats a tag hit beats a body hit; every term has to
    land somewhere or the resource drops out entirely */
@@ -9,10 +10,12 @@ export function score(r, terms) {
   let s = 0;
   for (const term of terms) {
     let hit = 0;
-    if (n.includes(term)) hit += 12;
-    if (t.includes(term)) hit += 5;
-    if (a.includes(term)) hit += 4;
-    if (d.includes(term)) hit += 2;
+    /* a one- or two-letter word only as a whole word, or "ot" is in "food" */
+    const has = term.length <= 2 ? (x) => (" " + x + " ").includes(" " + term + " ") : (x) => x.includes(term);
+    if (has(n)) hit += 12;
+    if (has(t)) hit += 5;
+    if (has(a)) hit += 4;
+    if (has(d)) hit += 2;
     if (!hit) return 0;
     s += hit;
   }
@@ -28,7 +31,7 @@ export function score(r, terms) {
    names ("ebl" for Eblen), phone numbers and websites are found as before.
    rank is the index's search.rank. */
 export function searchResources(resources, q, rank) {
-  const terms = norm(q).split(" ").filter(Boolean);
+  const terms = norm(expandShorthand(q)).split(" ").filter(Boolean);
   if (!terms.length) return resources.map((r) => ({ r, s: 1 }));
   const smart = rank(q);
   return resources

@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Nov 29 2026",
+     "what": "Easier for teammates who are less comfortable with technology",
+     "detail": "The colored need boxes on Home now open a simple page for that need, with the programs to call first at the top. Search forgives spelling (\"dipers\" shows diapers) and understands OT, PT, SLP, Mtn and AVL. Each phone number has its own call button, street addresses have a Directions button, and Send to a family opens the phone's own menu to text or email the phone, address and hours. Badges say \"Checked Aug 2026\" instead of codes. Edit and Mark checked moved under Staff tools. The phone's Back button closes the crisis panel. More has a Larger text switch, and Home shows a three-step How this works card until you tap Got it. Today shows what starts this week first.",
+     "source": "src/ (see docs/ease-of-use-plan.md)"
+    },
+    {
      "date": "Nov 28 2026",
      "what": "Two free markets and a kids' Christmas gift event",
      "detail": "On the Events tab: WAVL Really Really Free Market, Sat Nov 28, 1-4pm, 27 Balm Grove Ave (back pavilion), West Asheville; ROAR Really Really Free Market book, music and art swap, Sun Dec 13, 2-5pm, Mal's Bar, 121 S Main St, Marshall; Candler Church Mega Harvest Kids Christmas Event, Sun Dec 20, 10:30am, 1945 Smokey Park Hwy, Candler, where children 1 to 12 pick out their own gift.",

@@ -1,6 +1,7 @@
 import { telHref } from "../data.js";
 import { day, longDate, AGE_LABEL, STATUS_LABEL } from "../events.js";
 import Icon from "./Icon.jsx";
+import { monthYear } from "./bits.jsx";
 
 /* label, badge class and the card's edge colour for each kind */
 const KIND = {
@@ -49,8 +50,8 @@ export default function EventCard({ e, soon, resource, onOpen, inPlan, onPlan })
               {STATUS_LABEL[e.status]}{e.status !== "recheck" && e.checked ? ", " + e.checked : ""}
             </span>
           : e.lv
-            ? <span className="badge ok">Verified {e.lv}</span>
-            : <span className="badge muted">Not verified yet</span>}
+            ? <span className="badge ok" title={"Checked " + e.lv}>Checked {monthYear(e.lv)}</span>
+            : <span className="badge muted">Not checked yet</span>}
       </div>
 
       {e.note && <p className="callout">{e.note}</p>}

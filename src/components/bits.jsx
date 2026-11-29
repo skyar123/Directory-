@@ -8,10 +8,17 @@ export function Chip({ children, dot, onClick, active, title }) {
   );
 }
 
+/* "2026-08-01" as people say it: "Aug 2026" */
+export const monthYear = (iso) => {
+  const m = String(iso || "").match(/^(\d{4})-(\d{2})/);
+  if (!m) return String(iso || "");
+  return new Date(+m[1], +m[2] - 1, 1).toLocaleDateString("en-US", { month: "short", year: "numeric" });
+};
+
 export function VerifyBadge({ r }) {
-  if (r.verified) return <span className="badge ok">Verified {r.verified}</span>;
-  /* most rows are not verified yet, so this stays quiet; Verified is what stands out */
-  return <span className="badge muted">Not verified yet</span>;
+  if (r.verified) return <span className="badge ok" title={"Checked " + r.verified}>Checked {monthYear(r.verified)}</span>;
+  /* most rows are not checked yet, so this stays quiet; Checked is what stands out */
+  return <span className="badge muted">Not checked yet</span>;
 }
 
 export function MissingBits({ r }) {
