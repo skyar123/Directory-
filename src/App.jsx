@@ -143,6 +143,28 @@ export default function App() {
   const [bigText, setBigTextState] = useState(() => local("wnc-big-text") === "1");
   const setBigText = (on) => { setBigTextState(on); local("wnc-big-text", on ? "1" : "0"); };
   const [guideDone, setGuideDoneState] = useState(() => local("wnc-guide-done") === "1");
+  /* A tab left open on a phone keeps the version it first loaded, so a fix
+     can look missing for days. When the site has a newer version (its page
+     names a different script), say so, with a button to load it. Checked when
+     the tab comes back to the front, and every 15 minutes. */
+  const [newVersion, setNewVersion] = useState(false);
+  useEffect(() => {
+    if (typeof document === "undefined") return undefined;
+    const SCRIPT = /assets\/index-[\w-]+\.js/;
+    const mine = [...document.scripts].map((x) => x.src).find((src) => SCRIPT.test(src));
+    if (!mine) return undefined;
+    const check = async () => {
+      try {
+        const html = await (await fetch(window.location.pathname, { cache: "no-store" })).text();
+        const live = html.match(SCRIPT);
+        if (live && !mine.endsWith(live[0])) setNewVersion(true);
+      } catch (e) { /* offline: try again later */ }
+    };
+    const onShow = () => { if (document.visibilityState === "visible") check(); };
+    document.addEventListener("visibilitychange", onShow);
+    const timer = setInterval(check, 15 * 60 * 1000);
+    return () => { document.removeEventListener("visibilitychange", onShow); clearInterval(timer); };
+  }, []);
   const setGuideDone = (done) => { setGuideDoneState(done); local("wnc-guide-done", done ? "1" : "0"); };
   const tabsRef = useRef(null);
   /* the header's height, so the Back and Home bar can stay pinned under it */
@@ -654,6 +676,13 @@ export default function App() {
           </span>
           <button className="crumb-home" onClick={goHome}><Icon name="house" size={15} />Home</button>
         </nav>
+      )}
+
+      {newVersion && (
+        <div className="new-version" role="status">
+          <span>This app was updated.</span>
+          <button className="btn primary" onClick={() => window.location.reload()}>Load the new version</button>
+        </div>
       )}
 
       {!ready && <p className="loading">Opening your saved edits</p>}

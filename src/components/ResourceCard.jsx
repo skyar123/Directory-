@@ -164,7 +164,10 @@ export default function ResourceCard({ r, open, onToggle, onEdit, onVerify, onCo
       </div>
 
       <div className="card-actions">
-        {phones.map((p) => (
+        {/* the first number is the main line; any others are listed
+            smaller below, so a second program's number never looks like
+            this program's main line */}
+        {phones.slice(0, 1).map((p) => (
           <a key={p.href + p.label} className="act call" href={p.href} aria-label={`Call ${r.name}${p.label ? ", " + p.label : ""}: ${p.number}`}>
             <Icon name="phone" size={14} />
             <span className="call-txt">{p.number}{p.label && <small>{p.label}</small>}</span>
@@ -188,6 +191,16 @@ export default function ResourceCard({ r, open, onToggle, onEdit, onVerify, onCo
         {full && r.address && <span className="act loc"><Icon name="pin" size={14} />{r.address}</span>}
         {full && r.hours && <span className="act loc"><Icon name="clock" size={14} />{r.hours}</span>}
       </div>
+      {full && phones.length > 1 && (
+        <p className="other-numbers">
+          <span>Other numbers:</span>
+          {phones.slice(1).map((p) => (
+            <a key={p.href + p.label} href={p.href} aria-label={`Call ${p.label || "the other number"}: ${p.number}`}>
+              <Icon name="phone" size={12} />{p.number}{p.label ? ` (${p.label})` : ""}
+            </a>
+          ))}
+        </p>
+      )}
 
       {full && (
         <div className="card-body">
