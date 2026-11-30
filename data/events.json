@@ -1942,6 +1942,21 @@
     "Kids"
    ],
    "src": "Flyer shared by Skylar Belt, 28 Nov 2026"
+  },
+  {
+   "id": "laundry-love-2026-11-30",
+   "date": "2026-11-30",
+   "time": "11am-2:30pm (last wash 2:30pm)",
+   "kind": "event",
+   "what": "Laundry Love: free laundry (Fiesta Laundromat)",
+   "where": "Fiesta Laundromat, 615 N Merrimon Ave, Asheville (N1 and N2 bus lines)",
+   "detail": "Up to 3 loads paid for, with detergent and dryer sheets. Starts at 11am; the last wash is at 2:30pm.",
+   "note": "Bring the laundry; nothing to sign up for is mentioned in the post.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "laundry-love",
+   "src": "Laundry Love Asheville's post shared by Skylar Belt, 29 Nov 2026"
   }
  ]
 }

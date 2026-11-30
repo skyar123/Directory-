@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Nov 30 2026",
+     "what": "Laundry Love today, Fiesta Laundromat",
+     "detail": "Monday Nov 30, 11am to last wash at 2:30pm, at Fiesta Laundromat, 615 N Merrimon Ave (N1 and N2 buses): up to 3 loads paid for, with detergent and dryer sheets. The Laundry Love listing now says its day varies instead of last Sunday of the month.",
+     "source": "scripts/apply-laundry-love-2026-11-30.mjs"
+    },
+    {
      "date": "Nov 29 2026",
      "what": "Easier for teammates who are less comfortable with technology",
      "detail": "The colored need boxes on Home now open a simple page for that need, with the programs to call first at the top. Search forgives spelling (\"dipers\" shows diapers) and understands OT, PT, SLP, Mtn and AVL. Each phone number has its own call button, street addresses have a Directions button, and Send to a family opens the phone's own menu to text or email the phone, address and hours. Badges say \"Checked Aug 2026\" instead of codes. Edit and Mark checked moved under Staff tools. The phone's Back button closes the crisis panel. More has a Larger text switch, and Home shows a three-step How this works card until you tap Got it. Today shows what starts this week first.",

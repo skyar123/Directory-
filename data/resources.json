@@ -9285,26 +9285,26 @@
   },
   {
    "id": "laundry-love",
-   "n": "Laundry Love",
+   "n": "Laundry Love Asheville",
    "pp": "",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source. Ask when you call.",
    "ph": "",
    "em": "",
    "w": "",
-   "d": "free laundry (coins and soap provided) at Fiesta Laundromat, 615 Merrimon Ave, last Sunday of every month.",
-   "a": "615 Merrimon Ave",
-   "h": "",
+   "d": "Free laundry at Fiesta Laundromat, 615 N Merrimon Ave, on the N1 and N2 bus lines: it pays for up to 3 loads and provides detergent and dryer sheets. About monthly, and the day varies: the November 2026 date was Monday Nov 30, from 11am with the last wash at 2:30pm (it was listed before as the last Sunday of the month).",
+   "a": "615 N Merrimon Ave, Asheville",
+   "h": "About monthly, day varies (Mon Nov 30, 2026: 11am, last wash 2:30pm)",
    "os": "4.4 Hygiene and Laundry",
-   "t": "Free, Evening / weekend",
+   "t": "Free",
    "lv": "",
    "vb": "",
    "sec": "VIII",
    "needs": [
     "VIII:*"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; not listed online (nothing found by web search, 8 Nov 2026); exists by word of mouth, per Skylar Belt, 8 Nov 2026; Fiesta's address from the BBB",
-   "note": "Word of mouth: a local resource with no online listing (Skylar Belt, 8 Nov 2026). The details come from local contacts, so confirm them before referring. The BBB lists Fiesta Laundries at 712 Merrimon Ave, not 615, so check the address.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; not listed online (nothing found by web search, 8 Nov 2026); exists by word of mouth, per Skylar Belt, 8 Nov 2026; Fiesta's address from the BBB; Laundry Love Asheville's post shared by Skylar Belt, 29 Nov 2026",
+   "note": "Word of mouth: dates come from the organizers' own posts, so check the next date before sending a family. The organizers give 615 N Merrimon Ave; the BBB lists Fiesta Laundries at 712 Merrimon Ave.",
    "new": false
   },
   {
