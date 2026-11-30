@@ -105,22 +105,23 @@ const flyerFiles = new Set(readdirSync(FLYERS).filter((f) => !f.startsWith("."))
 const flyersUsed = new Set();
 const checkFlyers = (e) => {
   if (e.img === undefined) return;
-  if (!Array.isArray(e.img) || !e.img.length) { note(`event ${e.id} has img that is not a list of flyers`); return; }
+  if (!Array.isArray(e.img) || !e.img.length) { note(`${e.id} has img that is not a list of flyers`); return; }
   for (const x of e.img) {
     const name = typeof x?.f === "string" && x.f.startsWith("flyers/") ? x.f.slice(7) : "";
-    if (!name || name.includes("/")) { note(`event ${e.id} has a flyer "${x?.f}" outside flyers/`); continue; }
-    if (!flyerFiles.has(name)) { note(`event ${e.id} names flyer ${x.f}, which is not in public/flyers`); continue; }
+    if (!name || name.includes("/")) { note(`${e.id} has a flyer "${x?.f}" outside flyers/`); continue; }
+    if (!flyerFiles.has(name)) { note(`${e.id} names flyer ${x.f}, which is not in public/flyers`); continue; }
     if (!/\.(jpe?g|png|webp)$/i.test(name)) note(`flyer ${x.f} is not a jpg, png or webp`);
-    if (x.label !== undefined && typeof x.label !== "string") note(`event ${e.id} flyer ${x.f} has a label that is not text`);
-    if (!(Number.isInteger(x.w) && x.w > 0 && Number.isInteger(x.h) && x.h > 0)) note(`event ${e.id} flyer ${x.f} needs its size in pixels as w and h`);
+    if (x.label !== undefined && typeof x.label !== "string") note(`${e.id} flyer ${x.f} has a label that is not text`);
+    if (!(Number.isInteger(x.w) && x.w > 0 && Number.isInteger(x.h) && x.h > 0)) note(`${e.id} flyer ${x.f} needs its size in pixels as w and h`);
     else if (/\.jpe?g$/i.test(name)) {
       const size = jpegSize(readFileSync(new URL(name, FLYERS)));
-      if (!size || size.w !== x.w || size.h !== x.h) note(`event ${e.id} flyer ${x.f} says ${x.w}x${x.h} but the file is ${size ? size.w + "x" + size.h : "unreadable"}`);
+      if (!size || size.w !== x.w || size.h !== x.h) note(`${e.id} flyer ${x.f} says ${x.w}x${x.h} but the file is ${size ? size.w + "x" + size.h : "unreadable"}`);
     }
     flyersUsed.add(name);
   }
 };
 for (const e of events.events) checkFlyers(e);
+for (const r of resources.resources) checkFlyers(r);
 for (const e of calendar.events) checkFlyers(e);
 for (const f of flyerFiles) {
   if (!flyersUsed.has(f)) note(`public/flyers/${f} is not used by any event`);

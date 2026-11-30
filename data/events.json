@@ -310,7 +310,21 @@
    "detail": "Women and children: ABCCM Transformation Village, 30 Olin Haven Way. Men, couples and people with pets: Center of Hope, 204 Haywood St. No ID or sobriety required; free ART rides to the shelters. Recorded message on whether it is called: 828-398-6011; coordinator 828-442-7597.",
    "ph": "828-398-6011",
    "rid": "code-purple",
-   "src": "Flyer shared by Skylar Belt, 13 Nov 2026 (Asheville-Buncombe Continuum of Care)"
+   "src": "Flyer shared by Skylar Belt, 13 Nov 2026 (Asheville-Buncombe Continuum of Care)",
+   "img": [
+    {
+     "f": "flyers/code-purple-2026-11.jpg",
+     "w": 1200,
+     "h": 1200,
+     "label": "Nov 13 and 14"
+    },
+    {
+     "f": "flyers/code-purple-season-2026-27.jpg",
+     "w": 899,
+     "h": 1200,
+     "label": "Season details"
+    }
+   ]
   },
   {
    "id": "christmas-on-main-marshall-2026-11-14",
@@ -398,7 +412,14 @@
    "note": "Skylar does not refer here: it asks for photo ID, birth certificates or custody papers and proof of income, and bars families who asked anyone else for Christmas help. Offer Eblen, ABCCM or a Toys for Tots partner first.",
    "ph": "828-253-4723",
    "rid": "holiday-assistance",
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab (Holiday assistance row); 2026 dates and rules from the Salvation Army Angel Tree flyer, shared by Skylar Belt 13 Nov 2026"
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab (Holiday assistance row); 2026 dates and rules from the Salvation Army Angel Tree flyer, shared by Skylar Belt 13 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/angel-tree-registration-2026.jpg",
+     "w": 776,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "eblen-saint-nicholas-signup-2026-11-16",
@@ -491,7 +512,14 @@
    "note": "The flyer gives no time; call or stop by to ask.",
    "src": "Flyer shared by Skylar Belt, 16 Nov 2026 (Restoration House); address confirmed by Skylar Belt, 16 Nov 2026",
    "where": "Restoration House WNC, 81 Academy St, Bryson City",
-   "rid": "restoration-house-bryson-city"
+   "rid": "restoration-house-bryson-city",
+   "img": [
+    {
+     "f": "flyers/restoration-house-haircuts-2026-11-17.jpg",
+     "w": 1080,
+     "h": 599
+    }
+   ]
   },
   {
    "id": "ymca-mobile-market-2026-11-18",
@@ -526,7 +554,14 @@
    "ph": "828-232-4529",
    "w": "avlrec.com",
    "rid": "community-closet-murphy-oakley",
-   "src": "Flyer shared by Skylar Belt, 16 Nov 2026 (City of Asheville Parks & Recreation)"
+   "src": "Flyer shared by Skylar Belt, 16 Nov 2026 (City of Asheville Parks & Recreation)",
+   "img": [
+    {
+     "f": "flyers/community-closet-murphy-oakley.jpg",
+     "w": 922,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "narcan-training-2026-11-19",
@@ -615,7 +650,14 @@
    "w": "eblencharities.org",
    "rid": "eblen-charities",
    "src": "Flyer shared by Skylar Belt, 13 Nov 2026; full status from the Facebook holiday sweep shared by Skylar Belt, 16 Nov 2026",
-   "note": "Reported FULLY REGISTERED on November 16 (Friends of Swannanoa comment). Do not send new families; try the meals listed for Nov 20 to 26 or NC 211."
+   "note": "Reported FULLY REGISTERED on November 16 (Friends of Swannanoa comment). Do not send new families; try the meals listed for Nov 20 to 26 or NC 211.",
+   "img": [
+    {
+     "f": "flyers/eblen-turkey-giveaway-2026.jpg",
+     "w": 855,
+     "h": 1144
+    }
+   ]
   },
   {
    "id": "horse-shoe-feed-u-friday-2026-11-20",
@@ -659,7 +701,14 @@
    ],
    "w": "hoperidgechristianministries.org",
    "src": "Flyer shared by Skylar Belt, 13 Nov 2026",
-   "note": "Walk-in: no sign-up, income test or documents stated."
+   "note": "Walk-in: no sign-up, income test or documents stated.",
+   "img": [
+    {
+     "f": "flyers/christmas-blessings-candler-2026.jpg",
+     "w": 927,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "bounty-soul-artspace-moved-2026-11-21",
@@ -673,7 +722,21 @@
     "Free"
    ],
    "rid": "bounty-soul",
-   "src": "Flyer shared by Skylar Belt, 13 Nov 2026; Bounty & Soul's market update flyer (English and Spanish), shared again 19 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 13 Nov 2026; Bounty & Soul's market update flyer (English and Spanish), shared again 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/bounty-soul-artspace-moved-2026-11-21.jpg",
+     "w": 577,
+     "h": 729,
+     "label": "Location change"
+    },
+    {
+     "f": "flyers/bounty-soul-thanksgiving-week-2026.jpg",
+     "w": 971,
+     "h": 1200,
+     "label": "Thanksgiving week"
+    }
+   ]
   },
   {
    "id": "mountain-strong-open-house-2026-11-21",
@@ -689,7 +752,20 @@
    "ph": "828-380-9219",
    "w": "mountainstrong828.org",
    "rid": "mountain-strong-free-clinic",
-   "src": "Mountain Strong Free Clinic flyers (English and Spanish), shared by Skylar Belt, 16 Nov 2026"
+   "src": "Mountain Strong Free Clinic flyers (English and Spanish), shared by Skylar Belt, 16 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/mountain-strong-open-house.jpg",
+     "w": 960,
+     "h": 1200
+    },
+    {
+     "f": "flyers/mountain-strong-open-house-es.jpg",
+     "w": 960,
+     "h": 1200,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "dream-center-thanksgiving-outreach-2026-11-21",
@@ -760,7 +836,14 @@
     "Free"
    ],
    "rid": "bounty-soul",
-   "src": "Flyer shared by Skylar Belt, 13 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 13 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/bounty-soul-thanksgiving-week-2026.jpg",
+     "w": 971,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "radiant-church-feed-the-828-2026-11-26",
@@ -1342,7 +1425,14 @@
    ],
    "w": "ywamasheville.org",
    "rid": "ywam-friday-hot-meal",
-   "src": "Flyer shared by Skylar Belt, 19 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/ywam-food-truck-2026-11-20.jpg",
+     "w": 752,
+     "h": 660
+    }
+   ]
   },
   {
    "id": "manna-community-market-shiloh-2026-11-18",
@@ -1356,7 +1446,14 @@
     "Free"
    ],
    "rid": "manna-community-market-shiloh",
-   "src": "Flyer shared by Skylar Belt, 19 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/manna-community-market-shiloh-2026-11-18.jpg",
+     "w": 951,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-01-06",
@@ -2331,7 +2428,14 @@
     "Free"
    ],
    "rid": "emote-clothing-swap",
-   "src": "Flyer shared by Skylar Belt, 22 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 22 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/emote-clothing-swap.jpg",
+     "w": 400,
+     "h": 399
+    }
+   ]
   },
   {
    "id": "emote-clothing-swap-2026-12-27",
@@ -2401,7 +2505,14 @@
    "tags": [
     "Free"
    ],
-   "src": "Flyer shared by Skylar Belt, 28 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 28 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/wavl-really-really-free-market-2026-11.jpg",
+     "w": 969,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "roar-really-really-free-market-2026-12-13",

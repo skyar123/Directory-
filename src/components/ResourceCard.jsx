@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SECBY, NEEDBY, FIELDS, telHref } from "../data.js";
 import { VerifyBadge, MissingBits, Field } from "./bits.jsx";
 import Icon from "./Icon.jsx";
+import Flyer from "./Flyer.jsx";
 
 /* What a family can be sent: only the public contact facts. Staff notes,
    details and sources stay out, because they are written for the team. */
@@ -206,6 +207,10 @@ export default function ResourceCard({ r, open, onToggle, onEdit, onVerify, onCo
         <div className="card-body">
           {r.note && <p className="callout">{r.note}</p>}
           {r.detail && <p className="detail">{r.detail}</p>}
+          {!!r.img?.length && (
+            <Flyer img={r.img} title={r.name}
+              text={[r.name, r.phone, r.address, r.web].filter(Boolean).join("\n")} />
+          )}
           {r.backup && (
             <p className="backup"><strong>If this doesn't work:</strong> {r.backup}</p>
           )}

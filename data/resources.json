@@ -6883,9 +6883,16 @@
     "X:*",
     "X:12"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; status line from the Continuum of Care flyer, Nov 2026; phones from the Asheville-Buncombe Continuum of Care, Code Purple 2026-2027 sheet, shared by Skylar Belt 16 Nov 2026; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; status line from the Continuum of Care flyer, Nov 2026; phones from the Asheville-Buncombe Continuum of Care, Code Purple 2026-2027 sheet, shared by Skylar Belt 16 Nov 2026; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); Code Purple 2026-2027 season sheet (Asheville-Buncombe Continuum of Care), photo shared by Skylar Belt 16 Nov 2026",
    "note": "",
-   "new": false
+   "new": false,
+   "img": [
+    {
+     "f": "flyers/code-purple-season-2026-27.jpg",
+     "w": 899,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "crisis-intervention-program-cip",
@@ -9605,10 +9612,17 @@
     "VIII:*",
     "VIII:7a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; 2025-26 rules, sites and transit from Buncombe County, the City of Asheville and WLOS via web search, 8 Nov 2026; 2026-27 sites, check-in and status line from the Asheville-Buncombe Continuum of Care flyer for Nov 13-14, 2026, shared by Skylar Belt; 2026-27 sites, rules, routes and contacts from the Asheville-Buncombe Continuum of Care, Code Purple 2026-2027 sheet, shared by Skylar Belt 16 Nov 2026; corrects the coordinator number labelled as the status line on 13 Nov; backup route adapted from the OK Computer navigator build (shared 17 Nov 2026), phones from this directory; coordinator line from the city's 2025-26 Code Purple page via web search, 17 Nov 2026; guide details from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; recorded-message number checked against City of Asheville posts, via web search 23 Nov 2026; review 23 Nov 2026: WLOS (2026-27 Code Purple at the Salvation Army Center of Hope)",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; 2025-26 rules, sites and transit from Buncombe County, the City of Asheville and WLOS via web search, 8 Nov 2026; 2026-27 sites, check-in and status line from the Asheville-Buncombe Continuum of Care flyer for Nov 13-14, 2026, shared by Skylar Belt; 2026-27 sites, rules, routes and contacts from the Asheville-Buncombe Continuum of Care, Code Purple 2026-2027 sheet, shared by Skylar Belt 16 Nov 2026; corrects the coordinator number labelled as the status line on 13 Nov; backup route adapted from the OK Computer navigator build (shared 17 Nov 2026), phones from this directory; coordinator line from the city's 2025-26 Code Purple page via web search, 17 Nov 2026; guide details from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; recorded-message number checked against City of Asheville posts, via web search 23 Nov 2026; review 23 Nov 2026: WLOS (2026-27 Code Purple at the Salvation Army Center of Hope); Code Purple 2026-2027 season sheet (Asheville-Buncombe Continuum of Care), photo shared by Skylar Belt 16 Nov 2026",
    "note": "The winter guide and the city's 2025-26 Code Purple page give 828-785-4855 for the winter shelter coordinators; the official 2026-27 sheet gives 828-442-7597, which this row keeps. The guide also gives 6pm-7am hours and lists storm overflow at First Presbyterian (20 beds) and Trinity UMC (50 beds); the sheet's 5-8pm entry stands, and the overflow sites are not confirmed. The City of Asheville gave 828-398-6011 as the recorded message for an earlier season; no 2026-27 announcement was found on 23 Nov 2026, so if it does not answer, call 211. WLOS reports the 2026-27 Code Purple overnight shelter is at the Salvation Army Center of Hope rather than AHOPE.",
    "new": false,
-   "alt": "Call 211, or Homeward Bound's AHOPE Day Center, 828-252-8883."
+   "alt": "Call 211, or Homeward Bound's AHOPE Day Center, 828-252-8883.",
+   "img": [
+    {
+     "f": "flyers/code-purple-season-2026-27.jpg",
+     "w": 899,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "colaborativa-la-milpa-cima",

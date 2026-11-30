@@ -51,6 +51,8 @@ export const BASE = resourcesFile.resources.map((r) => ({
   startHere: !!r.start, readFirst: !!r.readFirst,
   /* where to turn if this route is full, closed or not a fit */
   backup: r.alt || "",
+  /* a flyer or info sheet for the listing, as events have */
+  img: r.img || null,
 }));
 
 export const PEOPLE = peopleFile.people;
