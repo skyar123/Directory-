@@ -5,7 +5,7 @@
  *
  *   npm run check
  */
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync, statSync } from "node:fs";
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8"));
 const problems = [];
@@ -86,6 +86,45 @@ for (const e of events.events) {
   if (e.tags !== undefined && !Array.isArray(e.tags)) note(`event ${e.id} has tags that are not a list`);
   if (!e.src) note(`event ${e.id} has no src: every event needs a provenance`);
   if (e.rid && !seen.has(e.rid)) note(`event ${e.id} links to unknown resource "${e.rid}"`);
+}
+
+/* flyers: every picture an event names is in public/flyers, small enough
+   for a phone on a slow connection, and every file there is used, so the
+   folder does not fill with flyers nothing shows */
+const FLYERS = new URL("../public/flyers/", import.meta.url);
+const jpegSize = (buf) => {
+  for (let i = 2; i < buf.length - 9;) {
+    if (buf[i] !== 0xFF) { i++; continue; }
+    const m = buf[i + 1];
+    if (m >= 0xC0 && m <= 0xCF && m !== 0xC4 && m !== 0xC8 && m !== 0xCC) return { w: buf.readUInt16BE(i + 7), h: buf.readUInt16BE(i + 5) };
+    i += 2 + buf.readUInt16BE(i + 2);
+  }
+  return null;
+};
+const flyerFiles = new Set(readdirSync(FLYERS).filter((f) => !f.startsWith(".")));
+const flyersUsed = new Set();
+const checkFlyers = (e) => {
+  if (e.img === undefined) return;
+  if (!Array.isArray(e.img) || !e.img.length) { note(`event ${e.id} has img that is not a list of flyers`); return; }
+  for (const x of e.img) {
+    const name = typeof x?.f === "string" && x.f.startsWith("flyers/") ? x.f.slice(7) : "";
+    if (!name || name.includes("/")) { note(`event ${e.id} has a flyer "${x?.f}" outside flyers/`); continue; }
+    if (!flyerFiles.has(name)) { note(`event ${e.id} names flyer ${x.f}, which is not in public/flyers`); continue; }
+    if (!/\.(jpe?g|png|webp)$/i.test(name)) note(`flyer ${x.f} is not a jpg, png or webp`);
+    if (x.label !== undefined && typeof x.label !== "string") note(`event ${e.id} flyer ${x.f} has a label that is not text`);
+    if (!(Number.isInteger(x.w) && x.w > 0 && Number.isInteger(x.h) && x.h > 0)) note(`event ${e.id} flyer ${x.f} needs its size in pixels as w and h`);
+    else if (/\.jpe?g$/i.test(name)) {
+      const size = jpegSize(readFileSync(new URL(name, FLYERS)));
+      if (!size || size.w !== x.w || size.h !== x.h) note(`event ${e.id} flyer ${x.f} says ${x.w}x${x.h} but the file is ${size ? size.w + "x" + size.h : "unreadable"}`);
+    }
+    flyersUsed.add(name);
+  }
+};
+for (const e of events.events) checkFlyers(e);
+for (const e of calendar.events) checkFlyers(e);
+for (const f of flyerFiles) {
+  if (!flyersUsed.has(f)) note(`public/flyers/${f} is not used by any event`);
+  else if (statSync(new URL(f, FLYERS)).size > 450 * 1024) note(`public/flyers/${f} is over 450 KB: shrink it`);
 }
 
 /* the Public Edition calendar: the same rules, plus its own window and

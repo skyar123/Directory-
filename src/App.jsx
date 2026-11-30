@@ -22,6 +22,7 @@ import CrisisSheet from "./components/CrisisSheet.jsx";
 import Home from "./components/Home.jsx";
 import { COLLECTIONS, collect } from "./collections.js";
 import TodayView from "./components/TodayView.jsx";
+import { popOverlay } from "./overlay.js";
 import MoreView, { MORE_TITLE } from "./components/MoreView.jsx";
 import { factsOf, FACETS, FACET_LABEL } from "./facets.js";
 
@@ -124,6 +125,8 @@ export default function App() {
   const [evAge, setEvAge] = useState("any");
   const [evOrg, setEvOrg] = useState("");
   const [evQ, setEvQ] = useState("");
+  /* only events with a flyer: the tab as a feed of pictures */
+  const [evFlyers, setEvFlyers] = useState(false);
   /* the home screen shows the need tiles; the full list waits for a search, a section or this */
   const [browseAll, setBrowseAll] = useState(false);
   const [cal, setCal] = useState(null);
@@ -316,6 +319,8 @@ export default function App() {
       /* the step the crisis panel added: closing it, by its Close button or
          the phone's Back button, changes nothing else */
       if (ignorePop.current) { ignorePop.current = false; return; }
+      /* the step a full-size flyer took: Back closes it and nothing else */
+      if (popOverlay()) return;
       if (crisisStep.current) {
         crisisStep.current = false;
         setCrisisOpen(false);
@@ -537,23 +542,25 @@ export default function App() {
     (skip === "kind" || kindOk(e, evKind)) &&
     (skip === "age" || forAge(e, evAge)) &&
     (!evOrg || (evOrg === "team" ? !e.status : e.org === evOrg)) &&
+    (skip === "flyer" || !evFlyers || !!e.img?.length) &&
     evTerms.every((t) => evIndex.get(e.id).includes(t));
   const evUpcoming = allEvents.filter((e) => (e.end || e.date) >= evToday);
   const evCounts = Object.fromEntries(EVENT_KINDS.map(([k]) => [k,
     evUpcoming.filter((e) => evMatch(e, "kind") && kindOk(e, k)).length]));
   const evAgeCounts = Object.fromEntries(AGE_FILTERS.map(([k]) => [k,
     evUpcoming.filter((e) => evMatch(e, "age") && forAge(e, k)).length]));
+  const evFlyerCount = evUpcoming.filter((e) => evMatch(e, "flyer") && e.img?.length).length;
   const evOrgs = Object.entries(evUpcoming.reduce((m, e) => {
     if (e.org) m[e.org] = (m[e.org] || 0) + 1;
     return m;
   }, {})).sort((a, b) => b[1] - a[1]);
-  const evFiltered = evKind !== "all" || evAge !== "any" || !!evOrg || !!evTerms.length;
+  const evFiltered = evKind !== "all" || evAge !== "any" || !!evOrg || evFlyers || !!evTerms.length;
   const evPlan = arrange(allEvents.filter((e) => evMatch(e)), evToday);
   /* a past calendar listing is just yesterday's story time; only the team's
      own picks are worth keeping under "Already happened" */
   const evPast = evPlan.past.filter((e) => !e.status);
   const evShown = evPlan.months.reduce((n, m) => n + m.items.length, 0);
-  const evSig = [evKind, evAge, evOrg, evTerms.join(" ")].join("|");
+  const evSig = [evKind, evAge, evOrg, evFlyers, evTerms.join(" ")].join("|");
   const resById = useMemo(() => {
     const m = new Map(resources.map((r) => [r.id, r]));
     for (const [old, kept] of Object.entries(MERGED)) if (!m.has(old) && m.has(kept)) m.set(old, m.get(kept));
@@ -1087,6 +1094,11 @@ export default function App() {
                 {label} <strong>{evCounts[id]}</strong>
               </Chip>
             ))}
+            {(!!evFlyerCount || evFlyers) && (
+              <Chip active={evFlyers} onClick={() => setEvFlyers(!evFlyers)} title="Only events that have a flyer">
+                With a flyer <strong>{evFlyerCount}</strong>
+              </Chip>
+            )}
           </div>
           <div className="filters">
             {AGE_FILTERS.map(([id, label]) => (
@@ -1118,7 +1130,7 @@ export default function App() {
             <p className="count">
               {evShown} coming up{evFiltered ? " with these filters" : ""}
               {evFiltered && (
-                <> · <button className="linkish" onClick={() => { setEvKind("all"); setEvAge("any"); setEvOrg(""); setEvQ(""); }}>
+                <> · <button className="linkish" onClick={() => { setEvKind("all"); setEvAge("any"); setEvOrg(""); setEvFlyers(false); setEvQ(""); }}>
                   Clear filters</button></>
               )}
             </p>
