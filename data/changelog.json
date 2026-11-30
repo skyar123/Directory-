@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Asheville Holiday Free Store, Sat Dec 5",
+     "detail": "10am to 4pm at the Southside Community Center, 285 Livingston St: free clothing, winter gear, toys, books, housewares and decorations, open to everyone with no item limits. With its flyer, on the Events tab.",
+     "source": "scripts/apply-holiday-free-store-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Eblen Saint Nicholas Project: no custody papers needed",
      "detail": "The sign-up event and the listing told families to bring proof of custody or guardianship, from past years' announcements. Eblen does not ask for it; both now say so.",
      "source": "scripts/apply-eblen-custody-2026-11-30.mjs"
