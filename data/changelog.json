@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Every flyer from the chat, and Code Purple's season sheet",
+     "detail": "13 more events have their flyer, including past ones under \"Already happened\" (Christmas Blessings, the Eblen turkey giveaway, Angel Tree registration, Bounty & Soul's November changes, MANNA's Shiloh market, YWAM's food truck, Restoration House haircuts and the West Asheville free market). The Code Purple listings now show the 2026-2027 season sheet: where to go, who each site takes, entry rules and how to hear when it is called.",
+     "source": "scripts/apply-flyer-history-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Flyers on event cards",
      "detail": "Event cards now show the flyer when there is one: tap it to see it full size or send it to a family. 43 upcoming events have one, including the Share Markets (English and Spanish), Mountain Strong's open house, the Cowboy Christmas toy giveaway, Leicester's Christmas Extravaganza and the Museum of Science's Mornings at the Museum on Fri Dec 4, 8 to 10am. The museum's web address is fixed (ashevillescience.org).",
      "source": "scripts/apply-flyer-images-2026-11-30.mjs"
