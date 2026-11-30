@@ -2,6 +2,7 @@ import { telHref } from "../data.js";
 import { day, longDate, AGE_LABEL, STATUS_LABEL } from "../events.js";
 import Icon from "./Icon.jsx";
 import { monthYear } from "./bits.jsx";
+import Flyer from "./Flyer.jsx";
 
 /* label, badge class and the card's edge colour for each kind */
 const KIND = {
@@ -39,6 +40,11 @@ export default function EventCard({ e, soon, resource, onOpen, inPlan, onPlan })
           {e.org && <span className="card-sub ev-org">{e.org}</span>}
         </div>
       </div>
+
+      {!!e.img?.length && (
+        <Flyer img={e.img} title={e.what}
+          text={[e.what, when, e.where, url].filter(Boolean).join("\n")} />
+      )}
 
       <div className="card-badges">
         {soon && <span className="badge soon">{soon}</span>}

@@ -809,7 +809,7 @@
    "org": "Asheville Museum of Science",
    "fit": "family",
    "cost": "$85",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/",
    "rid": "asheville-museum-of-science",
    "status": "recheck"
   },
@@ -5206,7 +5206,7 @@
    "date": "2026-12-04",
    "kind": "event",
    "what": "Mornings at the Museum: Five and Under",
-   "note": "The listing does not say where. Check the event page.",
+   "note": "The price is from the museum's calendar listing. Ask the museum whether the $5 EBT rate (Museums for All) applies.",
    "org": "Asheville Museum of Science",
    "ages": [
     "baby",
@@ -5215,9 +5215,19 @@
    ],
    "fit": "family",
    "cost": "$11.50",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/early-years/",
    "rid": "asheville-museum-of-science",
-   "status": "recheck"
+   "status": "recheck",
+   "time": "8-10am",
+   "where": "Asheville Museum of Science, 43 Patton Ave, Asheville",
+   "detail": "A morning at the museum just for children 5 and under and their grown-ups. The time is from the museum's flyer, shared 30 Nov 2026.",
+   "img": [
+    {
+     "f": "flyers/mornings-at-the-museum-2026-12-04.jpg",
+     "w": 1200,
+     "h": 776
+    }
+   ]
   },
   {
    "id": "pe-e0134",
@@ -6695,7 +6705,7 @@
    "org": "Asheville Museum of Science",
    "fit": "family",
    "cost": "$35",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/",
    "rid": "asheville-museum-of-science",
    "status": "recheck"
   },
@@ -8418,7 +8428,7 @@
    "note": "The listing does not say where. Check the event page.",
    "org": "Asheville Museum of Science",
    "fit": "family",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/",
    "rid": "asheville-museum-of-science",
    "status": "recheck"
   },
@@ -9182,7 +9192,7 @@
    "note": "The listing does not say where. Check the event page.",
    "org": "Asheville Museum of Science",
    "fit": "family",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/",
    "rid": "asheville-museum-of-science",
    "status": "recheck"
   },
@@ -24275,7 +24285,7 @@
   },
   {
    "org": "Asheville Museum of Science",
-   "w": "https://ashevillemuseumofscience.org/",
+   "w": "https://ashevillescience.org/",
    "coverage": "Five published camp/family listings from prior research capture",
    "gap": "Live feed was unavailable during final rebuild; recheck details",
    "next": "Before registration and monthly"

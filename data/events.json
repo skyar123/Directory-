@@ -850,7 +850,14 @@
    "ph": "828-232-4529",
    "w": "avlrec.com",
    "rid": "community-closet-murphy-oakley",
-   "src": "Flyer shared by Skylar Belt, 16 Nov 2026 (City of Asheville Parks & Recreation)"
+   "src": "Flyer shared by Skylar Belt, 16 Nov 2026 (City of Asheville Parks & Recreation)",
+   "img": [
+    {
+     "f": "flyers/community-closet-murphy-oakley.jpg",
+     "w": 922,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "origami-fun-for-kids-2026-12-11",
@@ -961,7 +968,20 @@
    "ph": "828-380-9219",
    "w": "mountainstrong828.org",
    "rid": "mountain-strong-free-clinic",
-   "src": "Mountain Strong Free Clinic flyers (English and Spanish), shared by Skylar Belt, 16 Nov 2026"
+   "src": "Mountain Strong Free Clinic flyers (English and Spanish), shared by Skylar Belt, 16 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/mountain-strong-open-house.jpg",
+     "w": 960,
+     "h": 1200
+    },
+    {
+     "f": "flyers/mountain-strong-open-house-es.jpg",
+     "w": 960,
+     "h": 1200,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "sk8way-holiday-night-market-2026-12-18",
@@ -1350,7 +1370,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-02-03",
@@ -1364,7 +1397,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-03-03",
@@ -1378,7 +1424,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-04-07",
@@ -1392,7 +1451,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-05-05",
@@ -1406,7 +1478,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-06-02",
@@ -1420,7 +1505,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-07-07",
@@ -1434,7 +1532,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-08-04",
@@ -1448,7 +1559,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-09-01",
@@ -1462,7 +1586,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-10-06",
@@ -1476,7 +1613,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-11-03",
@@ -1490,7 +1640,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-self-help-2027-12-01",
@@ -1504,7 +1667,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-01-13",
@@ -1518,7 +1694,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-01-27",
@@ -1532,7 +1721,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-02-10",
@@ -1546,7 +1748,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-02-24",
@@ -1560,7 +1775,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-03-10",
@@ -1574,7 +1802,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-03-24",
@@ -1588,7 +1829,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-04-14",
@@ -1602,7 +1856,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-04-28",
@@ -1616,7 +1883,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-05-12",
@@ -1630,7 +1910,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-05-26",
@@ -1644,7 +1937,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-06-09",
@@ -1658,7 +1964,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-06-23",
@@ -1672,7 +1991,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-07-14",
@@ -1686,7 +2018,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-07-28",
@@ -1700,7 +2045,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-08-11",
@@ -1714,7 +2072,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-08-25",
@@ -1728,7 +2099,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-09-08",
@@ -1742,7 +2126,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-09-22",
@@ -1756,7 +2153,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-10-13",
@@ -1770,7 +2180,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-10-27",
@@ -1784,7 +2207,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-11-10",
@@ -1798,7 +2234,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-11-24",
@@ -1812,7 +2261,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "share-market-william-randolph-2027-12-08",
@@ -1826,7 +2288,20 @@
    ],
    "w": "bountifulcities.org/share-market",
    "rid": "bountiful-cities-share-markets",
-   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026"
+   "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "abipa-thanksgiving-sunday-shop-2026-11-22",
@@ -1870,7 +2345,14 @@
     "Free"
    ],
    "rid": "emote-clothing-swap",
-   "src": "Flyer shared by Skylar Belt, 22 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 22 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/emote-clothing-swap.jpg",
+     "w": 400,
+     "h": 399
+    }
+   ]
   },
   {
    "id": "cowboy-christmas-toy-giveaway-2026-12-05",
@@ -1884,7 +2366,14 @@
    "tags": [
     "Free"
    ],
-   "src": "Facebook flyer shared by Skylar Belt, 23 Nov 2026"
+   "src": "Facebook flyer shared by Skylar Belt, 23 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/cowboy-christmas-toy-giveaway-2026.jpg",
+     "w": 1016,
+     "h": 1080
+    }
+   ]
   },
   {
    "id": "pinnacle-apothecary-free-toys-2026-11-29",
@@ -1926,7 +2415,14 @@
    "tags": [
     "Free"
    ],
-   "src": "Flyer shared by Skylar Belt, 28 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 28 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/roar-really-really-free-market-2026-12.jpg",
+     "w": 919,
+     "h": 1200
+    }
+   ]
   },
   {
    "id": "candler-church-kids-christmas-2026-12-20",
@@ -1941,7 +2437,14 @@
     "Free",
     "Kids"
    ],
-   "src": "Flyer shared by Skylar Belt, 28 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 28 Nov 2026",
+   "img": [
+    {
+     "f": "flyers/candler-church-kids-christmas-2026.jpg",
+     "w": 987,
+     "h": 1080
+    }
+   ]
   },
   {
    "id": "laundry-love-2026-11-30",
@@ -1973,7 +2476,14 @@
     "Free",
     "Kids"
    ],
-   "src": "Flyer shared by Skylar Belt, 30 Nov 2026; sign-up link read from the flyer's QR code"
+   "src": "Flyer shared by Skylar Belt, 30 Nov 2026; sign-up link read from the flyer's QR code",
+   "img": [
+    {
+     "f": "flyers/leicester-christmas-extravaganza-2026.jpg",
+     "w": 928,
+     "h": 1200
+    }
+   ]
   }
  ]
 }
