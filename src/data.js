@@ -53,6 +53,8 @@ export const BASE = resourcesFile.resources.map((r) => ({
   backup: r.alt || "",
   /* a flyer or info sheet for the listing, as events have */
   img: r.img || null,
+  /* hand-checked service tags (speech, ot, feeding) for the therapy folders */
+  svc: r.svc || [],
 }));
 
 export const PEOPLE = peopleFile.people;

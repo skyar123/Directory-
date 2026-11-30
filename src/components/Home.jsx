@@ -87,7 +87,7 @@ export default function Home({ date, today, resById, foodToday, weekEvents, even
       </section>
 
       <section className="home-sec">
-        <div className="home-sec-head"><h2>Autism and development</h2></div>
+        <div className="home-sec-head"><h2>Autism, development and therapy</h2></div>
         <div className="quick collections">
           {Object.entries(COLLECTIONS).map(([id, c]) => (
             <button key={id} className={"quick-card tone-" + c.tone} onClick={() => openCollection(id)}>
