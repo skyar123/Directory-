@@ -17822,7 +17822,7 @@
    "ph": "828-255-3066",
    "em": "",
    "w": "signup.com/mobileweb/2.0/vspot.html?activitykey=3603962089",
-   "d": "A free toy store: parents shop in person for new toys for their children, birth through 18, at no cost. Online appointments opened Monday, November 16, 2026; in past years every slot filled within days, so check whether any remain before promising one. The sign-up link (signup.com/mobileweb/2.0/vspot.html?activitykey=3603962089) asks only for a name, email and each child's age. Eblen's page is eblencharities.org/christmas-gift-assistance (its \"Sign Up to Shop\" button). For families in or near poverty and Hurricane Helene survivors. In past years Eblen asked for proof of custody or guardianship when picking up (for example the children's Social Security cards, Medicaid cards or passports), so tell families to bring one. If slots are full, ask Eblen about a waiting list. Help a family sign up if they need it.",
+   "d": "A free toy store: parents shop in person for new toys for their children, birth through 18, at no cost. Online appointments opened Monday, November 16, 2026; in past years every slot filled within days, so check whether any remain before promising one. The sign-up link (signup.com/mobileweb/2.0/vspot.html?activitykey=3603962089) asks only for a name, email and each child's age. Eblen's page is eblencharities.org/christmas-gift-assistance (its \"Sign Up to Shop\" button). For families in or near poverty and Hurricane Helene survivors. Eblen does not ask for proof of custody or guardianship. If slots are full, ask Eblen about a waiting list. Help a family sign up if they need it.",
    "a": "Store location changes each year (2025: 23 Hamilton St, Asheville)",
    "h": "Sign-up opened Nov 16, 2026 (may be full); store open the 5 days before Christmas, by appointment",
    "os": "Holiday help",
@@ -17837,7 +17837,7 @@
     "X:*",
     "X:12"
    ],
-   "src": "Eblen's Christmas gift assistance page, its 2024 release and WLOS (Dec 2025), via web search, 16 Nov 2026; sign-up timing from Eblen's own Saint Nicholas Project page via web search, 16 Nov 2026; sign-up date and 5-day store from Eblen's Saint Nicholas page, pickup documents and waitlist from Mountain Xpress (2024), via web search, 16 Nov 2026; sign-up link and fields from a message shared with Skylar Belt, 16 Nov 2026; backup route from Skylar Belt's referral stance, Nov 2026; Eblen's page and WLOS coverage of past years' fast-filling slots, via web search 23 Nov 2026; review of 23 Nov 2026 (scripts/apply-review-2026-11-23.mjs)",
+   "src": "Eblen's Christmas gift assistance page, its 2024 release and WLOS (Dec 2025), via web search, 16 Nov 2026; sign-up timing from Eblen's own Saint Nicholas Project page via web search, 16 Nov 2026; sign-up date and 5-day store from Eblen's Saint Nicholas page, pickup documents and waitlist from Mountain Xpress (2024), via web search, 16 Nov 2026; sign-up link and fields from a message shared with Skylar Belt, 16 Nov 2026; backup route from Skylar Belt's referral stance, Nov 2026; Eblen's page and WLOS coverage of past years' fast-filling slots, via web search 23 Nov 2026; review of 23 Nov 2026 (scripts/apply-review-2026-11-23.mjs); correction from Skylar Belt, 30 Nov 2026: no proof of custody or guardianship is asked",
    "note": "The sign-up link was shared with Skylar on 16 Nov 2026 for a free in-person Christmas shop that opened that day; it matches Eblen's own schedule, but the page could not be opened from here, so confirm the organizer when you use it.",
    "new": true,
    "alt": "ABCCM Christmas Angel, a WNC Toys for Tots partner program, or the Asheville Dream Center toy giveaway on December 12."
@@ -20055,7 +20055,20 @@
    ],
    "src": "Bountiful Cities 2027 Share Market flyers (English and Spanish), shared by Skylar Belt 19 Nov 2026",
    "note": "The flyer gives 2027 dates only (no market on Dec 22, 2027; more in 2028). For December 2026, check bountifulcities.org/share-market; WLOS listed a market on Wednesday, 28 Oct 2026 at William Randolph, 3-5pm.",
-   "new": true
+   "new": true,
+   "img": [
+    {
+     "f": "flyers/share-markets-2027.jpg",
+     "w": 1080,
+     "h": 1051
+    },
+    {
+     "f": "flyers/share-markets-2027-es.jpg",
+     "w": 1078,
+     "h": 1082,
+     "label": "En español"
+    }
+   ]
   },
   {
    "id": "manna-community-market-shiloh",

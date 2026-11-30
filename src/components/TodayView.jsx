@@ -10,6 +10,11 @@ export default function TodayView({ date, today, openCount, onOpenToday, onWeek,
      weeks ago (a scholarship open until June) after, folded away */
   const starting = events.filter((e) => !today || e.date >= today);
   const ongoing = events.filter((e) => today && e.date < today);
+  /* the team's own picks and anything with a flyer first; the library and
+     organizer calendars' many story times and classes folded below them */
+  const picked = (e) => !e.status || !!e.img?.length;
+  const picks = starting.filter(picked);
+  const listed = starting.filter((e) => !picked(e));
   return (
     <section className="pane today">
       <h2 className="today-title">{date.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}</h2>
@@ -43,8 +48,18 @@ export default function TodayView({ date, today, openCount, onOpenToday, onWeek,
       <div className="need-block">
         <h2><span className="dot" style={{ background: "var(--accent, #0B5A73)" }} />Starting this week<span className="need-n">{starting.length}</span></h2>
         {eventsLoading && <p className="count">Loading the family calendar…</p>}
-        <div className="cards">{starting.slice(0, 40).map(renderEvent)}</div>
+        <div className="cards">{picks.map(renderEvent)}</div>
         {!eventsLoading && !starting.length && <p className="empty">Nothing starts in the next seven days.</p>}
+        {!eventsLoading && !!starting.length && !picks.length && (
+          <p className="empty">None of the team's own picks start this week.</p>
+        )}
+        {!!listed.length && (
+          <details className="still-open">
+            <summary>Library and organizer calendars: {listed.length} more this week</summary>
+            <div className="cards">{listed.slice(0, 40).map(renderEvent)}</div>
+            {listed.length > 40 && <p className="count">Showing the first 40. All events has the rest.</p>}
+          </details>
+        )}
         {!!ongoing.length && (
           <details className="still-open">
             <summary>Still open: {ongoing.length} sign-ups and programs that started earlier</summary>

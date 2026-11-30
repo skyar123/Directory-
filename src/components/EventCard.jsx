@@ -89,7 +89,11 @@ export default function EventCard({ e, soon, resource, onOpen, inPlan, onPlan })
           )}
         </div>
       )}
-      <p className="tiny src">Source: {e.src}</p>
+      {/* where the listing came from matters for trust, not at a glance */}
+      <details className="ev-src">
+        <summary>Source</summary>
+        <p className="tiny src">{e.src}</p>
+      </details>
     </article>
   );
 }

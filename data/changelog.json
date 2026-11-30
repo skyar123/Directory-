@@ -155,6 +155,18 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Eblen Saint Nicholas Project: no custody papers needed",
+     "detail": "The sign-up event and the listing told families to bring proof of custody or guardianship, from past years' announcements. Eblen does not ask for it; both now say so.",
+     "source": "scripts/apply-eblen-custody-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
+     "what": "Family calendar tidied",
+     "detail": "Winter Lights at the Arboretum is one listing for the season (Nov 13 to Jan 3) instead of 52 nightly ones, so it no longer crowds \"Starting this week\". 14 listings now say where they are (Winter Lights, the Asheville Art Museum's programs, Dinner Under Dinos). 314 listings read more simply (long dashes replaced) and 29 addresses lost a repeated city name. The Share Markets listing shows the 2027 flyers.",
+     "source": "scripts/apply-calendar-tidy-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Every flyer from the chat, and Code Purple's season sheet",
      "detail": "13 more events have their flyer, including past ones under \"Already happened\" (Christmas Blessings, the Eblen turkey giveaway, Angel Tree registration, Bounty & Soul's November changes, MANNA's Shiloh market, YWAM's food truck, Restoration House haircuts and the West Asheville free market). The Code Purple listings now show the 2026-2027 season sheet: where to go, who each site takes, entry rules and how to hear when it is called.",
      "source": "scripts/apply-flyer-history-2026-11-30.mjs"

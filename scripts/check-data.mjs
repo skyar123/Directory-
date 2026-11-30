@@ -88,6 +88,19 @@ for (const e of events.events) {
   if (e.rid && !seen.has(e.rid)) note(`event ${e.id} links to unknown resource "${e.rid}"`);
 }
 
+/* plain punctuation: no long dashes anywhere in data/, the house style, so a
+   fresh import or hand edit that brings them back is caught */
+{
+  const LONG = new RegExp("[" + String.fromCharCode(0x2013, 0x2014) + "]");
+  for (const f of readdirSync(new URL("../data/", import.meta.url)).filter((x) => x.endsWith(".json"))) {
+    const text = readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8");
+    if (LONG.test(text)) {
+      const n = text.split("\n").filter((l) => LONG.test(l)).length;
+      note(`data/${f} has ${n} line(s) with a long dash: use a hyphen for ranges, a colon or comma in text`);
+    }
+  }
+}
+
 /* flyers: every picture an event names is in public/flyers, small enough
    for a phone on a slow connection, and every file there is used, so the
    folder does not fill with flyers nothing shows */
