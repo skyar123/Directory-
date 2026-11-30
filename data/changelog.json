@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Listings filed where they belong; Speech therapy and OT folders",
+     "detail": "35 wrong filings removed (for example harm reduction and the county clinic under developmental assessment, Dolly Parton's Imagination Library and Kaleidoscope under \"monitors my child's development\", El Telar under free school evaluation). Speech and OT providers each have their own listing and their own folder on Home. Lists of several providers now say whose number is whose, and the bilingual health list no longer shows ConnectEd Circles' website. Duplicate listings for the Olson Huff Center and ECAC were merged.",
+     "source": "scripts/apply-filing-fix-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "14 events from library posters and shared calendars",
      "detail": "From the Pack Memorial Library board: WNC Repair Cafe (Dec 3), the Winter Craft Fair (Dec 14, confirm), the Adult Winter Reading Challenge and the East Asheville Spanish group, with the posters. From a shared toddler calendar: First Chirps and Mobile Monkey at the Weaverville Library. From the free food calendar: the West Asheville free market (Dec 26, Jan 30), Budgie's free market (Dec 5, Jan 2) and the Humane Society's pet food days (Dec 29, Jan 26).",
      "source": "scripts/apply-posters-calendars-2026-11-30.mjs"

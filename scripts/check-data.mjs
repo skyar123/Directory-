@@ -88,6 +88,47 @@ for (const e of events.events) {
   if (e.rid && !seen.has(e.rid)) note(`event ${e.id} links to unknown resource "${e.rid}"`);
 }
 
+/* filing: the needs that build the curated pages (need tiles and the
+   development and autism folders) must be backed by the listing's own words.
+   Most tags came unreviewed from the workbook, and some were keyword-made
+   ("HIV testing" filed under developmental assessment), so a tag here with
+   nothing in the name or write-up to support it is treated as a mistake. */
+const EVIDENCE = {
+  "I:1a": /screen|ASQ|milestone|develop|early intervention|CDSA|pediatric|evals?\b/i,
+  "I:2a": /early intervention|CDSA|infant.toddler|birth (to|-) ?3|under (age )?3|IFSP|developmental (delay|evaluation)|therapeutic toddler/i,
+  "I:3a": /school|IEP|exceptional children|special education|evaluat|Child Find|504/i,
+  "I:5a": /evaluat|assessment|psycholog|developmental pediatric|diagnos|neuropsych|testing for|autism (testing|program)|ADHD|evals?\b/i,
+  "I:6a": /home visit|nurse home|monitor|developmental screen|care management|CMARC|Healthy Families|Parents as Teachers|ASQ|CDSA|infant.toddler/i,
+  "I:7a": /child ?care|preschool|pre-?k|head start|daycare|early learning|child development center/i,
+  "II:1a": /behavio|mental health|emotional|infant mental|feelings|trauma|anxiety|social.emotional/i,
+  "II:2a": /assess|evaluat|behavio|psycholog|diagnos|ASD|autism|evals?\b/i,
+  "IX:1a": /autis|develop|milestone|worry|concern|early intervention|Child Find|screen|where to start|CDSA|infant.toddler/i,
+  "IX:2a": /diagnos|evaluat|developmental pediatric|psycholog|testing|assessment|evals?\b|autism program/i,
+  "IX:3a": /school|IEP|Child Find|exceptional children|evaluation/i,
+  "IX:4a": /speech|occupational|\bOT\b|OTD|OTL|MOTR|feeding|SLP|physical therap|therapy|AAC|language/i,
+  "IX:5a": /\bABA\b|behavio|applied behavior/i,
+  "VII:2a": /counsel|therap|psycholog|mental health|EMDR|LCSW|LPC|clinician/i,
+  "VII:7a": /domestic|violence|abuse|safe|DV|helpmate|protective order|50B|trafficking/i,
+  "VIII:6a": /hous|rent|evict|shelter|homeless|landlord|section 8|mortgage|deposit|repair|homeowner|rebuild|mitigation/i,
+  "VIII:7a": /shelter|homeless|overnight|code purple|bed|housing first/i,
+  "VIII:14a": /utilit|heat|power|electric|gas|LIHEAP|CIP|duke|water bill|propane|energy|weatheriz|financial assistance/i,
+  "VIII:16a": /legal|law|attorney|court|lawyer|immigra/i,
+  "VIII:17a": /ride|transport|bus|transit|mobility|gas card|car|driv|van|trip/i,
+};
+const SVCS = new Set(["speech", "ot", "feeding"]);
+for (const r of resources.resources) {
+  const text = [r.n, r.d, r.note, r.h].join(" ");
+  for (const k of r.needs || []) {
+    if (EVIDENCE[k] && !EVIDENCE[k].test(text)) note(`resource ${r.id} is filed under ${k} but nothing in it says so: check the tag`);
+  }
+  for (const s of r.svc || []) if (!SVCS.has(s)) note(`resource ${r.id} has unknown service tag "${s}"`);
+  /* a listing that names several providers must say whose number is whose */
+  if (/:\s*[^:]+,|\bproviders\b/i.test(r.n) && r.ph) {
+    const nums = r.ph.split(/\s*\/\s*/);
+    if (nums.length > 1 && nums.some((x) => !/\(.+\)/.test(x))) note(`resource ${r.id} lists several providers but a number does not say whose it is: ${r.ph}`);
+  }
+}
+
 /* plain punctuation: no long dashes anywhere in data/, the house style, so a
    fresh import or hand edit that brings them back is caught */
 {

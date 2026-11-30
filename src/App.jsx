@@ -852,7 +852,7 @@ export default function App() {
       {view === "collection" && COLLECTIONS[pageId] && (
         <section className="pane collection">
           <h2 className="today-title">{COLLECTIONS[pageId].title}</h2>
-          <p className="lede">{COLLECTIONS[pageId].sub}. Grouped by the SNIFF question each program answers.</p>
+          <p className="lede">{COLLECTIONS[pageId].sub}.{COLLECTIONS[pageId].svc ? " Each provider has its own listing; call to ask about ages, insurance and the waitlist." : " Grouped by the SNIFF question each program answers."}</p>
           {collect(COLLECTIONS[pageId], resources, NEEDBY).map((g) => (
             <div key={g.key} className="result-group">
               <h2 className="group-title">{g.label} <span className="need-n">{g.items.length}</span></h2>
