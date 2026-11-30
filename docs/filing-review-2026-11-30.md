@@ -43,3 +43,21 @@ She also found two other problems. A "bilingual health and mental health provide
 Run against the data from before this fix, it finds 28 problems, including every listing in Skylar's screenshots.
 
 The other 700 or so listings carry tags that no page uses directly. Those are worth the same review, one section at a time.
+
+## Second pass: the whole directory (`scripts/apply-filing-review-all-2026-11-30.mjs`)
+
+I checked every listing's tags in every section against the listing's own words. 209 tags had no support. I reviewed each one by hand and removed 139. Examples:
+- WIC was tagged on formula samples, a milk depot and a diaper bank;
+- the diaper banks were also tagged as parenting groups, food stamps and after-school programs;
+- a college scholarship was tagged as GED, ESL and job training;
+- a political party's Know Your Rights flyers were tagged as job help;
+- the daily food lists were tagged as baby equipment.
+
+The other 70 tags were right; the listing just doesn't use the expected words. The data check keeps a reviewed list of those, so it stays quiet about them and flags only new problems. The check now covers every section, not only the curated pages.
+
+The same pass also made these changes:
+- **Duplicates merged.** 19 duplicate listings were merged into the copy that already existed. The workbook had listed some organizations once per section, or again as a Spanish copy. Examples: Pisgah Legal, Legal Aid NC, CDSA, MAHEC Dental, MAHEC Psychiatry, Vaya, Vecinos, Minnie Jones, AHOPE, Social Security, Blue Ridge Health, the pediatric audiology lists and the haircut lists. The kept listing takes the other's sections, tags and any detail it lacked, and old links still open it.
+- **My own duplicate undone.** The first pass added a second Huff Center Therapies listing; it is now merged into the original.
+- **Spanish tags fixed.** Every Spanish tag now agrees with the listing's language field.
+- **Vague names fixed.** "Under age 3" is now CDSA's listing. "Monday" to "Sunday" are now named as each day's food schedule, and no longer show one pantry's number as the day's. "Haircuts", "Transportation" and "McKinney-Vento" now say what they are.
+- **El Telar's contacts cleared.** It no longer shows Cenzontle's phone, website and email.

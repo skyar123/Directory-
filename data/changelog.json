@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Whole directory: filing checked, duplicates merged",
+     "detail": "Every listing's SNIFF tags were checked against what the listing says: 139 wrong ones removed (for example WIC on formula samples and a milk depot, diaper banks under parenting groups and food stamps). 19 duplicate listings merged, so a search shows one full listing instead of two half-stories (Pisgah Legal, Legal Aid NC, CDSA, MAHEC Dental, Vaya and others). Vague names fixed: \"Under age 3\" is now CDSA, and \"Monday\" to \"Sunday\" are now clearly the day's food schedule. El Telar no longer shows the interpreting co-op's phone.",
+     "source": "scripts/apply-filing-review-all-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Listings filed where they belong; Speech therapy and OT folders",
      "detail": "35 wrong filings removed (for example harm reduction and the county clinic under developmental assessment, Dolly Parton's Imagination Library and Kaleidoscope under \"monitors my child's development\", El Telar under free school evaluation). Speech and OT providers each have their own listing and their own folder on Home. Lists of several providers now say whose number is whose, and the bilingual health list no longer shows ConnectEd Circles' website. Duplicate listings for the Olson Huff Center and ECAC were merged.",
      "source": "scripts/apply-filing-fix-2026-11-30.mjs"
