@@ -155,6 +155,18 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "Leicester Christmas Extravaganza, Dec 18 and 19",
+     "detail": "Leicester Community Center: on Friday Dec 18, parents shop for their children aged 10 and under (register first at the Sign-Up Genius link from the flyer's QR code); Saturday Dec 19 festivities need no registration. On the Events tab.",
+     "source": "scripts/apply-leicester-christmas-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
+     "what": "Listings that mixed up programs, fixed",
+     "detail": "After the IEP escalation listing showed a phone number and a sentence where its hours should be, every listing was checked for the same kinds of mistakes. Ten listings that combined two or more programs were rewritten so each program is named with its own details (the preschool offices, NC Lifespan Respite and Project C.A.R.E., We Rock the Spectrum and other play spaces, Aspire Youth & Family and two other agencies, El Centro, Apple Country and nearby county transit, and others). Three duplicates were merged (SUNSHINE Project, Samaritan's Feet, Family Justice Center). Nineteen hours fields that held phone numbers or instructions now hold only hours, and three address fields that held instructions were fixed. 170 write-ups that started mid-sentence or pointed at workbook sections were tidied. A data check now stops these mistakes from coming back.",
+     "source": "scripts/apply-listing-cleanup-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Laundry Love today, Fiesta Laundromat",
      "detail": "Monday Nov 30, 11am to last wash at 2:30pm, at Fiesta Laundromat, 615 N Merrimon Ave (N1 and N2 buses): up to 3 loads paid for, with detergent and dryer sheets. The Laundry Love listing now says its day varies instead of last Sunday of the month.",
      "source": "scripts/apply-laundry-love-2026-11-30.mjs"

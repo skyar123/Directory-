@@ -42,6 +42,22 @@ for (const r of resources.resources) {
   }
 }
 
+/* Fields that hold the wrong kind of thing (30 Nov 2026: an IEP guide showed
+   "NCDPI dispute resolution 984-236-2550. Free at every step" as its hours,
+   and listings combined two programs because a workbook cell was split in the
+   wrong place). See scripts/apply-listing-cleanup-2026-11-30.mjs. */
+const PHONE_IN = /(?:\(\d{3}\)|\b\d{3})[\s.-]\d{3}[\s.-]\d{4}\b/;
+const HOURSISH = /\b(\d{1,2}(:\d\d)?\s?(am|pm)|noon|midnight|24\/7|mon|tue|wed|thu|fri|sat|sun|daily|weekdays?|weekends?|monthly|weekly|twice|appointment|any ?time|hours|season|nov|dec|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|school days|when called|varies|vary|open|closed|dawn|dusk|dispatch|year|week)\w*/i;
+for (const r of resources.resources) {
+  const d = r.d || "", h = r.h || "", a = r.a || "";
+  if (/^(and|or|plus)\s/i.test(d) || /^[,;]/.test(d)) note(`resource ${r.id}: write-up starts mid-sentence ("${d.slice(0, 40)}"), likely two programs in one listing`);
+  if (/^\([^()]*\):/.test(d)) note(`resource ${r.id}: write-up starts with a cut-off "(...):" from the workbook`);
+  if (/\((see|ver)\s+(part\s+)?\d+(\.\d+)?[^)]*\)/i.test(`${d} ${r.note || ""}`)) note(`resource ${r.id}: points at a workbook section ("see Part ..."), which the app does not have`);
+  if (h && !HOURSISH.test(h)) note(`resource ${r.id}: hours field has no days or times ("${h.slice(0, 50)}")`);
+  if (h && PHONE_IN.test(h) && h.split(PHONE_IN).length > 2) note(`resource ${r.id}: hours field holds phone numbers ("${h.slice(0, 50)}")`);
+  if (/^(referral|apply|call|ask|start|confirm|see)\b/i.test(a)) note(`resource ${r.id}: address field holds an instruction ("${a.slice(0, 50)}")`);
+}
+
 /* food schedule */
 for (const d of food.days) {
   if (!d.sites.length) note(`food day ${d.day} has no sites`);
