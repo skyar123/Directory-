@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Nov 30 2026",
+     "what": "One listing per provider: dentists, pediatricians, camps and more",
+     "detail": "26 providers that were crammed into 10 lists now have their own listings: testing (CReATE, Roots Psychology), harm reduction (The Steady Collective, Holler), Asheville Lactation Consulting, dentists (Flossy Mountain, ABC Dental, Dr. Campbell, Black Orthodontics), pediatricians, local audiology, neurodiverse-friendly camps (Camp Lakey Gap and others) and foster and kinship closets. Where a provider already had a listing, the list's detail went there.",
+     "source": "scripts/apply-split-provider-lists-2026-11-30.mjs"
+    },
+    {
+     "date": "Nov 30 2026",
      "what": "Whole directory: filing checked, duplicates merged",
      "detail": "Every listing's SNIFF tags were checked against what the listing says: 139 wrong ones removed (for example WIC on formula samples and a milk depot, diaper banks under parenting groups and food stamps). 19 duplicate listings merged, so a search shows one full listing instead of two half-stories (Pisgah Legal, Legal Aid NC, CDSA, MAHEC Dental, Vaya and others). Vague names fixed: \"Under age 3\" is now CDSA, and \"Monday\" to \"Sunday\" are now clearly the day's food schedule. El Telar no longer shows the interpreting co-op's phone.",
      "source": "scripts/apply-filing-review-all-2026-11-30.mjs"
