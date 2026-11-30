@@ -2595,6 +2595,28 @@
      "h": 1200
     }
    ]
+  },
+  {
+   "id": "asheville-holiday-free-store-2026-12-05",
+   "date": "2026-12-05",
+   "time": "10am-4pm",
+   "kind": "event",
+   "what": "Asheville Holiday Free Store: free gifts, winter gear and household items",
+   "where": "Dr. Wesley Grant Sr. Southside Community Center, 285 Livingston St, Asheville (plenty of off-street parking)",
+   "detail": "100% free and open to everyone, whatever the household income; no donation needed and no item limits. Departments for clothing, winter gear, toys, books, tools, electronics, holiday decorations and small housewares.",
+   "note": "Nothing to sign up for is mentioned on the flyer: families just come and shop.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "img": [
+    {
+     "f": "flyers/asheville-holiday-free-store-2026.jpg",
+     "w": 819,
+     "h": 1024
+    }
+   ],
+   "src": "Flyer shared by Skylar Belt, 30 Nov 2026"
   }
  ]
 }
