@@ -2617,6 +2617,260 @@
     }
    ],
    "src": "Flyer shared by Skylar Belt, 30 Nov 2026"
+  },
+  {
+   "id": "wnc-repair-cafe-pack-2026-12-03",
+   "date": "2026-12-03",
+   "time": "10am-1pm",
+   "kind": "event",
+   "what": "WNC Repair Cafe at Pack Library: free clothing and fabric repair",
+   "where": "Pack Memorial Library, 67 Haywood St, Asheville",
+   "detail": "Volunteers repair clothing and fabric items, including backpacks and stuffed animals. Drop in any time from 10 to 1 with your well-loved items.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "wnc-repair-cafe",
+   "img": [
+    {
+     "f": "flyers/pack-poster-repair-2026.jpg",
+     "w": 650,
+     "h": 850
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "pack-winter-craft-fair-2026-12-14",
+   "date": "2026-12-14",
+   "time": "4:30-6:30pm",
+   "kind": "event",
+   "what": "Winter Craft Fair & Seasonal Celebration (Pack Library)",
+   "where": "Pack Memorial Library, 67 Haywood St, Asheville",
+   "detail": "Make your own cards, gift tags and bookmarks, with music by Pan Harmonia and cookies and hot chocolate.",
+   "note": "The date was read as Dec 14 from a blurry photo of the poster; check with Pack Library before sending a family.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "rid": "buncombe-county-public-libraries",
+   "img": [
+    {
+     "f": "flyers/pack-poster-craft-2026.jpg",
+     "w": 690,
+     "h": 890
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "bcpl-adult-winter-reading-challenge-2026-12-01",
+   "date": "2026-12-01",
+   "end": "2027-02-27",
+   "kind": "event",
+   "what": "Adult Winter Reading Challenge (Buncombe libraries)",
+   "where": "Any Buncombe County library branch",
+   "detail": "Pick up a Winter Reading Challenge sheet from any branch, complete any 10 challenges, then return it to a branch to claim a prize and be entered in the grand prize drawing.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "buncombe-county-public-libraries",
+   "img": [
+    {
+     "f": "flyers/pack-poster-reading-2026.jpg",
+     "w": 670,
+     "h": 840
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "spanish-conversation-east-asheville-2026-12-10",
+   "date": "2026-12-10",
+   "kind": "event",
+   "what": "Spanish conversation group (East Asheville Library)",
+   "where": "East Asheville Library, 3 Avon Rd, Asheville",
+   "detail": "A free conversation group, held the second Thursday of every month at the East Asheville branch.",
+   "note": "The poster gives no time: check the library calendar or ask the branch.",
+   "tags": [
+    "Free",
+    "Spanish"
+   ],
+   "rid": "buncombe-county-public-libraries",
+   "img": [
+    {
+     "f": "flyers/pack-poster-spanish-2026.jpg",
+     "w": 740,
+     "h": 900
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "spanish-conversation-east-asheville-2027-01-14",
+   "date": "2027-01-14",
+   "kind": "event",
+   "what": "Spanish conversation group (East Asheville Library)",
+   "where": "East Asheville Library, 3 Avon Rd, Asheville",
+   "detail": "A free conversation group, held the second Thursday of every month at the East Asheville branch.",
+   "note": "The poster gives no time: check the library calendar or ask the branch.",
+   "tags": [
+    "Free",
+    "Spanish"
+   ],
+   "rid": "buncombe-county-public-libraries",
+   "img": [
+    {
+     "f": "flyers/pack-poster-spanish-2026.jpg",
+     "w": 740,
+     "h": 900
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "spanish-conversation-east-asheville-2027-02-11",
+   "date": "2027-02-11",
+   "kind": "event",
+   "what": "Spanish conversation group (East Asheville Library)",
+   "where": "East Asheville Library, 3 Avon Rd, Asheville",
+   "detail": "A free conversation group, held the second Thursday of every month at the East Asheville branch.",
+   "note": "The poster gives no time: check the library calendar or ask the branch.",
+   "tags": [
+    "Free",
+    "Spanish"
+   ],
+   "rid": "buncombe-county-public-libraries",
+   "img": [
+    {
+     "f": "flyers/pack-poster-spanish-2026.jpg",
+     "w": 740,
+     "h": 900
+    }
+   ],
+   "src": "Photo of the Pack Memorial Library programs board, shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "first-chirps-weaverville-2026-12-01",
+   "date": "2026-12-01",
+   "time": "10-11am",
+   "kind": "event",
+   "what": "First Chirps: Jingle Jam (baby music, Weaverville Library)",
+   "where": "Weaverville Library, 41 N Main St, Weaverville",
+   "detail": "A free music and rhythm class for babies and young toddlers, ages 4 to 18 months, with their grown-ups. First Chirps is a Music Together class for babies and caregivers.",
+   "note": "From a parent's shared calendar, not the library's own calendar: call the Weaverville Library, 828-250-6482, to confirm and to ask about later dates.",
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "A shared Google calendar of free toddler events, screenshots shared by Skylar Belt 30 Nov 2026; Town of Weaverville events listing for Music Together First Chirps via web search, 30 Nov 2026"
+  },
+  {
+   "id": "mobile-monkey-weaverville-2026-12-03",
+   "date": "2026-12-03",
+   "time": "10:30-11:15am",
+   "kind": "event",
+   "what": "Mobile Monkey: toddler movement and stories (Weaverville Library)",
+   "where": "Weaverville Library, 41 N Main St, Weaverville",
+   "detail": "A free, short active movement and story program for toddlers 18 months to 2 years.",
+   "note": "From a parent's shared calendar, not the library's own calendar: call the Weaverville Library, 828-250-6482, to confirm and to ask about later dates.",
+   "ages": [
+    "toddler"
+   ],
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "A shared Google calendar of free toddler events, screenshots shared by Skylar Belt 30 Nov 2026"
+  },
+  {
+   "id": "wavl-really-really-free-market-2026-12-26",
+   "date": "2026-12-26",
+   "time": "1-4pm",
+   "kind": "event",
+   "what": "WAVL Really Really Free Market (West Asheville)",
+   "where": "27 Balm Grove Ave, back pavilion behind Trinity United Methodist Church, West Asheville",
+   "detail": "Monthly free market, last Saturday of the month: bring stuff, take stuff (clothes, winter gear, books, tools, food). Free walkers and wheelchairs are available too, and there is warm vegan food.",
+   "note": "Families do not need to bring anything to take something.",
+   "tags": [
+    "Free"
+   ],
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026"
+  },
+  {
+   "id": "wavl-really-really-free-market-2027-01-30",
+   "date": "2027-01-30",
+   "time": "1-4pm",
+   "kind": "event",
+   "what": "WAVL Really Really Free Market (West Asheville)",
+   "where": "27 Balm Grove Ave, back pavilion behind Trinity United Methodist Church, West Asheville",
+   "detail": "Monthly free market, last Saturday of the month: bring stuff, take stuff (clothes, winter gear, books, tools, food). Free walkers and wheelchairs are available too, and there is warm vegan food.",
+   "note": "Families do not need to bring anything to take something.",
+   "tags": [
+    "Free"
+   ],
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026"
+  },
+  {
+   "id": "budgies-free-market-2026-12-05",
+   "date": "2026-12-05",
+   "time": "noon-4pm",
+   "kind": "event",
+   "what": "Budgie's Free Monthly Market (Candler)",
+   "where": "Budgie's Bakeshop, 1808 Pisgah Hwy, Candler",
+   "detail": "Free market on the first Saturday of the month. The outdoor pantry and fridge there are open all the time.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "budgie-s-bakery-free-pantry",
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026; hours from the Budgie's listing"
+  },
+  {
+   "id": "budgies-free-market-2027-01-02",
+   "date": "2027-01-02",
+   "time": "noon-4pm",
+   "kind": "event",
+   "what": "Budgie's Free Monthly Market (Candler)",
+   "where": "Budgie's Bakeshop, 1808 Pisgah Hwy, Candler",
+   "detail": "Free market on the first Saturday of the month. The outdoor pantry and fridge there are open all the time.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "budgie-s-bakery-free-pantry",
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026; hours from the Budgie's listing"
+  },
+  {
+   "id": "asheville-humane-pet-food-2026-12-29",
+   "date": "2026-12-29",
+   "time": "2-4pm",
+   "kind": "event",
+   "what": "Free pet food and supplies (Asheville Humane Society)",
+   "where": "Asheville Humane Society, 800 Fairview Rd, Asheville",
+   "detail": "Monthly pet food and supply distribution, last Tuesday of the month. If a family cannot come, the helpline, 828-761-2008, can help arrange a pickup.",
+   "ph": "828-761-2008",
+   "tags": [
+    "Free"
+   ],
+   "rid": "asheville-humane-society",
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026"
+  },
+  {
+   "id": "asheville-humane-pet-food-2027-01-26",
+   "date": "2027-01-26",
+   "time": "2-4pm",
+   "kind": "event",
+   "what": "Free pet food and supplies (Asheville Humane Society)",
+   "where": "Asheville Humane Society, 800 Fairview Rd, Asheville",
+   "detail": "Monthly pet food and supply distribution, last Tuesday of the month. If a family cannot come, the helpline, 828-761-2008, can help arrange a pickup.",
+   "ph": "828-761-2008",
+   "tags": [
+    "Free"
+   ],
+   "rid": "asheville-humane-society",
+   "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026"
   }
  ]
 }
