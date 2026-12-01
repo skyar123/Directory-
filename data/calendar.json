@@ -4936,12 +4936,12 @@
    ],
    "fit": "family",
    "cost": "$11.50",
-   "w": "https://ashevillescience.org/early-years/",
+   "w": "https://ashevillescience.org/event/mornings-at-the-museum-five-and-under-4/",
    "rid": "asheville-museum-of-science",
-   "status": "recheck",
+   "status": "organizer",
    "time": "8-10am",
    "where": "Asheville Museum of Science, 43 Patton Ave, Asheville",
-   "detail": "A morning at the museum just for children 5 and under and their grown-ups. The time is from the museum's flyer, shared 30 Nov 2026.",
+   "detail": "Two hours of littles-only time on the museum floor for children 5 and under and their families, with STEAM Storytime and complimentary coffee and light breakfast. Online tickets are capped; a few day-of tickets are held back.",
    "img": [
     {
      "f": "flyers/mornings-at-the-museum-2026-12-04.jpg",
@@ -6327,10 +6327,23 @@
    "org": "Asheville Museum of Science",
    "fit": "family",
    "cost": "$35",
-   "w": "https://ashevillescience.org/",
+   "w": "https://ashevillescience.org/event/dinner-under-dinos-parents-night-out/",
    "rid": "asheville-museum-of-science",
-   "status": "recheck",
-   "where": "Asheville Museum of Science, 43 Patton Ave, Asheville"
+   "status": "organizer",
+   "where": "Asheville Museum of Science, 43 Patton Ave, Asheville",
+   "time": "5:30-9pm",
+   "ages": [
+    "school"
+   ],
+   "detail": "A drop-off parents' night out for children 5 to 12: cheese pizza, free exhibit play, scavenger hunts for prizes and an optional kid-friendly movie. Drop-off from 5:30pm, pick-up by 9pm (late fees after 9). Children must be able to use the bathroom on their own.",
+   "note": "Tickets on the museum's event page; questions to edu@ashevillescience.org.",
+   "img": [
+    {
+     "f": "flyers/amos-dinner-under-dinos-2026-12-11.jpg",
+     "w": 700,
+     "h": 500
+    }
+   ]
   },
   {
    "id": "pe-e0173",
@@ -7908,12 +7921,26 @@
    "date": "2026-12-21",
    "kind": "event",
    "what": "STEAM Winter Break Camp: Week 1",
-   "note": "The listing does not say where. Check the event page.",
    "org": "Asheville Museum of Science",
    "fit": "family",
-   "w": "https://ashevillescience.org/",
+   "w": "https://ashevillescience.org/event/steam-winter-break-camp/",
    "rid": "asheville-museum-of-science",
-   "status": "recheck"
+   "status": "organizer",
+   "where": "Asheville Museum of Science, 43 Patton Ave, Asheville",
+   "time": "8am-5pm",
+   "ages": [
+    "school"
+   ],
+   "cost": "$85 a day or $225 for the 3-day week; aftercare $15 a day",
+   "detail": "A winter break STEAM camp for kindergarten to 5th grade, with hands-on activities each day. Spaces are limited.",
+   "img": [
+    {
+     "f": "flyers/amos-steam-winter-camp-2026.jpg",
+     "w": 600,
+     "h": 338
+    }
+   ],
+   "end": "2026-12-23"
   },
   {
    "id": "pe-l0338",
@@ -8574,12 +8601,26 @@
    "date": "2026-12-28",
    "kind": "event",
    "what": "STEAM Winter Break Camp: Week 2",
-   "note": "The listing does not say where. Check the event page.",
    "org": "Asheville Museum of Science",
    "fit": "family",
-   "w": "https://ashevillescience.org/",
+   "w": "https://ashevillescience.org/event/steam-winter-break-camp-2/",
    "rid": "asheville-museum-of-science",
-   "status": "recheck"
+   "status": "organizer",
+   "where": "Asheville Museum of Science, 43 Patton Ave, Asheville",
+   "time": "8am-5pm",
+   "ages": [
+    "school"
+   ],
+   "cost": "$85 a day or $225 for the 3-day week; aftercare $15 a day",
+   "detail": "A winter break STEAM camp for kindergarten to 5th grade, with hands-on activities each day. Spaces are limited.",
+   "img": [
+    {
+     "f": "flyers/amos-steam-winter-camp-2026.jpg",
+     "w": 600,
+     "h": 338
+    }
+   ],
+   "end": "2026-12-30"
   },
   {
    "id": "pe-e0240",

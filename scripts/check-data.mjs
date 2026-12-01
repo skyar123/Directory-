@@ -223,6 +223,7 @@ for (const r of resources.resources) {
     if (EVIDENCE[k] && !EVIDENCE[k].test(text) && !REVIEWED.has(`${r.id} ${k}`)) note(`resource ${r.id} is filed under ${k} but nothing in it says so: check the tag`);
   }
   for (const s of r.svc || []) if (!SVCS.has(s)) note(`resource ${r.id} has unknown service tag "${s}"`);
+  if (r.until !== undefined && !isDay(r.until)) note(`resource ${r.id} has until "${r.until}", not a real YYYY-MM-DD day`);
   /* a listing that names several providers must say whose number is whose */
   if (/:\s*[^:]+,|\bproviders\b/i.test(r.n) && r.ph) {
     const nums = r.ph.split(/\s*\/\s*/);

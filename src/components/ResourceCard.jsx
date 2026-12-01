@@ -3,6 +3,7 @@ import { SECBY, NEEDBY, FIELDS, telHref } from "../data.js";
 import { VerifyBadge, MissingBits, Field } from "./bits.jsx";
 import Icon from "./Icon.jsx";
 import Flyer from "./Flyer.jsx";
+import { localToday } from "../events.js";
 
 /* What a family can be sent: only the public contact facts. Staff notes,
    details and sources stay out, because they are written for the team. */
@@ -126,6 +127,9 @@ export default function ResourceCard({ r, open, onToggle, onEdit, onVerify, onCo
   const sum = summaryOf(r);
   /* closed: name, one line, call; open (or on its own page): everything */
   const full = open || page;
+  /* a time-limited listing (a holiday meal) reached by an old link */
+  const ended = r.until && r.until < localToday()
+    ? new Date(r.until + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
 
   /* the phone's own share menu (a text message, an email), or a copy on a
      computer, with the family-safe facts only */
@@ -205,6 +209,7 @@ export default function ResourceCard({ r, open, onToggle, onEdit, onVerify, onCo
 
       {full && (
         <div className="card-body">
+          {ended && <p className="callout ended">This was for a set time and ended on {ended}. It stays here for the record.</p>}
           {r.note && <p className="callout">{r.note}</p>}
           {r.detail && <p className="detail">{r.detail}</p>}
           {!!r.img?.length && (

@@ -1295,3 +1295,4 @@ ul.plan-list { padding-left: 0; list-style: none; }
 .ev-src summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--ink-3); width: fit-content; }
 .ev-src summary:hover { color: var(--ink); }
 .ev-src .src { margin: 4px 0 0; }
+.callout.ended { background: var(--alert-tint); border-color: #F2C9C4; color: var(--alert); font-weight: 600; }

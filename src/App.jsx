@@ -213,13 +213,17 @@ export default function App() {
     return () => { live = false; };
   }, [view, cal]);
 
-  const resources = useMemo(() => {
+  const allResources = useMemo(() => {
     const all = [...BASE, ...(state.added || [])];
     /* edits saved under a merged-away id carry over to the kept row */
     const edits = { ...state.edits };
     for (const [old, kept] of Object.entries(MERGED)) if (edits[old] && !edits[kept]) edits[kept] = edits[old];
     return all.map((r) => (edits[r.id] ? { ...r, ...edits[r.id] } : r));
   }, [state]);
+  /* a time-limited listing drops out of lists, folders and search the day
+     after it ends; its own page and old links still open it */
+  const todayIso = localToday();
+  const resources = useMemo(() => allResources.filter((r) => !(r.until && r.until < todayIso)), [allResources, todayIso]);
 
   const terms = useMemo(() => norm(q).split(" ").filter(Boolean), [q]);
 
@@ -562,10 +566,10 @@ export default function App() {
   const evShown = evPlan.months.reduce((n, m) => n + m.items.length, 0);
   const evSig = [evKind, evAge, evOrg, evFlyers, evTerms.join(" ")].join("|");
   const resById = useMemo(() => {
-    const m = new Map(resources.map((r) => [r.id, r]));
+    const m = new Map(allResources.map((r) => [r.id, r]));
     for (const [old, kept] of Object.entries(MERGED)) if (!m.has(old) && m.has(kept)) m.set(old, m.get(kept));
     return m;
-  }, [resources]);
+  }, [allResources]);
 
   /* an event's "Open in the directory": the resource it links, found and
      opened in the Find view with nothing else filtering it out */
