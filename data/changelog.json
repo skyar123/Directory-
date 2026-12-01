@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Dec 1 2026",
+     "what": "Holiday Extravaganza for foster, adoptive and kinship families, Dec 5",
+     "detail": "Crossnore's WNC Holiday Extravaganza: Sat Dec 5, 8 to 10am, Big Air Trampoline Park (1626 Hendersonville Rd #160), food, jumping and play for any foster, adoptive or kinship family; RSVP asked. The Holiday Free Store (same day) now notes its holding room for families arranging a ride.",
+     "source": "scripts/apply-holiday-extravaganza-free-store-2026-12-01.mjs"
+    },
+    {
+     "date": "Dec 1 2026",
      "what": "December refresh: Thanksgiving-only listings retire themselves",
      "detail": "Listings that were only for Thanksgiving 2026 now drop out of lists, folders, search and Ask AI on their own (their pages say they ended), and wording that pointed at November dates is updated (the dads group, the pregnancy loss circle, YMCA mobile markets, Haywood Street's holiday meals).",
      "source": "scripts/apply-december-refresh-2026-12-01.mjs"
