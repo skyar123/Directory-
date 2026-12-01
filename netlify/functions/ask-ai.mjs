@@ -37,7 +37,7 @@ export const MAX_LINE = 400;
 const RESOURCES = resourcesFile.resources.map((r) => ({
   id: r.id, name: r.n, sec: r.sec, needs: r.needs || [],
   spanish: r.sp || "", tags: r.t || "", detail: r.d || "",
-  address: r.a || "", origSection: r.os || "", hours: r.h || "",
+  address: r.a || "", origSection: r.os || "", hours: r.h || "", until: r.until || "",
 }));
 /* the directory, indexed once when the function starts; each question then
    only looks things up in it */
@@ -102,7 +102,9 @@ export async function handle(req, { budgetMs = BUDGET_MS, fetchImpl = fetch, mem
        matches, not the whole directory */
     const clean = scrub(text);
     const today = localToday();
-    const found = SEARCH(clean.text);
+    const hit = SEARCH(clean.text);
+    /* a time-limited listing that has ended (a Thanksgiving meal) is not offered */
+    const found = { ...hit, resources: hit.resources.filter((r) => !(r.until && r.until < today)) };
     const when = whenAsked(clean.text, today);
     const calendar = wantsCalendar(clean.text);
     const prompt = buildPrompt({

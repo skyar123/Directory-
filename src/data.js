@@ -55,6 +55,9 @@ export const BASE = resourcesFile.resources.map((r) => ({
   img: r.img || null,
   /* hand-checked service tags (speech, ot, feeding) for the therapy folders */
   svc: r.svc || [],
+  /* last day a time-limited listing applies (a Thanksgiving meal); after it,
+     lists, folders and search leave it out, and its own page says it ended */
+  until: r.until || "",
 }));
 
 export const PEOPLE = peopleFile.people;

@@ -6671,9 +6671,10 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "Facebook post in You know You're From Marion, NC, 29 Oct 2026 (Facebook deep scrape part 4, 6 Nov 2026); review 23 Nov 2026: not found online",
+   "src": "Facebook post in You know You're From Marion, NC, 29 Oct 2026 (Facebook deep scrape part 4, 6 Nov 2026); review 23 Nov 2026: not found online; December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "The post is a donation drive and does not say how a family gets on the list. Ask through the post. A web search (23 Nov 2026) found no online listing for this; confirm by phone or with the community food guide before sending anyone.",
-   "new": true
+   "new": true,
+   "until": "2026-11-26"
   },
   {
    "id": "garren-creek-thanksgiving-boxes-swannanoa",
@@ -6696,9 +6697,10 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "Facebook post in Friends of Swannanoa, NC, 2 Nov 2026 (Facebook deep scrape part 4, 6 Nov 2026); weekly store from the WNC Free Food & Supplies community guide (tiny.cc/freeinwnc, updated 2 Oct 2026), shared by Skylar Belt 13 Nov 2026; Facebook holiday sweep shared by Skylar Belt, 16 Nov 2026 (Friends of Swannanoa, Oct 28 and Nov 2); review 23 Nov 2026: Facebook holiday sweep (16 Nov 2026), as recorded on the holiday assistance row",
+   "src": "Facebook post in Friends of Swannanoa, NC, 2 Nov 2026 (Facebook deep scrape part 4, 6 Nov 2026); weekly store from the WNC Free Food & Supplies community guide (tiny.cc/freeinwnc, updated 2 Oct 2026), shared by Skylar Belt 13 Nov 2026; Facebook holiday sweep shared by Skylar Belt, 16 Nov 2026 (Friends of Swannanoa, Oct 28 and Nov 2); review 23 Nov 2026: Facebook holiday sweep (16 Nov 2026), as recorded on the holiday assistance row; December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "Requests already outnumber the boxes. Ask before telling a family they can get one. Most Swannanoa Thanksgiving boxes were reported spoken for in mid November 2026; NC 211 is the fallback.",
-   "new": true
+   "new": true,
+   "until": "2026-11-26"
   },
   {
    "id": "24-7-crisis-lines",
@@ -7530,8 +7532,8 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; cut-off hours completed from the detail, 6 Nov 2026; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Pisgah View schedule from the county's 2025 market flyer via web search, 17 Nov 2026; cancellation from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; SNIFF tags corrected 20 Nov 2026 from the row's own text or workbook section (search audit; scripts/apply-search-tags-2026-11-20.mjs); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "Pisgah View Apartments is a regular stop (2nd and 4th Wednesdays on the county's 2025 flyer). The winter guide says the Nov 25, 2026 Pisgah View market is canceled; not confirmed online, so check the county's market calendar.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; cut-off hours completed from the detail, 6 Nov 2026; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Pisgah View schedule from the county's 2025 market flyer via web search, 17 Nov 2026; cancellation from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; SNIFF tags corrected 20 Nov 2026 from the row's own text or workbook section (search audit; scripts/apply-search-tags-2026-11-20.mjs); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
+   "note": "Pisgah View Apartments is a regular stop (2nd and 4th Wednesdays on the county's 2025 flyer).",
    "new": false
   },
   {
@@ -7660,8 +7662,8 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; phone and Wednesday hours from UMC.org, MANNA's food finder and a Buncombe County sheet via web search, 8 Nov 2026; holiday feast claims from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; 2022 feast date from Mountain Xpress via web search, 17 Nov 2026; VIII:5a tag added 17 Nov 2026 from the row's own name or description (tag audit)",
-   "note": "The winter guide says Haywood Street (and 12 Baskets) serve free feasts with coats on Black Friday, Nov 27, 10am-1pm, and Dec 25-27, and a Sunday breakfast 8:30-10:30am. None of that was confirmed online: in 2022 Haywood Street's Thanksgiving feast was the Wednesday before. Ask before telling a family.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; phone and Wednesday hours from UMC.org, MANNA's food finder and a Buncombe County sheet via web search, 8 Nov 2026; holiday feast claims from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; 2022 feast date from Mountain Xpress via web search, 17 Nov 2026; VIII:5a tag added 17 Nov 2026 from the row's own name or description (tag audit); December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
+   "note": "The winter guide says Haywood Street (and 12 Baskets) serve free feasts with coats Dec 25-27, and a Sunday breakfast 8:30-10:30am. None of that was confirmed online. Ask before telling a family.",
    "new": false
   },
   {
@@ -8183,7 +8185,7 @@
    "ph": "828-775-7081",
    "em": "",
    "w": "ymcawnc.org/schedules-7",
-   "d": "Farmers-market style, free, no questions, no limits, Spanish-speaking staff; dozens of sites in 5 counties. ymcawnc.org. Its last listed November 2026 stop is Tue Nov 24, 1pm, Hendersonville Family YMCA; check the December schedule before sending anyone. The YMCA posts a schedule PDF each month (English and Spanish) and stop announcements on its Facebook page, @ymcawnccommunityhealth. Regular stops have included the Ferguson Family YMCA in Candler, Woodfin YMCA, Hendersonville Family YMCA, Haywood Pediatrics in Clyde, Mills River Park and Madison County Cooperative Extension in Marshall.",
+   "d": "Farmers-market style, free, no questions, no limits, Spanish-speaking staff; dozens of sites in 5 counties. ymcawnc.org. Check the December schedule before sending anyone. The YMCA posts a schedule PDF each month (English and Spanish) and stop announcements on its Facebook page, @ymcawnccommunityhealth. Regular stops have included the Ferguson Family YMCA in Candler, Woodfin YMCA, Hendersonville Family YMCA, Haywood Pediatrics in Clyde, Mills River Park and Madison County Cooperative Extension in Marshall.",
    "a": "Rotating stops; see the monthly schedule",
    "h": "Varies by stop; see the monthly schedule",
    "os": "3.5 Fresh Produce Markets (free)",
@@ -8197,7 +8199,7 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; November stops from Facebook event listings, Facebook deep scrape, 6 Nov 2026; phone, schedule page and stops from YMCA WNC mobile market schedule PDFs via web search, 6 Nov 2026; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; past November stops taken out, review of 23 Nov 2026 (scripts/apply-review-2026-11-23.mjs); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; November stops from Facebook event listings, Facebook deep scrape, 6 Nov 2026; phone, schedule page and stops from YMCA WNC mobile market schedule PDFs via web search, 6 Nov 2026; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; past November stops taken out, review of 23 Nov 2026 (scripts/apply-review-2026-11-23.mjs); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "",
    "new": false
   },
@@ -12910,7 +12912,7 @@
    "ph": "",
    "em": "",
    "w": "facebook.com/groups/AshevilleNaturalMamas/permalink/28788559707464325/",
-   "d": "An intentional space for dads to build community around early childhood development and attachment, and to move from reactive to relationship-led parenting. Free, meets monthly; the next meeting was posted for 11 November 2026.",
+   "d": "An intentional space for dads to build community around early childhood development and attachment, and to move from reactive to relationship-led parenting. Free, meets monthly; the last meeting posted was 11 November 2026, so ask the poster for December's date.",
    "a": "",
    "h": "Monthly (the November meeting was 11 Nov 2026; ask the poster for the next date)",
    "os": "IV. Caregiver Support",
@@ -12924,7 +12926,7 @@
     "II:*",
     "II:5a"
    ],
-   "src": "Facebook post in Asheville Natural Mamas & Papas, 16 Oct 2026 (Facebook deep scrape part 3, 6 Nov 2026); review 23 Nov 2026: date review 23 Nov 2026: the posted meeting date has passed",
+   "src": "Facebook post in Asheville Natural Mamas & Papas, 16 Oct 2026 (Facebook deep scrape part 3, 6 Nov 2026); review 23 Nov 2026: date review 23 Nov 2026: the posted meeting date has passed; December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "The post does not name the host or the place. Message the poster through the link to ask where it meets.",
    "new": true
   },
@@ -13774,9 +13776,9 @@
    "ph": "",
    "em": "",
    "w": "facebook.com/events/979473675065211",
-   "d": "Trauma-informed support circle after pregnancy or infant loss. The Facebook listing describes an online space (listed address 494 W Main St, Sylva). Next dates: Tue Nov 24 and Tue Dec 22, 2026, 6pm. The host was not named and no web page turned up, so open the event before sharing it. Postpartum Support International also runs free virtual loss groups.",
+   "d": "Trauma-informed support circle after pregnancy or infant loss. The Facebook listing describes an online space (listed address 494 W Main St, Sylva). Next date: Tue Dec 22, 2026, 6pm. The host was not named and no web page turned up, so open the event before sharing it. Postpartum Support International also runs free virtual loss groups.",
    "a": "Online (the listing gives 494 W Main St, Sylva)",
-   "h": "Tue Nov 24 and Tue Dec 22, 2026, 6pm",
+   "h": "Next: Tue Dec 22, 2026, 6pm",
    "os": "PART 9: PREGNANCY, BIRTH, POSTPARTUM",
    "t": "",
    "lv": "",
@@ -13790,7 +13792,7 @@
     "X:*",
     "X:2"
    ],
-   "src": "Facebook event listings for 24 Nov and 22 Dec 2026, Facebook deep scrape, 6 Nov 2026; event time moved into the hours field, 6 Nov 2026",
+   "src": "Facebook event listings for 24 Nov and 22 Dec 2026, Facebook deep scrape, 6 Nov 2026; event time moved into the hours field, 6 Nov 2026; December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "",
    "new": true
   },
@@ -13870,9 +13872,10 @@
     "X:*",
     "X:12"
    ],
-   "src": "Facebook event listing, Facebook deep scrape, 6 Nov 2026; event time moved into the hours field, 6 Nov 2026; review 23 Nov 2026: date check",
+   "src": "Facebook event listing, Facebook deep scrape, 6 Nov 2026; event time moved into the hours field, 6 Nov 2026; review 23 Nov 2026: date check; December refresh, 1 Dec 2026 (scripts/apply-december-refresh-2026-12-01.mjs)",
    "note": "This meal was Saturday 14 Nov 2026 and has passed.",
-   "new": true
+   "new": true,
+   "until": "2026-11-14"
   },
   {
    "id": "free-narcan-trainings-nov-dec-2026",
