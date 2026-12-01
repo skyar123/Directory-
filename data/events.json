@@ -2604,7 +2604,7 @@
    "what": "Asheville Holiday Free Store: free gifts, winter gear and household items",
    "where": "Dr. Wesley Grant Sr. Southside Community Center, 285 Livingston St, Asheville (plenty of off-street parking)",
    "detail": "100% free and open to everyone, whatever the household income; no donation needed and no item limits. Departments for clothing, winter gear, toys, books, tools, electronics, holiday decorations and small housewares.",
-   "note": "Nothing to sign up for is mentioned on the flyer: families just come and shop.",
+   "note": "Nothing to sign up for. A holding room (limited space) keeps families' picks until 4pm while they arrange a ride.",
    "tags": [
     "Free",
     "Kids"
@@ -2616,7 +2616,7 @@
      "h": 1024
     }
    ],
-   "src": "Flyer shared by Skylar Belt, 30 Nov 2026"
+   "src": "Flyer shared by Skylar Belt, 30 Nov 2026; Asheville Parks & Recreation's Facebook post, shared by Skylar Belt 1 Dec 2026"
   },
   {
    "id": "wnc-repair-cafe-pack-2026-12-03",
@@ -2871,6 +2871,22 @@
    ],
    "rid": "asheville-humane-society",
    "src": "Free food and supplies around WNC Google calendar (freefoodwnc), read 30 Nov 2026"
+  },
+  {
+   "id": "wnc-holiday-extravaganza-foster-kinship-2026-12-05",
+   "date": "2026-12-05",
+   "time": "8-10am",
+   "kind": "event",
+   "what": "WNC Holiday Extravaganza for foster, adoptive and kinship families (Crossnore)",
+   "where": "Big Air Trampoline Park, 1626 Hendersonville Rd #160, Asheville",
+   "detail": "A holiday morning of food, jumping, play and connection for foster, adoptive and kinship families across Western North Carolina, whatever their licensing agency.",
+   "note": "RSVP is asked for: the invitation's RSVP link was not in what was shared, so call Crossnore (866-892-6213) or ask the family's agency for it.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "rid": "crossnore-communities-for-children",
+   "src": "Crossnore Communities for Children's invitation, forwarded by Vaya Partners and shared by Skylar Belt, 1 Dec 2026"
   }
  ]
 }
