@@ -67,6 +67,8 @@ matching resource. Leave past events in: the Events tab moves them under
 
 A listing that only applies for a while (a holiday meal) can carry `until`, its last day as YYYY-MM-DD: after that day the app's lists, folders and search and Ask AI leave it out, and its own page says it ended.
 
+Every build also writes the events as calendar feeds, `calendar/wnc-family-events.ics` (everything) and `calendar/wnc-team-picks.ics` (the team's picks), from `scripts/ics.mjs` via `vite.config.js`. The Events tab's "Get these events in Google Calendar" panel subscribes Google to them; Google, Apple and Outlook re-read a subscribed feed on their own, so new events reach subscribers without anyone copying them. Events that ended more than 30 days ago are left out. `node scripts/ics.mjs <dir>` builds them by hand.
+
 An event can show its flyer. Save the picture in `public/flyers/` (a JPEG
 about 1,000 to 1,200 pixels on its long side, under 450 KB, with its metadata
 stripped and any poster's name or account bar cropped off) and list it in the
