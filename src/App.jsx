@@ -12,6 +12,7 @@ import Icon, { Logo } from "./components/Icon.jsx";
 import ResourceCard from "./components/ResourceCard.jsx";
 import CraRow from "./components/CraRow.jsx";
 import EventCard from "./components/EventCard.jsx";
+import CalendarSubscribe from "./components/CalendarSubscribe.jsx";
 import AskPanel from "./components/AskPanel.jsx";
 import EventMonth from "./components/EventMonth.jsx";
 import CalendarNotes from "./components/CalendarNotes.jsx";
@@ -1092,6 +1093,7 @@ export default function App() {
             listing before you send anyone. Organizers publish a few months ahead, so a thin later month
             means not published yet.
           </p>
+          <CalendarSubscribe onCopy={copyText} />
           <div className="filters">
             {EVENT_KINDS.map(([id, label]) => (
               <Chip key={id} active={evKind === id} onClick={() => setEvKind(id)}>

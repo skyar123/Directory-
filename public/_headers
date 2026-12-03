@@ -1,0 +1,5 @@
+# Calendar feeds: served as calendars, and re-read by subscribers within hours
+/calendar/*
+  Content-Type: text/calendar; charset=utf-8
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *

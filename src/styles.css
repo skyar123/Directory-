@@ -1296,3 +1296,10 @@ ul.plan-list { padding-left: 0; list-style: none; }
 .ev-src summary:hover { color: var(--ink); }
 .ev-src .src { margin: 4px 0 0; }
 .callout.ended { background: var(--alert-tint); border-color: #F2C9C4; color: var(--alert); font-weight: 600; }
+.cal-sub { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 10px 14px; margin: 0 0 14px; }
+.cal-sub summary { cursor: pointer; font-weight: 600; color: var(--accent-ink); display: flex; align-items: center; gap: 8px; }
+.cal-sub-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.cal-sub-row > span:first-child { display: flex; flex-direction: column; }
+.cal-sub-row small { color: var(--ink-3); font-size: 12.5px; }
+.cal-sub-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.cal-sub-btns a.btn { text-decoration: none; }
