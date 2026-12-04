@@ -1,3 +1,5 @@
+import MapExport from "./MapExport.jsx";
+
 /* Everything that is not an everyday tool, grouped, so the top level stays
    at four places: Find, Today, Plan and More. */
 export const MORE_GROUPS = [
@@ -32,6 +34,10 @@ export default function MoreView({ go, bigText, setBigText, showGuide }) {
             <strong>How this works</strong><span>Show the three-step guide on Home again</span>
           </button>
         </div>
+      </div>
+      <div className="more-group">
+        <h2>Map</h2>
+        <MapExport />
       </div>
       {MORE_GROUPS.map(([g, items]) => (
         <div key={g} className="more-group">

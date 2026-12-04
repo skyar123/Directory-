@@ -19,6 +19,7 @@ const changelog = read("changelog.json");
 const food = read("food-by-day.json");
 const events = read("events.json");
 const calendar = read("calendar.json");
+const geo = read("geo.json");
 
 const sectionIds = new Set(sniff.sections.map((s) => s.id));
 const needKeys = new Set(sniff.needs.map((n) => n.key));
@@ -359,7 +360,16 @@ for (const [k, v] of Object.entries(counts)) console.log(`${String(v).padStart(5
 if (problems.length) {
   console.error(`\n${problems.length} problem(s):`);
   for (const p of problems.slice(0, 40)) console.error("  " + p);
-  if (problems.length > 40) console.error(`  ...and ${problems.length - 40} more`);
+  /* map coordinates (scripts/map.mjs): each belongs to a listing, inside WNC */
+{
+  const ids = new Set(resources.resources.map((r) => r.id));
+  for (const [id, g] of Object.entries(geo.places)) {
+    if (!ids.has(id)) note(`geo.json: ${id} is not a listing (merged or renamed? move its point)`);
+    if (!(g.lat > 34.9 && g.lat < 36.6 && g.lon > -84.4 && g.lon < -81.0)) note(`geo.json: ${id} is outside western NC (${g.lat}, ${g.lon})`);
+  }
+}
+
+if (problems.length > 40) console.error(`  ...and ${problems.length - 40} more`);
   process.exit(1);
 }
 console.log("\ndata/ is consistent");
