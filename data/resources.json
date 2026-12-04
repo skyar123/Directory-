@@ -2336,14 +2336,14 @@
    "pp": "",
    "sp": "🟠 Interpreter available",
    "spd": "Telephonic interpretation on the member line",
-   "ph": "1-800-962-9003",
+   "ph": "1-888-235-4673 (Vaya Partners ACCESS Member Services) / 1-800-962-9003 (older Vaya line)",
    "em": "",
    "w": "vayahealth.com",
    "d": "IDD Tailored Plan care coordination, 1-800-962-9003. Vaya Total Care members may get up to 12 non-medical round trips/year (groceries, WIC, legal aid). Ask for a Care Coordinator: they keep lists of which behavioral health providers have openings.",
    "a": "",
    "h": "",
    "os": "11.7 Disability Advocacy and Financial",
-   "t": "Verified 8/2026, re-checked 2 Aug 2026. Vaya Health and Partners Health Management become VAYA PARTNERS on 1 October 2026, roughly 222,000 members across 47 counties. NCDHHS approved it 22 May 2026, subject to a readiness review. Until 1 Oct NOTHING changes: keep using current Vaya member numbers, authorisations, care managers, billing, claims and contracting contacts. Get continuity confirmed IN WRITING before promising a family anything that runs past 30 September 2026. If Vaya will not confirm in writing, ask for a supervisor and document the gap for appeal.",
+   "t": "Verified 8/2026, re-checked 2 Aug 2026. Vaya Health and Partners Health Management become VAYA PARTNERS on 1 October 2026, roughly 222,000 members across 47 counties. NCDHHS approved it 22 May 2026, subject to a readiness review. Until 1 Oct NOTHING changes: keep using current Vaya member numbers, authorisations, care managers, billing, claims and contracting contacts. Get continuity confirmed IN WRITING before promising a family anything that runs past 30 September 2026. If Vaya will not confirm in writing, ask for a supervisor and document the gap for appeal. | Merger done 1 Oct 2026: see note.",
    "lv": "2026-08-01",
    "vb": "SB",
    "sec": "X",
@@ -2358,8 +2358,8 @@
     "VII:6a",
     "X:1"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; vaya-health-member-line merged in (whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs))",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; vaya-health-member-line merged in (whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)); vayapartners.org contact page and NC Medicaid letter to County DSS Directors (10 Sep 2026), via research 20 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Vaya Health and Partners Health Management merged into Vaya Partners on 1 Oct 2026. Vaya Partners' contact page lists ACCESS Member Services at 1-888-235-4673, and NC Medicaid's 10 Sep 2026 letter to DSS directors gives the same number for coverage questions; vayahealth.com and many listings here still show 1-800-962-9003. Ask practices whether they are contracted with Vaya Partners, not just Vaya Health.",
    "new": false,
    "secs": [
     "X"
@@ -2910,7 +2910,7 @@
   {
    "id": "mountain-child-advocacy-center",
    "n": "Mountain Child Advocacy Center",
-   "pp": "",
+   "pp": "Heidi Kixmiller (TF-CBT)",
    "sp": "🟡 Bilingual staff",
    "spd": "Multilingual trauma therapists",
    "ph": "828-213-9824",
@@ -2930,8 +2930,8 @@
     "II:*",
     "II:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; merged 17 Nov 2026 from 3 rows (mountain-child-advocacy-center, mountain-child-advocacy-center-2, mountain-child-advocacy-center-3); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; merged 17 Nov 2026 from 3 rows (mountain-child-advocacy-center, mountain-child-advocacy-center-2, mountain-child-advocacy-center-3); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); Skylar Belt, 29 Nov 2026 (age-7 start reported for a 6-year-old); mtncac.org Services page (program ages, Vanderbilt Park Dr), via research 20 Nov 2026; NC Child Treatment Program roster, checked 1 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Age limit reported 29 Nov 2026 (Skylar Belt): they would not start therapy with a 6-year-old until age 7. Their site lists PCIT for ages 2.0 to 7.0, TF-CBT for 3 to 18 and AF-CBT from 7, so ask which program the age-7 rule comes from. The NC Child Treatment Program roster lists Heidi Kixmiller, LCSW (TF-CBT, ages 3 to 18), 828-367-8969, at 11 Vanderbilt Park Dr. The site lists 11 Vanderbilt Park Dr, Suite A, Asheville 28803, with therapy also at the Family Justice Center, 35 Woodfin St; the workbook gave Mission Children's Hospital, 3rd floor.",
    "new": false,
    "secs": [
     "IV",
@@ -3056,7 +3056,7 @@
    "w": "mediatewnc.org",
    "d": "Court-mandated custody mediation is free (DV survivors can waive with form AOC-CV-632); The Mediation Center of WNC Family Visitation Program provides supervised visits and staggered safe exchanges so survivors never encounter the other parent.",
    "a": "50 S French Broad Ave, Suite 258",
-   "h": "",
+   "h": "Visits Tue-Thu 2-7:30pm, Fri 2-5:30pm; exchanges also Sun 4:30-5:30pm",
    "os": "PART 14: LEGAL",
    "t": "Free | Verified 8/2026. Family Visitation Program: supervised visits and safe exchanges, usually a first visit within four weeks.",
    "lv": "2026-08-01",
@@ -3070,8 +3070,8 @@
     "X:*",
     "X:3"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: OurFamilyWizard listing for The Mediation Center; Buncombe County grant report (2022-23); nccourts.gov local form 599 and custody mediation page; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "The Mediation Center (mediatewnc.org, info@mediatewnc.org) runs supervised visitation and safe exchange for families affected by domestic violence; one listing gives 40 N French Broad Ave, Suite B. A court referral form gives the Buncombe court custody mediator as 828-259-6505. A web search did not confirm 828-251-6089 or the Suite 258 address.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: OurFamilyWizard listing for The Mediation Center; Buncombe County grant report (2022-23); nccourts.gov local form 599 and custody mediation page; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); svdirectory.com Family Visitation Program listing; The Mediation Center family mediation page and Hall Booth Smith blog (Family Court 828-259-3415), via research 20 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "The Mediation Center (mediatewnc.org, info@mediatewnc.org) runs supervised visitation and safe exchange for families affected by domestic violence; one listing gives 40 N French Broad Ave, Suite B. A court referral form gives the Buncombe court custody mediator as 828-259-6505. A web search did not confirm the Suite 258 address. Research 20 Nov 2026: svdirectory.com lists the Family Visitation Program at 828-251-6089, sliding scale, with referrals from court, DSS, therapists or mediation, and the hours above. For court custody mediation, Buncombe Family Court is listed at 828-259-3415: about a 2-hour orientation (by Zoom in Buncombe), then a parents-only session. Confirm which court line families should call.",
    "new": false
   },
   {
@@ -7161,8 +7161,8 @@
     "VII:*",
     "VII:1a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; website via web search, 6 Nov 2026; RHA's newer pages still say 24/7/365 (an hours cut announced for March 2020 was reversed)",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; website via web search, 6 Nov 2026; RHA's newer pages still say 24/7/365 (an hours cut announced for March 2020 was reversed); rhahealthservices.org Same Day Access and Walk-In Crisis page (C3356: crisis center Mon-Fri 8am to 8pm, same-day access Mon-Fri 8am to 5pm), C3356 BHUC change notice (10 Mar 2020) and Crisis & Walk-In Services page, checked 3 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Walk-in hours are in question: RHA's Same Day Access page lists the Behavioral Health Crisis Center at C3356 as Mon-Fri 8am to 8pm, and an RHA notice from 10 Mar 2020 ended 24/7 walk-in urgent care there; another RHA page says it is open 7 days and to call for hours. The 828-254-2700 line answers 24/7, and RHA Mobile Crisis (1-888-573-1006) is 24/7. Call before sending anyone overnight.",
    "new": false
   },
   {
@@ -10528,23 +10528,21 @@
    "ph": "1-800-320-4157 (Children's Hope Alliance)",
    "em": "",
    "w": "",
-   "d": "Three more agencies for child and family therapy and day treatment: Aspire Youth & Family, Youth Villages and Children's Hope Alliance.",
+   "d": "Listed together in the workbook for child and family therapy and day treatment: Aspire Youth & Family, Youth Villages and Children's Hope Alliance. Checked Dec 2026: Children's Hope Alliance's Buncombe location is foster care only, with no therapy attached (Skylar Belt, 1 Dec 2026). Aspire Youth & Family serves teens: the Kids at Work! culinary skills program (828-556-1155) and outpatient substance use treatment for adolescents, adults and families in Clyde and Waynesville. Youth Villages has its own listing (828-250-3700).",
    "a": "",
    "h": "",
    "os": "8.3 Child and Family Mental Health",
-   "t": "Kids / 0-5",
-   "lv": "",
-   "vb": "",
+   "t": "Teens, Foster care | Checked 12/2026: no therapy at CHA's Buncombe location.",
+   "lv": "2026-12-01",
+   "vb": "SB",
    "sec": "II",
    "needs": [
     "II:*",
     "II:4a",
-    "II:7a",
-    "VII:*",
-    "VII:5a"
+    "VII:*"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: Teaching-Family Association listing (2020), Datanyze company profile; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "The workbook gave 828-236-2877 for these, but a web search did not confirm it for any of them. Children's Hope Alliance lists 1-800-320-4157 and an Asheville office at 60 Livingston St, Suite 100.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: Teaching-Family Association listing (2020), Datanyze company profile; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); correction from Skylar Belt, 1 Dec 2026: Children's Hope Alliance's Buncombe location is foster care only, no therapy; childrenshopealliance.org Outpatient Services page (TF-CBT, Medicaid, Mooresville school-based program), checked 1 Dec 2026; Buncombe JCPC Continuum of Services (Aspire, Kids at Work!, 828-556-1155) and rehab.com and rehabs.org (Aspire outpatient, Clyde and Waynesville), checked 29 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Children's Hope Alliance's website lists outpatient therapy with TF-CBT and Medicaid, with admissions at 844-226-8855, but that is not offered at the Buncombe location. Its school-based therapy is in Mooresville schools. The workbook's 828-236-2877 now sits on the private foster care licensing listing.",
    "new": false
   },
   {
@@ -10595,8 +10593,8 @@
     "VII:*",
     "VII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: NPI listings for Caring For Children Inc; eckerd.org CARING for Children services page; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "CARING for Children is now part of Eckerd Connects; listings give 225 E Chestnut St, Asheville, 828-450-3943, and a web search did not find 828-785-1590.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: NPI listings for Caring For Children Inc; eckerd.org CARING for Children services page; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); this directory's CARING for Children Respite Scholarship listing and Amy Hobson point-person entry (828-785-1590); eckerd.org CARING for Children Our Services page and WebMD listing, checked 29 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "CARING for Children is now part of Eckerd Connects. 828-785-1590 is the Respite Scholarship line (Amy Hobson; see that listing and her point-person entry). For outpatient therapy, the NPI registry lists Caring For Children, Inc. as a behavioral health agency at 225 E Chestnut St, Asheville, 828-450-3943; WebMD (third party) lists Medicaid accepted. Eckerd's CARING for Children services page lists only foster care, therapeutic foster care and respite. TF-CBT not confirmed; call 828-450-3943 before referring.",
    "new": false
   },
   {
@@ -10717,7 +10715,7 @@
    "ph": "828-254-5356",
    "em": "",
    "w": "",
-   "d": "On-campus counseling center, therapeutic services (828-254-5356). Also, per the guide: short-term emergency respite (up to 14 days) with Vaya Health for ages 6 to 17 with Medicaid and a mental health or mild intellectual/developmental disability diagnosis; therapeutic and family foster care for children in DSS custody, birth to 21; psychiatric residential treatment; Eliada Academy day treatment on campus; and ESTA job training for youth aging out of foster care.",
+   "d": "On-campus counseling center: now its own listing, Eliada Counseling Center (family therapy, TF-CBT, Medicaid). Also, per the guide: short-term emergency respite (up to 14 days) with Vaya Health for ages 6 to 17 with Medicaid and a mental health or mild intellectual/developmental disability diagnosis; therapeutic and family foster care for children in DSS custody, birth to 21; psychiatric residential treatment; Eliada Academy day treatment on campus; and ESTA job training for youth aging out of foster care.",
    "a": "",
    "h": "",
    "os": "8.3 Child and Family Mental Health",
@@ -10730,9 +10728,41 @@
     "II:7a",
     "RESPITE:*"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; Drive: Angel's Watch Respite Care Guide, Asheville & WNC (30 Aug 2026), citing eliada.org and Vaya Health; review 23 Nov 2026: Vaya news story on the Vaya and Eliada care facilities (2023); eliada.org (2 Compton Dr, 828-254-5356); WLOS on the Eliada counseling center; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; Drive: Angel's Watch Respite Care Guide, Asheville & WNC (30 Aug 2026), citing eliada.org and Vaya Health; review 23 Nov 2026: Vaya news story on the Vaya and Eliada care facilities (2023); eliada.org (2 Compton Dr, 828-254-5356); WLOS on the Eliada counseling center; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); counseling center moved to its own listing, 3 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
    "note": "Referrals to the Vaya and Eliada emergency respite (ages 6-17) go through Vaya, starting with Member and Recipient Services, 1-800-962-9003; the Eliada counseling center takes Medicaid.",
    "new": false
+  },
+  {
+   "id": "eliada-counseling-center",
+   "n": "Eliada Counseling Center",
+   "pp": "Luke McKenzie (clinical director); Shaun Mears",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "828-254-5356 (ask for ext. 306, Luke McKenzie, clinical director)",
+   "em": "",
+   "w": "eliada.org/therapeuticservices",
+   "d": "Outpatient counseling on the Eliada campus for children, teens and families, including families involved in foster care or dealing with trauma. Family counseling and Medicaid confirmed by phone, 1 Dec 2026 (Luke McKenzie, clinical director, returning Skylar's call). To start: fill out the inquiry form on the counseling center page (eliada.org/therapeuticservices) or call Luke's direct line, 828-254-5356 ext. 306. Offers family, individual and group therapy, Trauma-Focused CBT (TF-CBT) with a parenting-skills part, CBT, DBT, ground-based equine-assisted therapy, psychological testing, diagnostic assessments and medication management. Shaun Mears's bio lists TF-CBT and play-based work with younger children. Takes Medicaid; its Psychology Today listing names the Vaya Medicaid Tailored Plan and Healthy Blue. Intake starts with an evaluation that may include a Comprehensive Clinical Assessment (CCA); prior records are reviewed.",
+   "a": "2 Compton Dr, Asheville NC 28806 (Eliada campus)",
+   "h": "",
+   "os": "",
+   "t": "Medicaid | Verified 12/2026 by phone (Luke McKenzie): family counseling, Medicaid.",
+   "lv": "2026-12-01",
+   "vb": "SB",
+   "sec": "II",
+   "secs": [
+    "II",
+    "VII"
+   ],
+   "needs": [
+    "II:*",
+    "II:7a",
+    "VII:*",
+    "VII:2a",
+    "VII:5a"
+   ],
+   "src": "voicemail from Luke McKenzie, clinical director, returning Skylar Belt's call about family counseling, 1 Dec 2026 2:09 PM (transcript shared 3 Dec 2026): provides family counseling, accepts Medicaid, inquiry form on the counseling center page, direct line 828-254-5356 ext. 306; eliada.org Therapeutic Services page (Medicaid-covered outpatient services for children, teens and families including those in foster care; family, individual and group therapy; TF-CBT; ground-based equine; testing; inquiry form; 2 Compton Dr; intake evaluation may include a CCA), checked 20 Nov and 3 Dec 2026; eliada.org Therapists page (Shaun Mears: TF-CBT and play-based work with younger children), checked 1 Dec 2026; Psychology Today, Eliada Counseling Center listing (Vaya and Healthy Blue Medicaid), checked 29 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "The counseling center's contact page gives 894 Eliada Home Rd; the main campus address is 2 Compton Dr. Psychology Today lists a consult line, 828-426-5412 ext. 306. Ask whether Shaun Mears or another clinician does TF-CBT with a 5-year-old, and whether Medicaid covers family sessions for the family's plan.",
+   "new": true
   },
   {
    "id": "fasd-united",
@@ -10795,9 +10825,9 @@
    "spd": "Multilingual mental health professionals",
    "ph": "828-225-3100",
    "em": "",
-   "w": "fpcscorp.com",
-   "d": "828-225-3100. Also runs Enhanced Support Services deploying multilingual mental health professionals for children with ASD/IDD in home and school.",
-   "a": "",
+   "w": "clarvida.com/north-carolina/locations",
+   "d": "828-225-3100. Now operates as Clarvida (the NPI registry lists Family Preservation Services of North Carolina, LLC doing business as Clarvida at 50 Westgate Pkwy). Outpatient individual, family and group therapy for children and adults, school-based therapy, Intensive In-Home and Family Centered Treatment. Takes Medicaid; Access Family Services, the same company, says most of its clients use Medicaid. Also runs Enhanced Support Services deploying multilingual mental health professionals for children with ASD/IDD in home and school.",
+   "a": "50 Westgate Pkwy, Asheville NC 28806",
    "h": "",
    "os": "8.1 Adult Therapy, Medicaid-Friendly",
    "t": "Medicaid, Kids / 0-5",
@@ -10810,10 +10840,13 @@
     "II:*",
     "II:6a",
     "IV:*",
-    "IV:3a"
+    "IV:3a",
+    "II:7a",
+    "VII:*",
+    "VII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; clarvida.com NC Locations and Asheville pages (50 Westgate Pkwy, 828-225-3100; outpatient individual, family and group therapy for children and adults; school-based; IIH; FCT), checked 29 Nov 2026; NPI registry (Family Preservation Services of North Carolina, LLC, doing business as Clarvida), checked 29 Nov 2026; FSU field placement listing for Access Family Services (most clients use Medicaid) (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Clarvida's site says Patton Ave walk-in services moved to its Ridgefield clinic (1100 Ridgefield Blvd, Suite 190, 828-670-7723); its NC locations page lists only 50 Westgate Pkwy. Older listings: 1316 Patton Ave, 828-254-5008. Ask where walk-ins happen now and the youngest age for Intensive In-Home and Family Centered Treatment.",
    "new": false
   },
   {
@@ -10883,7 +10916,7 @@
    "a": "125 Hendersonville Rd",
    "h": "",
    "os": "8.1 Adult Therapy, Medicaid-Friendly",
-   "t": "Sliding scale, Medicaid | Verified 8/2026. Dental 828-252-4290. Psychiatry 828-398-3601.",
+   "t": "Sliding scale, Medicaid | Verified 8/2026. Dental 828-252-4290. Psychiatry 828-398-3601. No family therapy (Skylar, Dec 2026).",
    "lv": "2026-08-01",
    "vb": "SB",
    "sec": "VII",
@@ -10897,8 +10930,8 @@
     "VII:1a",
     "VII:3a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: MAHEC locations page: 125 Hendersonville Rd, 828-398-3601; mahec-psychiatry merged in (whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs))",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: MAHEC locations page: 125 Hendersonville Rd, 828-398-3601; mahec-psychiatry merged in (whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)); correction from Skylar Belt, 1 Dec 2026: no family therapy; mahec.net/psychiatry/our-providers, checked 1 Dec 2026; Gmail: \"If they go to MAHEC-MAHEC therapy\" (Gabriel Guyton, 30 Dec 2025) (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Per Skylar Belt, 1 Dec 2026: MAHEC does not provide family therapy. The TF-CBT clinician on its provider page (Jennifer \"Jenny\" Combs, LCSW) is a school-based therapist in McDowell County. Intake: patients of a MAHEC family medicine practice ask their doctor for a referral to a family medicine therapist; everyone else calls MAHEC Psychiatry for an assessment. No crisis services; ask about wait times.",
    "new": false,
    "secs": [
     "VII"
@@ -11154,24 +11187,34 @@
   {
    "id": "rha-health-services",
    "n": "RHA Health Services",
-   "pp": "",
+   "pp": "Helen White, LCSW (TF-CBT)",
    "sp": "🟠 Interpreter available",
    "spd": "Federally or publicly funded: a free qualified interpreter must be provided on request. Ask for one when you call.",
    "ph": "828-254-2700",
    "em": "",
    "w": "rhahealthservices.org",
-   "d": "828-254-2700, 24/7 walk-in, safety-net backup. Peer support at the C3 Comprehensive Care Center, 356 Biltmore Ave.",
+   "d": "828-254-2700, 24/7 walk-in, safety-net backup. Peer support at the C3 Comprehensive Care Center, 356 Biltmore Ave. Outpatient therapy at C3356 for children and adults: individual, group and family therapy, Trauma-Focused CBT (TF-CBT), telehealth for individual, group and family therapy, and school-based services. Takes Medicaid, Medicare and NC Health Choice; self-refer by calling or walking in. Same-day access (walk in for an assessment, no appointment): RHA's site lists Mon-Fri 8am to 5pm, upstairs at C3356; Child First notes from Sep 2026 say 8am to 2pm, so go early. Helen White, LCSW, is on the NC Child Treatment Program roster for TF-CBT (ages 3 to 18), 828-713-2627. RHA Child First (ages 0 to 5) is its own listing.",
    "a": "356 Biltmore Ave",
    "h": "24/7",
    "os": "8.1 Adult Therapy, Medicaid-Friendly",
-   "t": "24/7, Medicaid, Walk-in",
+   "t": "24/7, Medicaid, Walk-in | TF-CBT (Helen White)",
    "lv": "",
    "vb": "",
    "sec": "VII",
-   "needs": [],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; website via web search, 6 Nov 2026; RHA's newer pages still say 24/7/365 (an hours cut announced for March 2020 was reversed); also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)",
-   "note": "",
-   "new": false
+   "needs": [
+    "II:*",
+    "II:7a",
+    "VII:*",
+    "VII:2a",
+    "VII:5a"
+   ],
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; website via web search, 6 Nov 2026; RHA's newer pages still say 24/7/365 (an hours cut announced for March 2020 was reversed); also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs); rhahealthservices.org C3356 and outpatient pages (Medicaid, self-referral, family therapy, TF-CBT, telehealth, school-based), checked 1 Dec 2026; NC Child Treatment Program roster (Helen White), checked 1 Dec 2026; Drive: Caseload Clinical Case Synthesis, 29 Sep 2026 (same-day access weekdays 8 to 2); rhahealthservices.org Same Day Access and Walk-In Crisis page (C3356: crisis center Mon-Fri 8am to 8pm, same-day access Mon-Fri 8am to 5pm), C3356 BHUC change notice (10 Mar 2020) and Crisis & Walk-In Services page, checked 3 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Walk-in hours are in question: RHA's Same Day Access page lists the Behavioral Health Crisis Center at C3356 as Mon-Fri 8am to 8pm, and an RHA notice from 10 Mar 2020 ended 24/7 walk-in urgent care there; another RHA page says it is open 7 days and to call for hours. The 828-254-2700 line answers 24/7, and RHA Mobile Crisis (1-888-573-1006) is 24/7. Call before sending anyone overnight.",
+   "new": false,
+   "secs": [
+    "VII",
+    "II"
+   ]
   },
   {
    "id": "recovery-meetings-mcdowell-county",
@@ -11437,7 +11480,7 @@
    "ph": "828-827-7239",
    "em": "",
    "w": "traumatherapync.com",
-   "d": "5 Ravenscroft Dr, 828-827-7239. Takes Vaya Medicaid; free 15-minute consult; telehealth. David Wilder, LCMHC (trauma, stress, shutdown patterns, ACT, therapy dog). Katarina Wittekind, LCSW (somatic body-based trauma work, grief, caregiver exhaustion). Sarah Anderson, LCMHCS. Sarah Anderson, LCMHCS, is certified in Child-Parent Psychotherapy (CPP) and sees ages 2 to 18, using Triple P and Conscious Discipline. Per the June 2026 handout the practice takes Healthy Blue, Vaya and WellCare Medicaid as well as self-pay.",
+   "d": "5 Ravenscroft Dr, 828-827-7239. Takes Vaya Medicaid; free 15-minute consult; telehealth. David Wilder, LCMHC (trauma, stress, shutdown patterns, ACT, therapy dog). Katarina Wittekind, LCSW (somatic body-based trauma work, grief, caregiver exhaustion). Sarah Anderson, LCMHCS, is certified in Child-Parent Psychotherapy (CPP) and sees ages 2 to 18, using Triple P and Conscious Discipline. Per the June 2026 handout the practice takes Healthy Blue, Vaya and WellCare Medicaid as well as self-pay. The site's insurance page lists Medicaid (Healthy Blue, Vaya, Carolina Complete, AmeriHealth, UHC); couples and family therapy is private pay only ($185). Sarah Anderson's page gives the Child & Adolescent Program at 6 Brooklet St, Asheville. Taylor Gray sees ages 4 and up (play therapy, trauma-informed). Amber Lapham, LCMHC, appears under PCIT on Psychology Today.",
    "a": "5 Ravenscroft Dr",
    "h": "",
    "os": "8.1 Adult Therapy, Medicaid-Friendly",
@@ -11452,36 +11495,37 @@
     "VII:1a",
     "VII:2a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Drive: Therapy & Mental Health Resources for foster families (Child First handout, Jun 2026); whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Drive: Therapy & Mental Health Resources for foster families (Child First handout, Jun 2026); whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs); traumatherapync.com Insurance & Fees page (Medicaid plans; couples and family therapy private pay only, $185) and Sarah Anderson and Taylor Gray pages, checked 1 Dec 2026; Psychology Today PCIT listing (Amber Lapham), checked 20 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "For a child under 6, ask whether CPP with Sarah Anderson bills to Medicaid as the child's own therapy, since family therapy there is private pay. TF-CBT is not listed for Sarah.",
    "new": false
   },
   {
    "id": "your-next-chapter-counseling",
    "n": "Your Next Chapter Counseling",
-   "pp": "Derek Martinez; Samantha Morgan",
+   "pp": "Katie (intake); Derek Martinez; Samantha Morgan",
    "sp": "🟠 Interpreter available",
    "spd": "Federally or publicly funded: a free qualified interpreter must be provided on request. Ask for one when you call.",
-   "ph": "828-268-3339",
+   "ph": "828-392-6097 (main, call or text) / 828-845-8731 (Samantha Morgan) / 828-268-3339 (Derek Martinez)",
    "em": "",
    "w": "yournextchaptercounseling.com",
-   "d": "Montford Ave: Derek Martinez, LCMHC, 828-268-3339 (anxiety, feeling stuck, acceptance work); Samantha Morgan, LCSW (complex trauma; shame-free space for kids and adults). Samantha Morgan, LCSW, is certified in Child-Parent Psychotherapy (CPP) and EMDR, with a focus on complex trauma, attachment disruption and early childhood; about $150 a session, takes major commercial insurance (per the June 2026 handout).",
-   "a": "",
-   "h": "",
+   "d": "Family therapy is offered: confirmed by phone, Dec 2026 (Katie, returning Skylar's voicemail). To start, go to yournextchaptercounseling.com and press Book a Free Consult (top right). The therapist matching tool asks what you are looking for: choose family therapy, then fill in the form (what you want therapy for, your schedule). Someone calls back to match a therapist, then you book a free 15-minute consultation to see if it is a good fit. Questions: call or text 828-392-6097. In network with Healthy Blue, AmeriHealth Caritas, Carolina Complete Health, UHC Community Plan, WellCare (now part of Carolina Complete Health) and Vaya (homepage list). Offices at 440 Montford Ave in Asheville, plus Hendersonville and Waynesville; every service in person or online. Play-based work for young children and whole-family sessions; affirming care for all identities, relationships, and family structures. Derek Martinez, LCMHC, 828-268-3339 (anxiety, feeling stuck, acceptance work). Samantha Morgan, LCSW, 828-845-8731 (complex trauma; a shame-free space for kids and adults): certified in Child-Parent Psychotherapy (CPP) and EMDR, with advanced training for ages 0 to 5 and their caregivers and a focus on attachment disruption and early childhood; no after-school openings right now.",
+   "a": "440 Montford Ave, Asheville NC 28801",
+   "h": "Mon-Fri (no evenings listed)",
    "os": "8.1 Adult Therapy, Medicaid-Friendly",
-   "t": "Free, Medicaid, Kids / 0-5",
-   "lv": "",
-   "vb": "",
+   "t": "Medicaid, Kids / 0-5 | Verified 12/2026 by phone: family therapy offered.",
+   "lv": "2026-12-03",
+   "vb": "SB",
    "sec": "VII",
    "needs": [
     "II:*",
     "II:7a",
     "VII:*",
     "VII:1a",
-    "VII:2a"
+    "VII:2a",
+    "VII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Drive: Therapy & Mental Health Resources for foster families (Child First handout, Jun 2026); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Drive: Therapy & Mental Health Resources for foster families (Child First handout, Jun 2026); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); voicemail from Katie at Your Next Chapter Counseling (from 828-392-6097) returning Skylar Belt's family therapy voicemail, transcript shared 3 Dec 2026: family therapy offered, Book a Free Consult, therapist matching tool, 15-minute consultation, call or text this number; yournextchaptercounseling.com homepage (phone, in-network plans, offices, in person or online, affirming care), checked 20 Nov 2026; Psychology Today, Samantha Morgan profile (CPP, EMDR, ages 0 to 5 training, insurance, 828-845-8731, no after-school openings), checked 1 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Medicaid for Samantha Morgan: her Psychology Today listing shows Medicaid (AmeriHealth Caritas, Carolina Complete Health); the June 2026 handout said about $150 a session with major commercial insurance. Ask which clinicians take the family's plan, and whether Medicaid covers family sessions. Other number seen: 828-708-7088 (contact page). Confirm that \"VAYA Health\" on their list means Vaya Partners.",
    "new": false
   },
   {
@@ -13038,14 +13082,43 @@
    "pp": "",
    "lv": "",
    "vb": "",
-   "src": "Carolina Pediatric Therapy research doc pasted in chat, 24 Aug 2026 (cites carolinapeds.com). UNVERIFIED by phone.; main line from the NPI registry and business directories via web search, 8 Nov 2026",
-   "note": "NOT YET CALLED. Addresses, prices, and service list come from the pasted research doc, not from a call. Confirm intake, waitlist, Medicaid, and Spanish before giving to a family.",
+   "src": "Carolina Pediatric Therapy research doc pasted in chat, 24 Aug 2026 (cites carolinapeds.com). UNVERIFIED by phone.; main line from the NPI registry and business directories via web search, 8 Nov 2026; pointer to the behavioral health listing, 3 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "NOT YET CALLED. Addresses, prices, and service list come from the pasted research doc, not from a call. Confirm intake, waitlist, Medicaid, and Spanish before giving to a family. Behavioral health (TF-CBT, Triple P, birth to 5 program) has its own listing: Carolina Pediatric Therapy - behavioral health.",
    "new": true,
    "svc": [
     "speech",
     "ot",
     "feeding"
    ]
+  },
+  {
+   "id": "carolina-pediatric-therapy-behavioral-health",
+   "n": "Carolina Pediatric Therapy - behavioral health (TF-CBT, Triple P)",
+   "pp": "",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "828-398-0043 (Asheville clinic, scheduling) / 828-670-8056 (main line)",
+   "em": "",
+   "w": "carolinapeds.com/pediatric-behavioral-health",
+   "d": "Behavioral health therapy for children with parents involved: Trauma-Focused CBT (TF-CBT), Triple P (Positive Parenting Program), CBT and mindfulness, for concerns including traumatic stress. Two age programs: birth to 5, and 6 to 12. Therapists work with parents on techniques for their child's needs. The first visit runs about 90 minutes. The child therapy team accepts North Carolina Medicaid; the site says Medicaid covers the entire cost of the evaluation and ongoing therapy. Virtual therapy offered.",
+   "a": "9 W Summit Ave, Asheville NC 28803",
+   "h": "",
+   "os": "",
+   "t": "Kids / 0-5, Medicaid | Therapy | Telehealth | NEEDS A CALL",
+   "lv": "",
+   "vb": "",
+   "sec": "II",
+   "secs": [
+    "II"
+   ],
+   "needs": [
+    "II:*",
+    "II:5a",
+    "II:7a"
+   ],
+   "src": "carolinapeds.com homepage (child therapy team accepts NC Medicaid; Medicaid covers the entire cost; Asheville clinic 9 W Summit Ave, 828-398-0043; virtual therapy) and Pediatric Behavioral Health page (TF-CBT and Triple P; Birth to Five and Six to Twelve programs; therapists work with parents; 90-minute first visit), checked 1 Dec 2026; main line from the other Carolina Pediatric Therapy listings (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Not yet called. The site does not say which clinics have behavioral health staff: ask for a TF-CBT clinician at the Asheville clinic, which Medicaid plans, the wait, and whether a parent and child can be seen together.",
+   "new": true
   },
   {
    "n": "Carolina Pediatric Therapy - East Asheville",
@@ -14691,27 +14764,95 @@
   },
   {
    "id": "flourish",
-   "n": "Flourish: Counseling",
-   "pp": "",
+   "n": "Flourish Counseling & Wellness",
+   "pp": "Lakota Gillespie; Jane Argodale; Molly Gordon (the Medicaid clinicians)",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source. Ask when you call.",
-   "ph": "",
+   "ph": "828-532-6717 (call or text)",
    "em": "",
    "w": "flourishasheville.com",
-   "d": "Children, teens, and adults; BPFC notes only select Medicaid plans and clinicians. Verify directly.",
-   "a": "",
+   "d": "Counseling for children (from preschool), teens and adults: child counseling, trauma recovery, anxiety and OCD, depression, ADHD, autism, EMDR, ERP, equine-assisted and expressive arts therapy, Safe and Sound Protocol, LGBTQIA+ services. Telehealth anywhere in North Carolina. For a child, the intake expects the child and at least one parent or guardian, followed by a parent-only session. Family therapy is not listed as a service on the site, but the FAQ lists the family session code (90847) and a parenting session code without the child (90846). Medicaid: only some clinicians are in network, with Healthy Blue, UHC Community Plan, WellCare (now part of Carolina Complete Health) and AmeriHealth Caritas; the Medicaid clinicians are Lakota Gillespie, Jane Argodale and Molly Gordon. Not in network with Vaya Medicaid.",
+   "a": "34 Orange St, Asheville NC 28801",
    "h": "",
    "os": "Public Edition: Mental Health, Recovery & Wellness",
-   "t": "",
+   "t": "Medicaid, Kids / 0-5 | NEEDS A CALL",
    "lv": "",
    "vb": "",
    "sec": "VII",
    "needs": [
     "VII:*",
-    "VII:2a"
+    "VII:2a",
+    "II:*",
+    "II:7a"
    ],
-   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details",
-   "note": "",
+   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details; flourishasheville.com homepage and FAQ, checked 3 Dec 2026 (services, telehealth, child intake with a parent, 90847 and 90846, Medicaid plans and clinicians, not Vaya, 828-532-6717, 34 Orange St); 20 Nov 2026 research (a therapist's page saying insurance cannot be used for family counseling) (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Someone recommended it to Skylar (Dec 2026); not yet called. Ask whether Medicaid covers family sessions with one of the three Medicaid clinicians and what ages they see. An earlier check (20 Nov 2026) found one therapist's page saying insurance cannot be used for couples or family counseling. Not an option for Vaya Partners members.",
+   "new": true,
+   "secs": [
+    "VII",
+    "II"
+   ]
+  },
+  {
+   "id": "ellie-mental-health-asheville-central",
+   "n": "Ellie Mental Health (Asheville-Central)",
+   "pp": "",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "828-393-0902",
+   "em": "",
+   "w": "elliementalhealth.com/locations/asheville-central-nc",
+   "d": "Outpatient therapy clinic with evening hours and telehealth. Approaches listed include Trauma-Focused CBT (TF-CBT), play therapy and sand tray. This clinic's service list shows individual and couples/marriage therapy; family therapy is on Ellie's site-wide menu but not on this clinic's list. Its insurance list includes Vaya, Partners, Healthy Blue, AmeriHealth Caritas and UHC Community Plan Medicaid, and Carolina Complete Health. Reasons people come include co-parenting and adoption or foster care.",
+   "a": "77 Central Ave, Suite C, Asheville NC 28801",
+   "h": "Mon-Fri 8am-8pm",
+   "os": "",
+   "t": "Medicaid, Evening / weekend | TF-CBT | NEEDS A CALL",
+   "lv": "",
+   "vb": "",
+   "sec": "VII",
+   "secs": [
+    "VII",
+    "II"
+   ],
+   "needs": [
+    "VII:*",
+    "VII:2a",
+    "II:*",
+    "II:7a"
+   ],
+   "src": "elliementalhealth.com Asheville-Central location page (phone, address, hours, insurance list, services, approaches, visit reasons; telehealth at all locations per FAQ), checked 29 Nov and 1 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Not yet called. No child ages are listed: ask for a therapist who sees young children and whether a parent can join sessions. Psychology Today lists 828-547-2408; ThrivingCampus (third party) says it is not in network with any plan, which conflicts with Ellie's own list.",
+   "new": true
+  },
+  {
+   "id": "jessie-cave-lcmhc",
+   "n": "Jessie Cave, LCMHC (TF-CBT)",
+   "pp": "Jessie Cave",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "828-622-4147",
+   "em": "",
+   "w": "psychologytoday.com/us/therapists/jessie-cave-asheville-nc/1712375",
+   "d": "Private practice therapist certified in Trauma-Focused CBT (TF-CBT); works with adults, teens, children and families. In person in Asheville or by video; available most days and early evenings. Psychology Today lists Medicaid among the insurance she takes.",
+   "a": "29 College Place, Asheville NC",
+   "h": "",
+   "os": "",
+   "t": "Medicaid, Evening / weekend | TF-CBT | NEEDS A CALL",
+   "lv": "",
+   "vb": "",
+   "sec": "VII",
+   "secs": [
+    "VII",
+    "II"
+   ],
+   "needs": [
+    "VII:*",
+    "VII:2a",
+    "II:*",
+    "II:7a"
+   ],
+   "src": "Psychology Today, Jessie Cave profile (TF-CBT certification; adults, teens, children and families; insurance including Medicaid; most days and early evenings; in person and video; 29 College Place; 828-622-4147), checked 1 Dec 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Not yet called. Ask the youngest age she sees, which Medicaid plans, whether she does family sessions, and openings.",
    "new": true
   },
   {
@@ -14746,11 +14887,11 @@
    "pp": "",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source. Ask when you call.",
-   "ph": "",
+   "ph": "828-670-7723 (Ridgefield clinic) / 828-225-3100 (Westgate office)",
    "em": "",
    "w": "clarvida.com/locations/asheville-ridgefield",
    "d": "Child/adolescent and adult behavioral-health services including medication management and therapy. Confirm referrals and panels.",
-   "a": "",
+   "a": "1100 Ridgefield Blvd, Suite 190, Asheville NC 28806",
    "h": "",
    "os": "Public Edition: Mental Health, Recovery & Wellness",
    "t": "",
@@ -14761,8 +14902,8 @@
     "VII:*",
     "VII:3a"
    ],
-   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details",
-   "note": "",
+   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details; clarvida.com Ridgefield and NC Locations pages; NPI registry, checked 29 Nov 2026 (scripts/apply-family-therapy-tfcbt-2026-12-03.mjs)",
+   "note": "Clarvida is the company behind Family Preservation Services and Access Family Services (both have listings here). Its site says the Patton Ave walk-ins moved to this Ridgefield clinic; its NC locations page lists the Westgate office (50 Westgate Pkwy, 828-225-3100).",
    "new": true
   },
   {

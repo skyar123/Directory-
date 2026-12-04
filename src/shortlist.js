@@ -215,11 +215,13 @@ const OUTSIDE_WEIGHT = 0.75;
 export const isOutside = (r) => OUTSIDE.test(norm(`${r.name} ${r.address}`));
 
 /* Shorthand people type, spelled out before searching: "OT" was matching
-   every word with "ot" in it, and "Black Mtn" found Black hair care. */
+   every word with "ot" in it, and "Black Mtn" found Black hair care.
+   "tfcbt" (no hyphen) found nothing, since listings write TF-CBT. */
 const SHORTHAND = [
   [/\bot\b/g, "occupational therapy"], [/\bpt\b/g, "physical therapy"], [/\bslp\b/g, "speech therapy"],
   [/\bmtn\b/g, "mountain"], [/\bavl\b/g, "asheville"], [/\bdv\b/g, "domestic violence"],
   [/\bhendo\b/g, "hendersonville"], [/\bw ?ash(eville)?\b/g, "west asheville"],
+  [/\btfcbt\b/g, "tf cbt"],
 ];
 export const expandShorthand = (text) => SHORTHAND.reduce((t, [re, w]) => t.replace(re, w), norm(text));
 
