@@ -1,0 +1,1359 @@
+{
+ "meta": {
+  "source": "US Census Bureau geocoder (geocoding.geo.census.gov), batch, benchmark Public_AR_Current",
+  "generated": "2026-12-04",
+  "note": "Coordinates for listings with a street address. A listing missing here has no street address, or the geocoder could not match it; it is left off the map, not guessed."
+ },
+ "places": {
+  "st-marys-drive-food-pantry": {
+   "lat": 35.35554,
+   "lon": -82.428934,
+   "matched": "186 SAINT MARYS DR, HENDERSONVILLE, NC, 28792"
+  },
+  "campfire-behavioral-health-campfire-aba-no-w": {
+   "lat": 35.6089,
+   "lon": -82.552685,
+   "matched": "15 HENRIETTA ST, ASHEVILLE, NC, 28801"
+  },
+  "daymark-recovery-services": {
+   "lat": 35.585369,
+   "lon": -82.551535,
+   "matched": "277 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "we-rock-the-spectrum": {
+   "lat": 35.508078,
+   "lon": -82.52418,
+   "matched": "63 TURTLE CREEK DR, ASHEVILLE, NC, 28803"
+  },
+  "ywca-getting-ahead": {
+   "lat": 35.587774,
+   "lon": -82.559379,
+   "matched": "185 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "biltmore-church-of-christ-pantry": {
+   "lat": 35.550923,
+   "lon": -82.534565,
+   "matched": "823 FAIRVIEW ST, ASHEVILLE, NC, 28803"
+  },
+  "biltmore-umc-rent-relief": {
+   "lat": 35.556876,
+   "lon": -82.537996,
+   "matched": "376 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "wnc-community-health-services-minnie-jones-h": {
+   "lat": 35.58615,
+   "lon": -82.551754,
+   "matched": "257 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "blue-ridge-pediatric-dentistry": {
+   "lat": 35.636562,
+   "lon": -82.575332,
+   "matched": "218 ELKWOOD AVE, ASHEVILLE, NC, 28804"
+  },
+  "full-circle-wellness-free-pantry": {
+   "lat": 35.335289,
+   "lon": -82.443281,
+   "matched": "1915 GEORGE ST, HENDERSONVILLE, NC, 28792"
+  },
+  "giving-goods-hub-marion": {
+   "lat": 35.688053,
+   "lon": -82.090939,
+   "matched": "334 AB ELLIOTT RD, MARION, NC, 28752"
+  },
+  "caiyalynn-burrell-child-crisis-center": {
+   "lat": 35.585369,
+   "lon": -82.551535,
+   "matched": "277 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "renew-nc-single-family-housing": {
+   "lat": 35.591211,
+   "lon": -82.554988,
+   "matched": "94 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "mission-children-s-specialists-olson-huff-ce": {
+   "lat": 35.555467,
+   "lon": -82.538963,
+   "matched": "11 VANDERBILT PARK DR, ASHEVILLE, NC, 28803"
+  },
+  "loves-kitchen-hendersonville": {
+   "lat": 35.317325,
+   "lon": -82.463058,
+   "matched": "312 5TH AVE W, HENDERSONVILLE, NC, 28739"
+  },
+  "nc-pre-k-head-start-unified-application": {
+   "lat": 35.592181,
+   "lon": -82.556464,
+   "matched": "53 ASHELAND AVE, ASHEVILLE, NC, 28801"
+  },
+  "dental-on-livingston-wncchs-abccm": {
+   "lat": 35.577405,
+   "lon": -82.557908,
+   "matched": "155 LIVINGSTON ST, ASHEVILLE, NC, 28801"
+  },
+  "buladean-health-clinic": {
+   "lat": 36.104978,
+   "lon": -82.195008,
+   "matched": "12190 STATE HWY 226, BAKERSVILLE, NC, 28705"
+  },
+  "feeding-difficulties-and-food-refusal-where": {
+   "lat": 35.555467,
+   "lon": -82.538963,
+   "matched": "11 VANDERBILT PARK DR, ASHEVILLE, NC, 28803"
+  },
+  "east-asheville-welcome-table-groce": {
+   "lat": 35.58936,
+   "lon": -82.499664,
+   "matched": "954 TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "buncombe-county-health-human-services": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "leicester-library-pantry-manna": {
+   "lat": 35.658281,
+   "lon": -82.693352,
+   "matched": "1561 ALEXANDER RD, LEICESTER, NC, 28748"
+  },
+  "catholic-charities": {
+   "lat": 35.601519,
+   "lon": -82.551424,
+   "matched": "50 ORANGE ST, ASHEVILLE, NC, 28801"
+  },
+  "first-presbyterian-child-care-center": {
+   "lat": 35.593378,
+   "lon": -82.553124,
+   "matched": "40 CHURCH ST, ASHEVILLE, NC, 28801"
+  },
+  "ahope-day-center-homeward-bound": {
+   "lat": 35.593753,
+   "lon": -82.560116,
+   "matched": "19 N ANN ST, ASHEVILLE, NC, 28801"
+  },
+  "eliada-child-development-center": {
+   "lat": 35.594472,
+   "lon": -82.617832,
+   "matched": "2 COMPTON DR, ASHEVILLE, NC, 28806"
+  },
+  "kids-garden-asheville": {
+   "lat": 35.583397,
+   "lon": -82.525792,
+   "matched": "4 S TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "mutual-aid-wellness-collective-clinic": {
+   "lat": 35.57871,
+   "lon": -82.588351,
+   "matched": "610 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "christine-w-avery-learning-center": {
+   "lat": 35.594422,
+   "lon": -82.564015,
+   "matched": "135 HILL ST, ASHEVILLE, NC, 28801"
+  },
+  "seek-healing": {
+   "lat": 35.5912,
+   "lon": -82.558887,
+   "matched": "50 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "holy-cow-food-truck-haywood": {
+   "lat": 35.472258,
+   "lon": -83.004286,
+   "matched": "179 HEMLOCK ST, WAYNESVILLE, NC, 28786"
+  },
+  "burton-street-community-center": {
+   "lat": 35.582913,
+   "lon": -82.583948,
+   "matched": "134 BURTON ST, ASHEVILLE, NC, 28806"
+  },
+  "appalachian-mountain-community-health-center": {
+   "lat": 35.583822,
+   "lon": -82.555466,
+   "matched": "7 MCDOWELL ST, ASHEVILLE, NC, 28801"
+  },
+  "mountain-bizworks": {
+   "lat": 35.591276,
+   "lon": -82.551868,
+   "matched": "153 S LEXINGTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "isaac-dickson-elementary-acs-preschool-nc-pr": {
+   "lat": 35.57832,
+   "lon": -82.583522,
+   "matched": "441 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "irene-wortham-early-learning-center": {
+   "lat": 35.549519,
+   "lon": -82.534173,
+   "matched": "916 W CHAPEL RD, ASHEVILLE, NC, 28803"
+  },
+  "foothills-food-hub": {
+   "lat": 35.668246,
+   "lon": -81.967685,
+   "matched": "608 JACKTOWN RD, MARION, NC, 28752"
+  },
+  "healing-hearts-medical-family-therapy-associ": {
+   "lat": 35.555465,
+   "lon": -82.538873,
+   "matched": "9 VANDERBILT PARK DR, ASHEVILLE, NC, 28803"
+  },
+  "emma-umc-pantry": {
+   "lat": 35.605856,
+   "lon": -82.590242,
+   "matched": "55 ADAMS HILL RD, ASHEVILLE, NC, 28806"
+  },
+  "campaign-for-southern-equality": {
+   "lat": 35.598071,
+   "lon": -82.547859,
+   "matched": "20 OAK ST, ASHEVILLE, NC, 28801"
+  },
+  "cenzontle-language-justice-cooperative": {
+   "lat": 35.597141,
+   "lon": -82.601176,
+   "matched": "17 WESTSIDE DR, ASHEVILLE, NC, 28806"
+  },
+  "little-smiles-day-with-santa-arden-2026-12-12": {
+   "lat": 35.480852,
+   "lon": -82.524509,
+   "matched": "2160 HENDERSONVILLE RD, ARDEN, NC, 28704"
+  },
+  "whole-family-therapy-center": {
+   "lat": 35.704898,
+   "lon": -82.581072,
+   "matched": "4 NORTHCREST RD, WEAVERVILLE, NC, 28787"
+  },
+  "south-french-broad-free-fridge": {
+   "lat": 35.58022,
+   "lon": -82.559747,
+   "matched": "382 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "safe-shelter": {
+   "lat": 35.579769,
+   "lon": -82.587839,
+   "matched": "27 BALM GROVE AVE, ASHEVILLE, NC, 28806"
+  },
+  "free-narcan-trainings-nov-dec-2026": {
+   "lat": 35.586452,
+   "lon": -82.556212,
+   "matched": "216 ASHELAND AVE, ASHEVILLE, NC, 28801"
+  },
+  "social-security-administration": {
+   "lat": 35.598787,
+   "lon": -82.529059,
+   "matched": "800 CENTRE PARK DR, ASHEVILLE, NC, 28805"
+  },
+  "estes-resource-center": {
+   "lat": 35.487364,
+   "lon": -82.537941,
+   "matched": "275 OVERLOOK RD, ASHEVILLE, NC, 28803"
+  },
+  "all-souls-counseling-center": {
+   "lat": 35.601463,
+   "lon": -82.545259,
+   "matched": "35 ARLINGTON ST, ASHEVILLE, NC, 28801"
+  },
+  "ywca-early-learning-program": {
+   "lat": 35.587774,
+   "lon": -82.559379,
+   "matched": "185 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "project-cara-mahec": {
+   "lat": 35.562452,
+   "lon": -82.541533,
+   "matched": "119 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "buncombe-county-family-justice-center": {
+   "lat": 35.628359,
+   "lon": -82.581794,
+   "matched": "35 WOODFIN AVE, WOODFIN, NC, 28804"
+  },
+  "wnc-nature-center": {
+   "lat": 35.57823,
+   "lon": -82.494941,
+   "matched": "75 GASHES CREEK RD, ASHEVILLE, NC, 28805"
+  },
+  "bear-closet-of-marion": {
+   "lat": 35.699615,
+   "lon": -82.024947,
+   "matched": "337 GARDEN CREEK RD, MARION, NC, 28752"
+  },
+  "anchor-perinatal-wellness-waypoint-counselin": {
+   "lat": 35.854875,
+   "lon": -78.704252,
+   "matched": "6120 ST GILES ST, RALEIGH, NC, 27612"
+  },
+  "lunch-at-the-crossroads-first-baptist": {
+   "lat": 35.597265,
+   "lon": -82.547328,
+   "matched": "5 OAK ST, ASHEVILLE, NC, 28801"
+  },
+  "community-closet-murphy-oakley": {
+   "lat": 35.564472,
+   "lon": -82.51318,
+   "matched": "749 FAIRVIEW RD, ASHEVILLE, NC, 28803"
+  },
+  "streetside-community-potluck": {
+   "lat": 35.591086,
+   "lon": -82.559027,
+   "matched": "300 HILLIARD AVE, ASHEVILLE, NC, 28801"
+  },
+  "mountain-gateway-museum-old-fort": {
+   "lat": 35.628159,
+   "lon": -82.181374,
+   "matched": "78C CATAWBA AVE, OLD FORT, NC, 28762"
+  },
+  "appalachian-mountain-health-amh-dental": {
+   "lat": 35.583822,
+   "lon": -82.555466,
+   "matched": "7 MCDOWELL ST, ASHEVILLE, NC, 28801"
+  },
+  "one-buncombe-call-center": {
+   "lat": 35.591211,
+   "lon": -82.554988,
+   "matched": "94 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "october-road-inc": {
+   "lat": 35.592838,
+   "lon": -82.531138,
+   "matched": "119 TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "head-start-operator": {
+   "lat": 35.580005,
+   "lon": -82.557674,
+   "matched": "25 GASTON ST, ASHEVILLE, NC, 28801"
+  },
+  "true-ridge": {
+   "lat": 35.318424,
+   "lon": -82.46204,
+   "matched": "204 6TH AVE W, HENDERSONVILLE, NC, 28739"
+  },
+  "ywca-womens-empowerment": {
+   "lat": 35.587774,
+   "lon": -82.559379,
+   "matched": "185 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "custody-mediation-and-supervised-visitation": {
+   "lat": 35.5912,
+   "lon": -82.558887,
+   "matched": "50 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "buncombe-county-hhs-clinic": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "abccm-crisis-ministries": {
+   "lat": 35.598581,
+   "lon": -82.559004,
+   "matched": "24 CUMBERLAND AVE, ASHEVILLE, NC, 28801"
+  },
+  "mahec-ob-gyn": {
+   "lat": 35.562452,
+   "lon": -82.541533,
+   "matched": "119 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "grace-covenant-free-food": {
+   "lat": 35.625517,
+   "lon": -82.553907,
+   "matched": "789 MERRIMON AVE, ASHEVILLE, NC, 28804"
+  },
+  "angel-s-watch": {
+   "lat": 35.60296,
+   "lon": -82.547925,
+   "matched": "225 E CHESTNUT ST, ASHEVILLE, NC, 28801"
+  },
+  "ywca-motherlove": {
+   "lat": 35.587774,
+   "lon": -82.559379,
+   "matched": "185 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "play-talk-grow-speech-feeding-aac-takes-medi": {
+   "lat": 35.589503,
+   "lon": -82.58226,
+   "matched": "18 REGENT PARK BLVD, ASHEVILLE, NC, 28806"
+  },
+  "blue-ridge-pride-center": {
+   "lat": 35.580336,
+   "lon": -82.550706,
+   "matched": "417 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "biltmore-avenue-family-dentistry": {
+   "lat": 35.579394,
+   "lon": -82.550175,
+   "matched": "1 HOSPITAL DR, ASHEVILLE, NC, 28801"
+  },
+  "western-carolina-rescue-ministries": {
+   "lat": 35.59318,
+   "lon": -82.561189,
+   "matched": "225 PATTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "asheville-museum-of-science": {
+   "lat": 35.594768,
+   "lon": -82.553363,
+   "matched": "43 PATTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "12-baskets-cafe": {
+   "lat": 35.57871,
+   "lon": -82.588351,
+   "matched": "610 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "our-voice-sexual-violence-hotline": {
+   "lat": 35.598613,
+   "lon": -82.550068,
+   "matched": "35 WOODFIN ST, ASHEVILLE, NC, 28801"
+  },
+  "community-action-opportunities-weatherizatio": {
+   "lat": 35.580005,
+   "lon": -82.557674,
+   "matched": "25 GASTON ST, ASHEVILLE, NC, 28801"
+  },
+  "eblen-charities-helene-rebuilding-and-rental": {
+   "lat": 35.580847,
+   "lon": -82.552877,
+   "matched": "23 HAMILTON ST, ASHEVILLE, NC, 28801"
+  },
+  "best-bites-dental": {
+   "lat": 35.555108,
+   "lon": -82.535136,
+   "matched": "11 YORKSHIRE ST, ASHEVILLE, NC, 28803"
+  },
+  "beloved-asheville-street-pantries": {
+   "lat": 35.602288,
+   "lon": -82.54672,
+   "matched": "81 CHARLOTTE ST, ASHEVILLE, NC, 28801"
+  },
+  "housing-authority-of-the-city-of-asheville-h": {
+   "lat": 35.590055,
+   "lon": -82.559162,
+   "matched": "165 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "restoration-house-bryson-city": {
+   "lat": 35.426051,
+   "lon": -83.445884,
+   "matched": "81 ACADEMY ST, BRYSON CITY, NC, 28713"
+  },
+  "family-resource-center-at-emma": {
+   "lat": 35.597689,
+   "lon": -82.594333,
+   "matched": "37 BRICKYARD RD, ASHEVILLE, NC, 28806"
+  },
+  "roar-mutual-aid-hub-marshall": {
+   "lat": 35.813702,
+   "lon": -82.678812,
+   "matched": "798 WALNUT CREEK DR, MARSHALL, NC, 28753"
+  },
+  "haywood-street-congregation-downtown-welcome": {
+   "lat": 35.592871,
+   "lon": -82.562641,
+   "matched": "297 HAYWOOD ST, ASHEVILLE, NC, 28801"
+  },
+  "swannanoa-valley-christian-ministry": {
+   "lat": 35.619598,
+   "lon": -82.318637,
+   "matched": "101 N RIDGEWAY AVE, BLACK MOUNTAIN, NC, 28711"
+  },
+  "homeward-bound-welcome-home-donation-center": {
+   "lat": 35.636181,
+   "lon": -82.589896,
+   "matched": "205 ELK PARK DR, ASHEVILLE, NC, 28804"
+  },
+  "mission-hospital-copestone": {
+   "lat": 35.578626,
+   "lon": -82.549454,
+   "matched": "509 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "covenant-community-church-snap-gap": {
+   "lat": 35.547096,
+   "lon": -82.478512,
+   "matched": "11 ROCKET DR, ASHEVILLE, NC, 28803"
+  },
+  "beacon-community-center-english-class": {
+   "lat": 35.600817,
+   "lon": -82.397321,
+   "matched": "216 WHITSON AVE, SWANNANOA, NC, 28778"
+  },
+  "merrimon-florist-free-clothing": {
+   "lat": 35.61027,
+   "lon": -82.554634,
+   "matched": "329 MERRIMON AVE, ASHEVILLE, NC, 28801"
+  },
+  "swain-county-health-department": {
+   "lat": 35.435487,
+   "lon": -83.444079,
+   "matched": "545 CENTER ST, BRYSON CITY, NC, 28713"
+  },
+  "meals-on-wheels": {
+   "lat": 35.576392,
+   "lon": -82.551978,
+   "matched": "146 VICTORIA RD, ASHEVILLE, NC, 28801"
+  },
+  "east-end-pantry": {
+   "lat": 35.597367,
+   "lon": -82.544737,
+   "matched": "44 HILDEBRAND ST, ASHEVILLE, NC, 28801"
+  },
+  "eblen-charities-free-store": {
+   "lat": 35.580847,
+   "lon": -82.552877,
+   "matched": "23 HAMILTON ST, ASHEVILLE, NC, 28801"
+  },
+  "council-on-aging-of-buncombe-county": {
+   "lat": 35.512559,
+   "lon": -82.529151,
+   "matched": "46 SHEFFIELD CIR, ASHEVILLE, NC, 28803"
+  },
+  "grace-episcopal-waynesville-pantry": {
+   "lat": 35.491118,
+   "lon": -82.989297,
+   "matched": "394 N HAYWOOD ST, WAYNESVILLE, NC, 28786"
+  },
+  "smile-starters": {
+   "lat": 35.586593,
+   "lon": -82.551814,
+   "matched": "247 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "liheap": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "the-storehouse-hendersonville": {
+   "lat": 35.304012,
+   "lon": -82.443495,
+   "matched": "1049 SPARTANBURG HWY, HENDERSONVILLE, NC, 28792"
+  },
+  "cima-colaborativa-la-milpa": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "cula-centro-unido-latino-americano": {
+   "lat": 35.554614,
+   "lon": -82.537848,
+   "matched": "79 ACADEMY ST, ASHEVILLE, NC, 28803"
+  },
+  "carolina-pediatric-therapy-east-asheville": {
+   "lat": 35.583859,
+   "lon": -82.473798,
+   "matched": "50 REDDICK RD, ASHEVILLE, NC, 28805"
+  },
+  "centro-latino-spruce-pine": {
+   "lat": 35.915105,
+   "lon": -82.06627,
+   "matched": "431 OAK AVE, SPRUCE PINE, NC, 28777"
+  },
+  "eblen-charities": {
+   "lat": 35.580847,
+   "lon": -82.552877,
+   "matched": "23 HAMILTON ST, ASHEVILLE, NC, 28801"
+  },
+  "retro-coffee-pantry": {
+   "lat": 35.510249,
+   "lon": -82.518375,
+   "matched": "2619 SWEETEN CREEK RD, ASHEVILLE, NC, 28803"
+  },
+  "working-wheels": {
+   "lat": 35.701524,
+   "lon": -82.563134,
+   "matched": "76 WEAVER VILLAGE WAY, WEAVERVILLE, NC, 28787"
+  },
+  "mercado-unete-bounty-soul": {
+   "lat": 35.605856,
+   "lon": -82.590242,
+   "matched": "55 ADAMS HILL RD, ASHEVILLE, NC, 28806"
+  },
+  "mountain-projects-congregate-meals": {
+   "lat": 35.494117,
+   "lon": -82.989408,
+   "matched": "44 BOUNDARY ST, WAYNESVILLE, NC, 28786"
+  },
+  "hands-on-childrens-museum-hendersonville": {
+   "lat": 35.316067,
+   "lon": -82.460009,
+   "matched": "318 N MAIN ST, HENDERSONVILLE, NC, 28792"
+  },
+  "poder-emma": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "working-wheels-senior-repair-program": {
+   "lat": 35.701524,
+   "lon": -82.563134,
+   "matched": "76 WEAVER VILLAGE WAY, WEAVERVILLE, NC, 28787"
+  },
+  "wings-of-flight-center-for-change": {
+   "lat": 35.654975,
+   "lon": -82.145586,
+   "matched": "118 EBENEZER RD, OLD FORT, NC, 28762"
+  },
+  "botanical-gardens-at-asheville": {
+   "lat": 35.615343,
+   "lon": -82.557218,
+   "matched": "151 W T WEAVER BLVD, ASHEVILLE, NC, 28804"
+  },
+  "winter-to-spring-wellness": {
+   "lat": 35.592215,
+   "lon": -82.553581,
+   "matched": "5 RAVENSCROFT DR, ASHEVILLE, NC, 28801"
+  },
+  "salvation-army-rent-assistance": {
+   "lat": 35.595278,
+   "lon": -82.560516,
+   "matched": "204 HAYWOOD ST, ASHEVILLE, NC, 28801"
+  },
+  "teacch-autism-program": {
+   "lat": 35.488917,
+   "lon": -82.557161,
+   "matched": "100 TECHNOLOGY DR, ASHEVILLE, NC, 28803"
+  },
+  "pisgah-legal-health-care-access-and-enrollment": {
+   "lat": 35.60238,
+   "lon": -82.546855,
+   "matched": "62 CHARLOTTE ST, ASHEVILLE, NC, 28801"
+  },
+  "under-age-3": {
+   "lat": 35.522209,
+   "lon": -82.601107,
+   "matched": "2500 HEART DR, ASHEVILLE, NC, 28806"
+  },
+  "root-cause-farm-free-market": {
+   "lat": 35.521046,
+   "lon": -82.418035,
+   "matched": "26 JOE JENKINS RD, FAIRVIEW, NC, 28730"
+  },
+  "lilac-health-asheville-birth-wellness-center": {
+   "lat": 35.579,
+   "lon": -82.559833,
+   "matched": "390 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "safelight": {
+   "lat": 35.317689,
+   "lon": -82.461222,
+   "matched": "133 5TH AVE W, HENDERSONVILLE, NC, 28792"
+  },
+  "kid-senses-museum-rutherfordton": {
+   "lat": 35.367554,
+   "lon": -81.957147,
+   "matched": "172 N MAIN ST, RUTHERFORDTON, NC, 28139"
+  },
+  "our-voice": {
+   "lat": 35.598613,
+   "lon": -82.550068,
+   "matched": "35 WOODFIN ST, ASHEVILLE, NC, 28801"
+  },
+  "habitat-critical-home-repair": {
+   "lat": 35.568794,
+   "lon": -82.547884,
+   "matched": "33 MEADOW RD, ASHEVILLE, NC, 28803"
+  },
+  "salvation-army-waynesville": {
+   "lat": 35.485975,
+   "lon": -82.985374,
+   "matched": "290 PIGEON ST, WAYNESVILLE, NC, 28786"
+  },
+  "big-ivy-community-club-pantry": {
+   "lat": 35.760202,
+   "lon": -82.43189,
+   "matched": "540 DILLINGHAM RD, BARNARDSVILLE, NC, 28709"
+  },
+  "maggie-valley-umc-pantry": {
+   "lat": 35.518082,
+   "lon": -83.098841,
+   "matched": "4192 SOCO RD, MAGGIE VALLEY, NC, 28751"
+  },
+  "big-ivy-free-healthcare-barnardsville": {
+   "lat": 35.772965,
+   "lon": -82.449765,
+   "matched": "100 DILLINGHAM RD, BARNARDSVILLE, NC, 28709"
+  },
+  "grant-center-free-fridge": {
+   "lat": 35.577848,
+   "lon": -82.560102,
+   "matched": "285 LIVINGSTON ST, ASHEVILLE, NC, 28801"
+  },
+  "abc-dental-center-hendersonville": {
+   "lat": 35.329839,
+   "lon": -82.467982,
+   "matched": "200 BEVERLY HANKS CENTER, HENDERSONVILLE, NC, 28792"
+  },
+  "lilac-health-milk-depot": {
+   "lat": 35.579,
+   "lon": -82.559833,
+   "matched": "390 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "the-whale-free-groceries": {
+   "lat": 35.578525,
+   "lon": -82.584103,
+   "matched": "507 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "flossy-mountain-dental": {
+   "lat": 35.526978,
+   "lon": -82.94847,
+   "matched": "600 HOSPITAL DR, CLYDE, NC, 28721"
+  },
+  "helpmate-domestic-violence-hotline": {
+   "lat": 35.628359,
+   "lon": -82.581794,
+   "matched": "35 WOODFIN AVE, WOODFIN, NC, 28804"
+  },
+  "family-support-network-of-wnc": {
+   "lat": 35.555467,
+   "lon": -82.538963,
+   "matched": "11 VANDERBILT PARK DR, ASHEVILLE, NC, 28803"
+  },
+  "zephyr-hills-fwb-pantry": {
+   "lat": 35.571103,
+   "lon": -82.602543,
+   "matched": "283 SHELBURNE RD, ASHEVILLE, NC, 28806"
+  },
+  "we-belong-sensory-friendly-programming": {
+   "lat": 35.608832,
+   "lon": -82.546145,
+   "matched": "1 EDWIN PL, ASHEVILLE, NC, 28801"
+  },
+  "abccm-veterans-restoration-quarters": {
+   "lat": 35.583846,
+   "lon": -82.469006,
+   "matched": "1329 TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "great-smiles-pediatric-dentistry-orthodontic": {
+   "lat": 35.556616,
+   "lon": -82.536964,
+   "matched": "10 YORKSHIRE ST, ASHEVILLE, NC, 28803"
+  },
+  "art-asheville-rides-transit": {
+   "lat": 35.592647,
+   "lon": -82.555094,
+   "matched": "49 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "budgie-s-bakery-free-pantry": {
+   "lat": 35.484101,
+   "lon": -82.74072,
+   "matched": "1808 PISGAH HWY, CANDLER, NC, 28715"
+  },
+  "huff-center-therapies-pediatric-rehabilitati": {
+   "lat": 35.555467,
+   "lon": -82.538963,
+   "matched": "11 VANDERBILT PARK DR, ASHEVILLE, NC, 28803"
+  },
+  "laundry-love": {
+   "lat": 35.619893,
+   "lon": -82.554266,
+   "matched": "615 MERRIMON AVE, ASHEVILLE, NC, 28804"
+  },
+  "buncombe-county-hhs-public-agency": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "emote-clothing-swap": {
+   "lat": 35.577818,
+   "lon": -82.581341,
+   "matched": "444 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "clothing-closets-multiple-sites": {
+   "lat": 35.59318,
+   "lon": -82.561189,
+   "matched": "225 PATTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "hope-umc-east-flat-rock-meal": {
+   "lat": 35.280774,
+   "lon": -82.422325,
+   "matched": "2443 SPARTANBURG HWY, E FLAT ROCK, NC, 28726"
+  },
+  "manna-community-market-shiloh": {
+   "lat": 35.547296,
+   "lon": -82.525491,
+   "matched": "486 CARIBOU RD, ASHEVILLE, NC, 28803"
+  },
+  "grandis-evaluation-center": {
+   "lat": 35.587761,
+   "lon": -82.494031,
+   "matched": "1011 TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "the-free-clinics-hendersonville": {
+   "lat": 35.293409,
+   "lon": -82.427274,
+   "matched": "841 CASE ST, HENDERSONVILLE, NC, 28792"
+  },
+  "verner-center-for-resilience": {
+   "lat": 35.596727,
+   "lon": -82.591545,
+   "matched": "566 N LOUISIANA AVE, ASHEVILLE, NC, 28806"
+  },
+  "shiloh-pantry": {
+   "lat": 35.547438,
+   "lon": -82.528328,
+   "matched": "49 HAMPTON ST, ASHEVILLE, NC, 28803"
+  },
+  "svcm-neighborcare-clinic": {
+   "lat": 35.619598,
+   "lon": -82.318637,
+   "matched": "101 N RIDGEWAY AVE, BLACK MOUNTAIN, NC, 28711"
+  },
+  "center-for-craft-asheville": {
+   "lat": 35.597518,
+   "lon": -82.552532,
+   "matched": "67 BROADWAY ST, ASHEVILLE, NC, 28801"
+  },
+  "crisis-intervention-program-cip": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "goodwill-industries": {
+   "lat": 35.571954,
+   "lon": -82.617779,
+   "matched": "1616 PATTON AVE, ASHEVILLE, NC, 28806"
+  },
+  "swannanoa-communities-together": {
+   "lat": 35.596774,
+   "lon": -82.41834,
+   "matched": "2121 US HWY 70, SWANNANOA, NC, 28778"
+  },
+  "madco-herbal-collective-free-herbal-pantry-m": {
+   "lat": 35.797069,
+   "lon": -82.682832,
+   "matched": "74 S MAIN ST, MARSHALL, NC, 28753"
+  },
+  "asheville-parks-rec-therapeutic-recreation": {
+   "lat": 35.564472,
+   "lon": -82.51318,
+   "matched": "749 FAIRVIEW RD, ASHEVILLE, NC, 28803"
+  },
+  "read-to-succeed-asheville-buncombe-r2s": {
+   "lat": 35.608317,
+   "lon": -82.562659,
+   "matched": "16A WEST ST EXD, ASHEVILLE, NC, 28801"
+  },
+  "asheville-art-museum": {
+   "lat": 35.594874,
+   "lon": -82.551609,
+   "matched": "2 S PACK SQ, ASHEVILLE, NC, 28801"
+  },
+  "river-of-hope-behavioral-health": {
+   "lat": 35.627459,
+   "lon": -82.582096,
+   "matched": "79 WOODFIN AVE, WOODFIN, NC, 28804"
+  },
+  "salvation-army-henderson-polk-transylvania": {
+   "lat": 35.316157,
+   "lon": -82.45836,
+   "matched": "239 3RD AVE E, HENDERSONVILLE, NC, 28792"
+  },
+  "bounty-soul": {
+   "lat": 35.610084,
+   "lon": -82.341657,
+   "matched": "999 OLD US HWY 70 W, BLACK MOUNTAIN, NC, 28711"
+  },
+  "helpmate": {
+   "lat": 35.628359,
+   "lon": -82.581794,
+   "matched": "35 WOODFIN AVE, WOODFIN, NC, 28804"
+  },
+  "ab-tech-student-pantry": {
+   "lat": 35.565897,
+   "lon": -82.556548,
+   "matched": "340 VICTORIA RD, ASHEVILLE, NC, 28801"
+  },
+  "wortham-center-for-the-performing-arts": {
+   "lat": 35.593825,
+   "lon": -82.551292,
+   "matched": "18 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "asheville-museum-of-history": {
+   "lat": 35.572587,
+   "lon": -82.55484,
+   "matched": "283 VICTORIA RD, ASHEVILLE, NC, 28801"
+  },
+  "abccm-medical-ministry": {
+   "lat": 35.577405,
+   "lon": -82.557908,
+   "matched": "155 LIVINGSTON ST, ASHEVILLE, NC, 28801"
+  },
+  "medical-loan-closet-henderson": {
+   "lat": 35.326778,
+   "lon": -82.450751,
+   "matched": "1225 7TH AVE E, HENDERSONVILLE, NC, 28792"
+  },
+  "asheville-testing": {
+   "lat": 35.601394,
+   "lon": -82.553535,
+   "matched": "64 MERRIMON AVE, ASHEVILLE, NC, 28801"
+  },
+  "child-care-subsidy-program": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "asheville-community-movement-wild-things-fre": {
+   "lat": 35.612641,
+   "lon": -82.575691,
+   "matched": "812 RIVERSIDE DR, ASHEVILLE, NC, 28804"
+  },
+  "bethel-rural-community-pantry": {
+   "lat": 35.473288,
+   "lon": -82.895744,
+   "matched": "664 SONOMA RD, WAYNESVILLE, NC, 28786"
+  },
+  "fumc-waynesville-pantry-saturday-meal": {
+   "lat": 35.488888,
+   "lon": -82.990485,
+   "matched": "566 S HAYWOOD ST, WAYNESVILLE, NC, 28786"
+  },
+  "report-child-abuse-neglect-buncombe-dss-cps": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "haywood-christian-ministry-market": {
+   "lat": 35.494225,
+   "lon": -82.987368,
+   "matched": "150 BRANNER AVE, WAYNESVILLE, NC, 28786"
+  },
+  "salvation-army-asheville": {
+   "lat": 35.578061,
+   "lon": -82.593658,
+   "matched": "750 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "buncombe-county-public-libraries": {
+   "lat": 35.596747,
+   "lon": -82.555416,
+   "matched": "67 HAYWOOD ST, ASHEVILLE, NC, 28801"
+  },
+  "wncap": {
+   "lat": 35.571054,
+   "lon": -82.392704,
+   "matched": "554 FAIRVIEW FOREST DR, FAIRVIEW, NC, 28730"
+  },
+  "sunrise-community-for-recovery-wellness": {
+   "lat": 35.58596,
+   "lon": -82.528464,
+   "matched": "209 TUNNEL RD, ASHEVILLE, NC, 28805"
+  },
+  "wnc-farmers-market": {
+   "lat": 35.554801,
+   "lon": -82.599666,
+   "matched": "570 BREVARD RD, ASHEVILLE, NC, 28806"
+  },
+  "scc-swain-center-food-pantry": {
+   "lat": 35.37313,
+   "lon": -83.506979,
+   "matched": "60 ALMOND SCHOOL RD, BRYSON CITY, NC, 28713"
+  },
+  "garren-creek-thanksgiving-boxes-swannanoa": {
+   "lat": 35.529235,
+   "lon": -82.324885,
+   "matched": "1198 GARREN CREEK RD, FAIRVIEW, NC, 28730"
+  },
+  "black-mountain-open-tables": {
+   "lat": 35.624311,
+   "lon": -82.320781,
+   "matched": "500 MONTREAT RD, BLACK MOUNTAIN, NC, 28711"
+  },
+  "helpmate-confidential-dv-shelter": {
+   "lat": 35.628359,
+   "lon": -82.581794,
+   "matched": "35 WOODFIN AVE, WOODFIN, NC, 28804"
+  },
+  "little-free-corner-store": {
+   "lat": 35.582393,
+   "lon": -82.604882,
+   "matched": "1065 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "tranzmission": {
+   "lat": 35.597294,
+   "lon": -82.56008,
+   "matched": "37 MONTFORD AVE, ASHEVILLE, NC, 28801"
+  },
+  "bountiful-cities-share-markets": {
+   "lat": 35.579974,
+   "lon": -82.559904,
+   "matched": "391 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "casa-de-apoyo-mutuo-mercadito-colaborativa-l": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "ecac": {
+   "lat": 35.509151,
+   "lon": -80.845233,
+   "matched": "907 BARRA ROW, DAVIDSON, NC, 28036"
+  },
+  "edneyville-community-food-pantry": {
+   "lat": 35.382907,
+   "lon": -82.358822,
+   "matched": "3685 CHIMNEY ROCK RD, HENDERSONVILLE, NC, 28792"
+  },
+  "abccm-our-daily-bread": {
+   "lat": 35.575608,
+   "lon": -82.612911,
+   "matched": "1543 PATTON AVE, ASHEVILLE, NC, 28806"
+  },
+  "the-emma-neighborhood-cooperative-ecosystem": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "colaborativa-la-milpa": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "black-mountain-center-for-the-arts": {
+   "lat": 35.616653,
+   "lon": -82.321327,
+   "matched": "225 W STATE ST, BLACK MOUNTAIN, NC, 28711"
+  },
+  "united-christian-ministries-jackson": {
+   "lat": 35.380631,
+   "lon": -83.213824,
+   "matched": "191 SKYLAND DR, SYLVA, NC, 28779"
+  },
+  "salvation-army-shelter": {
+   "lat": 35.595278,
+   "lon": -82.560516,
+   "matched": "204 HAYWOOD ST, ASHEVILLE, NC, 28801"
+  },
+  "shiloh-community-association": {
+   "lat": 35.547435,
+   "lon": -82.528091,
+   "matched": "59 HAMPTON ST, ASHEVILLE, NC, 28803"
+  },
+  "us-committee-for-refugees-and-immigrants-usc": {
+   "lat": 35.82822,
+   "lon": -78.632742,
+   "matched": "3824 BARRETT DR, RALEIGH, NC, 27609"
+  },
+  "church-of-god-old-fort-food": {
+   "lat": 35.641808,
+   "lon": -82.154969,
+   "matched": "4900 GREENLEE RD, OLD FORT, NC, 28762"
+  },
+  "buncombe-partnership-for-children": {
+   "lat": 35.592181,
+   "lon": -82.556464,
+   "matched": "53 ASHELAND AVE, ASHEVILLE, NC, 28801"
+  },
+  "verner-center-for-early-learning": {
+   "lat": 35.616614,
+   "lon": -82.453983,
+   "matched": "2586 RICEVILLE RD, ASHEVILLE, NC, 28805"
+  },
+  "valley-hope-church-community-meal": {
+   "lat": 35.605731,
+   "lon": -82.392028,
+   "matched": "115 ROCKDALE AVE, SWANNANOA, NC, 28778"
+  },
+  "literacy-together": {
+   "lat": 35.599389,
+   "lon": -82.543686,
+   "matched": "31 COLLEGE PL, ASHEVILLE, NC, 28801"
+  },
+  "grace-covenant-rental-assistance": {
+   "lat": 35.625517,
+   "lon": -82.553907,
+   "matched": "789 MERRIMON AVE, ASHEVILLE, NC, 28804"
+  },
+  "rha-24-7-walk-in-crisis-behavioral-health-ur": {
+   "lat": 35.583766,
+   "lon": -82.55127,
+   "matched": "356 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "nami-western-nc": {
+   "lat": 35.583766,
+   "lon": -82.55127,
+   "matched": "356 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "land-of-sky-regional-council-area-agency-on": {
+   "lat": 35.600826,
+   "lon": -82.622802,
+   "matched": "339 NEW LEICESTER HWY, ASHEVILLE, NC, 28806"
+  },
+  "bethel-sda-pantry": {
+   "lat": 35.585376,
+   "lon": -82.559416,
+   "matched": "238 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "access-family-services": {
+   "lat": 35.526227,
+   "lon": -82.606632,
+   "matched": "1100 RIDGEFIELD BLVD, ASHEVILLE, NC, 28806"
+  },
+  "mountain-strong-free-clinic": {
+   "lat": 35.912798,
+   "lon": -82.322892,
+   "matched": "371 E US HWY 19 E, BURNSVILLE, NC, 28714"
+  },
+  "asheville-area-habitat-for-humanity": {
+   "lat": 35.568794,
+   "lon": -82.547884,
+   "matched": "33 MEADOW RD, ASHEVILLE, NC, 28803"
+  },
+  "free-pizza-wednesdays-craggy-ave": {
+   "lat": 35.582859,
+   "lon": -82.597584,
+   "matched": "60 CRAGGY AVE, ASHEVILLE, NC, 28806"
+  },
+  "blue-ridge-free-dental-clinic": {
+   "lat": 35.113951,
+   "lon": -83.099017,
+   "matched": "130 US HWY 64, CASHIERS, NC, 28717"
+  },
+  "little-free-bodega-haywood": {
+   "lat": 35.578574,
+   "lon": -82.586707,
+   "matched": "575 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "weaverville-first-baptist-pantry": {
+   "lat": 35.69823,
+   "lon": -82.560375,
+   "matched": "63 N MAIN ST, WEAVERVILLE, NC, 28787"
+  },
+  "colaborativa-la-milpa-cima": {
+   "lat": 35.595773,
+   "lon": -82.592496,
+   "matched": "528 EMMA RD, ASHEVILLE, NC, 28806"
+  },
+  "buncombe-county-dss-respite-foster-homes": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "saluda-pantry": {
+   "lat": 35.59741,
+   "lon": -82.552859,
+   "matched": "54 CAROLINA LN, ASHEVILLE, NC, 28801"
+  },
+  "out-of-the-woods-therapy": {
+   "lat": 35.607668,
+   "lon": -82.56911,
+   "matched": "19 ZILLICOA ST, ASHEVILLE, NC, 28801"
+  },
+  "mountaincare-adult-day-services": {
+   "lat": 35.597265,
+   "lon": -82.547328,
+   "matched": "5 OAK ST, ASHEVILLE, NC, 28801"
+  },
+  "sharing-house-brevard": {
+   "lat": 35.231929,
+   "lon": -82.738848,
+   "matched": "164 DUCKWORTH AVE, BREVARD, NC, 28712"
+  },
+  "pisgah-legal-children-s-law-program": {
+   "lat": 35.60238,
+   "lon": -82.546855,
+   "matched": "62 CHARLOTTE ST, ASHEVILLE, NC, 28801"
+  },
+  "smoky-mountain-harm-reduction-franklin": {
+   "lat": 35.130108,
+   "lon": -83.396137,
+   "matched": "3261 GEORGIA RD, FRANKLIN, NC, 28734"
+  },
+  "pisgah-legal-services": {
+   "lat": 35.60238,
+   "lon": -82.546855,
+   "matched": "62 CHARLOTTE ST, ASHEVILLE, NC, 28801"
+  },
+  "habitat-restore": {
+   "lat": 35.56885,
+   "lon": -82.54772,
+   "matched": "31 MEADOW RD, ASHEVILLE, NC, 28803"
+  },
+  "sand-hill-kitchen-bagged-lunches": {
+   "lat": 35.542315,
+   "lon": -82.636251,
+   "matched": "491 SARDIS RD, ASHEVILLE, NC, 28806"
+  },
+  "beloved-asheville-asheville-in-black-and-kid": {
+   "lat": 35.568688,
+   "lon": -82.500826,
+   "matched": "32 OLD CHARLOTTE HWY, ASHEVILLE, NC, 28803"
+  },
+  "ymi-cultural-center": {
+   "lat": 35.593552,
+   "lon": -82.550121,
+   "matched": "39 S MARKET ST, ASHEVILLE, NC, 28801"
+  },
+  "ontrack-wnc": {
+   "lat": 35.5912,
+   "lon": -82.558887,
+   "matched": "50 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "sistas-caring-4-sistas": {
+   "lat": 35.5912,
+   "lon": -82.558887,
+   "matched": "50 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "buncombe-county-register-of-deeds": {
+   "lat": 35.596832,
+   "lon": -82.547844,
+   "matched": "205 COLLEGE ST, ASHEVILLE, NC, 28801"
+  },
+  "youth-outright": {
+   "lat": 35.593344,
+   "lon": -82.575278,
+   "matched": "30 WESTGATE PKWY, ASHEVILLE, NC, 28806"
+  },
+  "wic": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "wcu-catalyst-clinic-clyde": {
+   "lat": 35.532196,
+   "lon": -82.912375,
+   "matched": "410 CHARLES ST, CLYDE, NC, 28721"
+  },
+  "warrior-wellness-center-blue-ridge-health-sb": {
+   "lat": 35.618964,
+   "lon": -82.622504,
+   "matched": "20 ERWIN HILLS RD, ASHEVILLE, NC, 28806"
+  },
+  "nurse-family-partnership-buncombe-hhs": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "caring-for-children-eckerd-connects": {
+   "lat": 35.60296,
+   "lon": -82.547925,
+   "matched": "225 E CHESTNUT ST, ASHEVILLE, NC, 28801"
+  },
+  "brandy-colvin-pmhnp": {
+   "lat": 35.595297,
+   "lon": -82.558662,
+   "matched": "40 N FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "12-baskets-tech-help-tuesdays": {
+   "lat": 35.57871,
+   "lon": -82.588351,
+   "matched": "610 HAYWOOD RD, ASHEVILLE, NC, 28806"
+  },
+  "rha-health-services": {
+   "lat": 35.583766,
+   "lon": -82.55127,
+   "matched": "356 BILTMORE AVE, ASHEVILLE, NC, 28801"
+  },
+  "southside-community-farm-fridges": {
+   "lat": 35.577498,
+   "lon": -82.55735,
+   "matched": "133 LIVINGSTON ST, ASHEVILLE, NC, 28801"
+  },
+  "may-s-clinic-wnc-rescue-mission": {
+   "lat": 35.59318,
+   "lon": -82.561189,
+   "matched": "225 PATTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "wnc-birth-center": {
+   "lat": 35.579,
+   "lon": -82.559833,
+   "matched": "390 S FRENCH BROAD AVE, ASHEVILLE, NC, 28801"
+  },
+  "bread-of-life-brevard": {
+   "lat": 35.231388,
+   "lon": -82.737477,
+   "matched": "238 S CALDWELL ST, BREVARD, NC, 28712"
+  },
+  "beaver-lake-bird-sanctuary": {
+   "lat": 35.633132,
+   "lon": -82.555427,
+   "matched": "1056 MERRIMON AVE, ASHEVILLE, NC, 28804"
+  },
+  "buncombe-dss": {
+   "lat": 35.592824,
+   "lon": -82.554998,
+   "matched": "40 COXE AVE, ASHEVILLE, NC, 28801"
+  },
+  "deaverview-community-pantry": {
+   "lat": 35.580909,
+   "lon": -82.618385,
+   "matched": "275 DEAVERVIEW RD, ASHEVILLE, NC, 28806"
+  },
+  "rosetta-s-kitchen-everyone-eats": {
+   "lat": 35.597177,
+   "lon": -82.553388,
+   "matched": "68 N LEXINGTON AVE, ASHEVILLE, NC, 28801"
+  },
+  "recovery-meetings-mcdowell-county": {
+   "lat": 35.682816,
+   "lon": -82.013004,
+   "matched": "241 W COURT ST, MARION, NC, 28752"
+  },
+  "asheville-christian-refugee-ministry": {
+   "lat": 35.608666,
+   "lon": -82.361385,
+   "matched": "104 EASTSIDE DR, BLACK MOUNTAIN, NC, 28711"
+  },
+  "mahec-center-for-psychiatry-and-mental-welln": {
+   "lat": 35.56242,
+   "lon": -82.541509,
+   "matched": "125 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "identificacion-faithaction": {
+   "lat": 35.688272,
+   "lon": -81.992812,
+   "matched": "900 BALDWIN AVE, MARION, NC, 28752"
+  },
+  "field-and-kitchen": {
+   "lat": 35.320569,
+   "lon": -82.486991,
+   "matched": "1620 BREVARD RD, HENDERSONVILLE, NC, 28791"
+  },
+  "the-bridges-crisis-and-assessment-center": {
+   "lat": 35.489302,
+   "lon": -82.523936,
+   "matched": "1984 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "aba-autism-services": {
+   "lat": 35.319148,
+   "lon": -82.464868,
+   "matched": "620 OAKLAND ST, HENDERSONVILLE, NC, 28791"
+  },
+  "black-mountain-little-pantries": {
+   "lat": 35.620329,
+   "lon": -82.322043,
+   "matched": "130 MONTREAT RD, BLACK MOUNTAIN, NC, 28711"
+  },
+  "mahec": {
+   "lat": 35.562431,
+   "lon": -82.541517,
+   "matched": "123 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "foster-adventist-church": {
+   "lat": 35.55688,
+   "lon": -82.538137,
+   "matched": "375 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "mahec-dental-health-center": {
+   "lat": 35.562431,
+   "lon": -82.541517,
+   "matched": "123 HENDERSONVILLE RD, ASHEVILLE, NC, 28803"
+  },
+  "manna-food-helpline": {
+   "lat": 35.419329,
+   "lon": -82.549967,
+   "matched": "99 BROADPOINTE DR, MILLS RIVER, NC, 28759"
+  },
+  "blue-ridge-health-arden-2": {
+   "lat": 35.452225,
+   "lon": -82.510045,
+   "matched": "2579 HENDERSONVILLE RD, ARDEN, NC, 28704"
+  },
+  "faithaction-id": {
+   "lat": 35.688272,
+   "lon": -81.992812,
+   "matched": "900 BALDWIN AVE, MARION, NC, 28752"
+  },
+  "gateway-home-repair": {
+   "lat": 35.685431,
+   "lon": -82.008176,
+   "matched": "74 N GARDEN ST, MARION, NC, 28752"
+  },
+  "el-centro-of-henderson-county": {
+   "lat": 35.318217,
+   "lon": -82.458061,
+   "matched": "508 N GROVE ST, HENDERSONVILLE, NC, 28792"
+  }
+ }
+}

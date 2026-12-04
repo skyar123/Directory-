@@ -41,6 +41,7 @@ a firewall as it does outside one.
 | `data/changelog.json` | Dead ends, changes in flight, and the 119 questions still open. |
 | `data/food-by-day.json` | The weekly pantry and free-meal schedule, by day. |
 | `data/events.json` | The team's own picks: events, deadlines and sign-ups by date, each with its source and notes. The Events tab sorts them and folds past ones away. |
+| `data/geo.json` | Map coordinates for 270 listings with a street address, from the US Census Bureau geocoder on 4 Dec 2026. Each point keeps the address the geocoder matched. A listing whose address changes needs its point redone; `npm run check` flags points for listings that no longer exist or that fall outside western NC. |
 | `data/calendar.json` | The Public Edition's family calendar: 1,353 dated listings from 7 Nov 2026 to 7 Nov 2027, 129 repeating series, 10 yearly events not announced yet, and the 16 calendars it was read from. Rebuilt by `scripts/import-public-edition-calendar.cjs`, not edited by hand. The app fetches it only when the Events tab or Ask AI opens. |
 | `src/` | The app. Reads the data, edits it, exports it back. |
 | `src/styles.css` | The whole design system: tokens at the top, then components. |
@@ -68,6 +69,8 @@ matching resource. Leave past events in: the Events tab moves them under
 A listing that only applies for a while (a holiday meal) can carry `until`, its last day as YYYY-MM-DD: after that day the app's lists, folders and search and Ask AI leave it out, and its own page says it ended.
 
 Every build also writes the events as calendar feeds, `calendar/wnc-family-events.ics` (everything) and `calendar/wnc-team-picks.ics` (the team's picks), from `scripts/ics.mjs` via `vite.config.js`. The Events tab's "Get these events in Google Calendar" panel subscribes Google to them; Google, Apple and Outlook re-read a subscribed feed on their own, so new events reach subscribers without anyone copying them. Events that ended more than 30 days ago are left out. `node scripts/ics.mjs <dir>` builds them by hand.
+
+Every build also writes a Google My Maps import, `map/wnc-resources.kml` (pins colored by category, one folder per category, a popup with phone, hours, address, Spanish access, website and a link back to the listing) and `map/wnc-resources.csv` (the same with latitude and longitude), from `scripts/map.mjs`. The categories and colors live in `src/mapCategories.js`, which the More tab's map panel also uses for its legend. Coordinates come from `data/geo.json`. Listings with no street address (phone-only, mobile, confidential, PO boxes) and addresses the geocoder could not match are left off rather than guessed. `node scripts/map.mjs <dir>` builds them by hand.
 
 An event can show its flyer. Save the picture in `public/flyers/` (a JPEG
 about 1,000 to 1,200 pixels on its long side, under 450 KB, with its metadata

@@ -3,3 +3,11 @@
   Content-Type: text/calendar; charset=utf-8
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
+
+# Map files for Google My Maps
+/map/*.kml
+  Content-Type: application/vnd.google-earth.kml+xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/map/*.csv
+  Content-Type: text/csv; charset=utf-8
+  Cache-Control: public, max-age=3600
