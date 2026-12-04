@@ -10,6 +10,18 @@
    "label": "DEAD ENDS - DO NOT REFER",
    "entries": [
     {
+     "date": "Dec 2026",
+     "what": "Children's Hope Alliance in Buncombe has no therapy",
+     "detail": "Per Skylar Belt (1 Dec 2026), CHA's Buncombe location is foster care only, with no therapy attached, even though its website lists outpatient therapy with TF-CBT. Don't send families there for therapy.",
+     "source": "Skylar Belt, 1 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 2026",
+     "what": "MAHEC Center for Psychiatry and Mental Wellness: no family therapy",
+     "detail": "Per Skylar Belt (1 Dec 2026). The TF-CBT clinician on MAHEC's provider page is a school-based therapist in McDowell County.",
+     "source": "Skylar Belt, 1 Dec 2026; mahec.net/psychiatry/our-providers, checked 1 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
      "date": "Nov 2026",
      "what": "WNC Birth Center is CLOSED (since July 2021)",
      "detail": "The Western North Carolina Birth Center at 390 S French Broad Ave closed in July 2021, and this directory still listed it as open. Lilac Health Asheville Birth & Wellness Center has run a birth center in the same space since 2023: 828-970-5000, ashevillebirth.com.",
@@ -153,6 +165,42 @@
    "id": "added",
    "label": "ADDED THIS ROUND",
    "entries": [
+    {
+     "date": "Dec 3 2026",
+     "what": "Family therapy confirmed by phone: Eliada Counseling Center and Your Next Chapter Counseling",
+     "detail": "Luke McKenzie, Eliada's clinical director, confirmed family counseling and Medicaid (voicemail, 1 Dec): start with the inquiry form at eliada.org/therapeuticservices or his line, 828-254-5356 ext. 306. Eliada Counseling Center is now its own listing. Katie at Your Next Chapter confirmed family therapy: press Book a Free Consult on the website for a free 15-minute consult, or call or text 828-392-6097. The directory had 828-268-3339 as Your Next Chapter's main number; that is Derek Martinez's line. Luke and Katie are in Point People.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 3 2026",
+     "what": "TF-CBT and CPP for young kids: who offers them",
+     "detail": "TF-CBT: RHA C3356 (Helen White, LCSW, on the NC Child Treatment Program roster, ages 3 to 18), Carolina Pediatric Therapy (new behavioral health listing: TF-CBT, Triple P, programs for birth to 5 and 6 to 12, NC Medicaid), Eliada Counseling Center (Shaun Mears), and two new listings to call first: Ellie Mental Health Asheville-Central (evenings) and Jessie Cave, LCMHC. CPP for under-6s: Sarah Anderson (Winter to Spring) and Samantha Morgan (Your Next Chapter). Mountain CAC's reported age-7 start and its roster contact are in its note.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 3 2026",
+     "what": "Flourish Counseling & Wellness: full details",
+     "detail": "Call or text 828-532-6717, 34 Orange St, services, telehealth anywhere in NC, the three Medicaid clinicians (Lakota Gillespie, Jane Argodale, Molly Gordon) and their four plans, not Vaya, and the family session billing codes in its FAQ. Family therapy is not listed as a service, so ask before referring.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 3 2026",
+     "what": "Clarvida is Family Preservation Services and Access Family Services",
+     "detail": "The NPI registry lists Family Preservation Services of North Carolina, LLC doing business as Clarvida at 50 Westgate Pkwy, 828-225-3100. Clarvida's Ridgefield clinic (1100 Ridgefield Blvd, Suite 190, 828-670-7723) took the Patton Ave walk-ins. The listings now say so, with outpatient family therapy for children.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 3 2026",
+     "what": "Vaya Partners member line on the Vaya Health listing",
+     "detail": "Vaya Partners lists ACCESS Member Services at 1-888-235-4673, and NC Medicaid's 10 Sep 2026 letter to DSS directors gives the same line. The older 1-800-962-9003 still appears on vayahealth.com and in many listings here; the Vaya Health listing now shows both.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "Dec 3 2026",
+     "what": "Custody mediation and supervised visitation: hours and the court line",
+     "detail": "Family Visitation Program hours (from svdirectory.com) and Buncombe Family Court's custody mediation line, 828-259-3415, added. A court form gives 828-259-6505, so confirm which line families should call.",
+     "source": "voicemail transcripts and corrections shared by Skylar Belt, 1 to 3 Dec 2026; research 20 Nov to 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
     {
      "date": "Dec 1 2026",
      "what": "Holiday Extravaganza for foster, adoptive and kinship families, Dec 5",
@@ -519,6 +567,42 @@
    "id": "open-questions",
    "label": "STILL OPEN",
    "entries": [
+    {
+     "date": "OPEN",
+     "what": "Is RHA's C3356 walk-in still open 24/7?",
+     "detail": "Two listings (RHA Health Services; RHA 24/7 walk-in crisis) say 24/7. RHA's Same Day Access page gives the crisis center Mon-Fri 8am to 8pm and same-day access Mon-Fri 8am to 5pm; a 10 Mar 2020 RHA notice ended 24/7 walk-in urgent care; another RHA page says open 7 days, call for hours. Call 828-254-2700, then fix the hours on both listings.",
+     "source": "rhahealthservices.org Same Day Access and Walk-In Crisis page (C3356: crisis center Mon-Fri 8am to 8pm, same-day access Mon-Fri 8am to 5pm), C3356 BHUC change notice (10 Mar 2020) and Crisis & Walk-In Services page, checked 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "OPEN",
+     "what": "Does Medicaid cover family sessions at Eliada and Your Next Chapter for the family's plan?",
+     "detail": "Both confirmed family therapy and Medicaid by phone. Before the first visit, confirm the family's plan covers family sessions (90847), especially Healthy Blue Care Together and Vaya Partners.",
+     "source": "Dec 2026 family therapy calls; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "OPEN",
+     "what": "Which Mountain CAC program carries the age-7 rule?",
+     "detail": "They told Skylar they would start with a 6-year-old only at 7. Their site lists PCIT for 2 to 7 and TF-CBT for 3 to 18. Ask whether a 5 or 6-year-old can start PCIT or TF-CBT now.",
+     "source": "Skylar Belt, 29 Nov 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "OPEN",
+     "what": "Does Carolina Pediatric Therapy's Asheville clinic have a TF-CBT clinician?",
+     "detail": "Its behavioral health page lists TF-CBT and a birth-to-5 program but not which clinics offer them. Also confirm the scheduling number (828-398-0043 on the site, 828-670-8056 on the other Carolina Pediatric listings).",
+     "source": "carolinapeds.com, checked 1 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "OPEN",
+     "what": "Do Ellie Asheville-Central and Jessie Cave see 5 and 6-year-olds?",
+     "detail": "Both list TF-CBT and Medicaid; neither lists child ages. Ellie also lists only individual and couples therapy for this clinic.",
+     "source": "elliementalhealth.com and Psychology Today, checked 1 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
+    {
+     "date": "OPEN",
+     "what": "Flourish: does Medicaid cover family sessions with its Medicaid clinicians?",
+     "detail": "The FAQ lists the family session code, but family therapy is not listed as a service, and a therapist's page once said insurance cannot be used for family counseling. Ask Lakota Gillespie, Jane Argodale or Molly Gordon's scheduling.",
+     "source": "flourishasheville.com, checked 3 Dec 2026; scripts/apply-family-therapy-tfcbt-2026-12-03.mjs"
+    },
     {
      "date": "OPEN",
      "what": "Is Field & Kitchen in Hendersonville still open?",
