@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Dec 9 2026",
+     "what": "Community Action: Life Works, Mountain Projects, and weatherization updated",
+     "detail": "New listings for Community Action Opportunities' Life Works coaching program (Buncombe and Henderson) and Mountain Projects, Haywood County's Community Action agency. The CAO weatherization listing now covers renters, who gets priority and who may qualify.",
+     "source": "scripts/apply-community-action-2026-12-09.mjs"
+    },
+    {
+     "date": "Dec 9 2026",
      "what": "Community Engagement Market stops: Bartlett Arms and Big Ivy",
      "detail": "Markets at Bartlett Arms Apartments (121 Bartlett St, Asheville) and Big Ivy Community Center (540 Dillingham Rd, Barnardsville) on Dec 8 are recorded, and both stops are on the Community Engagement Markets listing.",
      "source": "scripts/apply-engagement-markets-2026-12-09.mjs"
