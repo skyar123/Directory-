@@ -2887,6 +2887,38 @@
    ],
    "rid": "crossnore-communities-for-children",
    "src": "Crossnore Communities for Children's invitation, forwarded by Vaya Partners and shared by Skylar Belt, 1 Dec 2026"
+  },
+  {
+   "id": "community-engagement-market-bartlett-arms-2026-12-08",
+   "date": "2026-12-08",
+   "time": "2:30-4:30pm",
+   "kind": "event",
+   "what": "Community Engagement Market at Bartlett Arms Apartments",
+   "where": "Bartlett Arms Apartments, 121 Bartlett St, Asheville 28801",
+   "detail": "Free farmers' market-style food distribution (Buncombe County with MANNA FoodBank), plus resource tables.",
+   "note": "No ID or income check at these markets.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "community-engagement-markets",
+   "src": "Market dates shared by Skylar Belt, 9 Dec 2026"
+  },
+  {
+   "id": "community-engagement-market-big-ivy-2026-12-08",
+   "date": "2026-12-08",
+   "time": "1-6pm",
+   "kind": "event",
+   "what": "Community Engagement Market at Big Ivy Community Center (Barnardsville)",
+   "where": "Big Ivy Community Center, 540 Dillingham Rd, Barnardsville 28709",
+   "detail": "Free farmers' market-style food distribution (Buncombe County with MANNA FoodBank), plus resource tables. Same place as the Big Ivy Community Club food pantry.",
+   "note": "No ID or income check at these markets.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "community-engagement-markets",
+   "src": "Market dates shared by Skylar Belt, 9 Dec 2026"
   }
  ]
 }

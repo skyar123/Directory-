@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Dec 9 2026",
+     "what": "Community Engagement Market stops: Bartlett Arms and Big Ivy",
+     "detail": "Markets at Bartlett Arms Apartments (121 Bartlett St, Asheville) and Big Ivy Community Center (540 Dillingham Rd, Barnardsville) on Dec 8 are recorded, and both stops are on the Community Engagement Markets listing.",
+     "source": "scripts/apply-engagement-markets-2026-12-09.mjs"
+    },
+    {
      "date": "Dec 1 2026",
      "what": "Holiday Extravaganza for foster, adoptive and kinship families, Dec 5",
      "detail": "Crossnore's WNC Holiday Extravaganza: Sat Dec 5, 8 to 10am, Big Air Trampoline Park (1626 Hendersonville Rd #160), food, jumping and play for any foster, adoptive or kinship family; RSVP asked. The Holiday Free Store (same day) now notes its holding room for families arranging a ride.",
