@@ -42,7 +42,7 @@
   ],
   "file": "resources.json",
   "note": "One object per resource. `needs` are SNIFF question keys, `src` names where the fact came from. `alt` is an optional backup route, shown as \"If this doesn't work\".",
-  "count": 718,
+  "count": 720,
   "merged": {
    "kaleidoscope-play-learn-2": "kaleidoscope-play-learn",
    "asheville-city-schools-2": "asheville-city-schools",
@@ -8951,15 +8951,15 @@
   },
   {
    "id": "community-action-opportunities-weatherizatio",
-   "n": "Community Action Opportunities weatherization",
+   "n": "Community Action Opportunities weatherization (Buncombe and Henderson)",
    "pp": "",
-   "sp": "⚪ Not listed - ask",
-   "spd": "Not stated in the source. Ask when you call.",
+   "sp": "🟠 Interpreter available",
+   "spd": "Federally or publicly funded: a free qualified interpreter must be provided on request. Ask for one when you call.",
    "ph": "828-252-2495",
    "em": "",
    "w": "communityactionopportunities.org",
-   "d": "Free: insulation, air sealing, HVAC repair for households below 200% FPL; priority to elderly, disabled, families with children. 828-252-2495, 25 Gaston St.",
-   "a": "25 Gaston St",
+   "d": "Free weatherization for income-eligible homes, for a warmer, safer home and lower energy bills: insulating walls, floors and attics, sealing drafts, repairing or replacing heating and cooling systems when eligible, smoke and carbon monoxide detectors, and replacing some inefficient refrigerators. Homeowners and renters can apply; renters need the landlord's permission, and the landlord may be asked to pay toward some work. Priority goes to families with young children, older adults, people with disabilities and households with high energy costs. Families on SNAP (food stamps), SSI or Work First may qualify. Apply on the website or call.",
+   "a": "25 Gaston St, Asheville NC 28801",
    "h": "",
    "os": "5.2 Rent, Mortgage, Utility Assistance",
    "t": "Free, Kids / 0-5",
@@ -8971,8 +8971,8 @@
     "VIII:14a",
     "VIII:6a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; utility help line from the WNC Financial Support Resources community list (companion to the food guide), shared by Skylar Belt 17 Nov 2026; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "The October 2026 financial list lists Community Action Opportunities for utility help at 828-250-0410, a different number from this row's.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; utility help line from the WNC Financial Support Resources community list (companion to the food guide), shared by Skylar Belt 17 Nov 2026; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); updated from the Community Action family handout (Buncombe, Henderson and Haywood), shared by Skylar Belt 9 Dec 2026",
+   "note": "Openings, funding and waits vary: call to ask what is open now. The October 2026 financial list lists Community Action Opportunities for utility help at 828-250-0410, a different number from this row's.",
    "new": false
   },
   {
@@ -20161,6 +20161,73 @@
    ],
    "d": "Buncombe County HHS keeps a Foster Closet of free clothing and items for children in foster care. Each year it also runs Holiday Wishes: children in foster care and young adults in extended foster care submit wish lists that community members sponsor (the winter guide gives Nov 10-30, 2026).",
    "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; Drive: Asheville NC Kinship Care Benefits (Jul 2026); Holiday Wishes format from past Buncombe County releases via web search, 17 Nov 2026; 2026 dates from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; merged 17 Nov 2026 from 2 rows (foster-and-kinship-closets-giving-tree-foste, foster-and-kinship-closets-giving-tree-foste-2); split from a provider list, 30 Nov 2026 (scripts/apply-split-provider-lists-2026-11-30.mjs)"
+  },
+  {
+   "pp": "",
+   "ph": "828-252-2495",
+   "em": "",
+   "w": "communityactionopportunities.org",
+   "a": "25 Gaston St, Asheville NC 28801",
+   "h": "",
+   "os": "",
+   "t": "Free, Coaching",
+   "lv": "",
+   "vb": "",
+   "note": "A job or permanent housing is not needed to apply, and a criminal record or DSS involvement does not rule anyone out. Openings and waits vary: call to ask what is open now. In Haywood County, Mountain Projects runs similar programs (its own listing).",
+   "sp": "🟠 Interpreter available",
+   "spd": "Federally or publicly funded: a free qualified interpreter must be provided on request. Ask for one when you call.",
+   "id": "community-action-opportunities-life-works",
+   "n": "Life Works: coaching toward a living-wage job and stability (Community Action Opportunities)",
+   "d": "A longer-term program, usually one to three years, with a personal coach who helps a parent set goals, build on strengths and work through barriers: finding a job that pays a living wage, going back to school or finishing career training, resumes and interview practice, finding child care and transportation, working toward stable housing, and budgeting and savings. Money may help with approved costs such as tuition, work uniforms, child care, tools or car repairs, depending on the person's goals, program approval and funding. For people 16 and older who meet income guidelines and are ready to work toward full-time work. Buncombe and Henderson counties. Apply on the website or call.",
+   "sec": "V",
+   "secs": [
+    "V",
+    "VIII"
+   ],
+   "needs": [
+    "V:*",
+    "V:4a",
+    "V:7a",
+    "V:8a",
+    "VIII:*",
+    "VIII:9a",
+    "VIII:17a"
+   ],
+   "src": "Community Action family handout (Buncombe, Henderson and Haywood), shared by Skylar Belt 9 Dec 2026",
+   "new": true
+  },
+  {
+   "pp": "",
+   "ph": "828-452-1447",
+   "em": "",
+   "w": "mountainprojects.org",
+   "a": "2177 Asheville Rd, Waynesville NC 28786",
+   "h": "",
+   "os": "",
+   "t": "Free",
+   "lv": "",
+   "vb": "",
+   "note": "Openings, funding and waits vary: call to ask what is open now. Buncombe and Henderson families go to Community Action Opportunities instead (828-252-2495).",
+   "sp": "🟠 Interpreter available",
+   "spd": "Federally or publicly funded: a free qualified interpreter must be provided on request. Ask for one when you call.",
+   "id": "mountain-projects-haywood-community-action",
+   "n": "Mountain Projects: weatherization, family support and job help (Haywood County)",
+   "d": "Haywood County's Community Action agency. Weatherization assistance for income-eligible homes to cut energy bills, family support, and employment and education support (jobs, school and training) similar to Life Works (with different eligibility rules). Families with HUD housing assistance can also join its Family Self-Sufficiency program.",
+   "sec": "VIII",
+   "secs": [
+    "VIII",
+    "V"
+   ],
+   "needs": [
+    "VIII:*",
+    "VIII:14a",
+    "VIII:6a",
+    "V:*",
+    "V:7a",
+    "V:8a"
+   ],
+   "src": "Community Action family handout (Buncombe, Henderson and Haywood), shared by Skylar Belt 9 Dec 2026",
+   "new": true
   }
  ]
 }

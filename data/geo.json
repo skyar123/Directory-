@@ -1354,6 +1354,16 @@
    "lat": 35.318217,
    "lon": -82.458061,
    "matched": "508 N GROVE ST, HENDERSONVILLE, NC, 28792"
+  },
+  "community-action-opportunities-life-works": {
+   "lat": 35.580005,
+   "lon": -82.557674,
+   "matched": "25 GASTON ST, ASHEVILLE, NC, 28801"
+  },
+  "mountain-projects-haywood-community-action": {
+   "lat": 35.506147,
+   "lon": -82.965037,
+   "matched": "2177 ASHEVILLE RD, WAYNESVILLE, NC, 28786"
   }
  }
 }
