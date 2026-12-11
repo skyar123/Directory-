@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Dec 11 2026",
+     "what": "Parks & Rec December events and Arms Around ASD",
+     "detail": "Twelve Asheville Parks & Recreation events for Dec 11 to 17 (flashlight hunts, Santa's Workshop, a toddler party, a swap, bingo, the vendor festival, the Big Fish celebration and Therapeutic Recreation outings), and a listing for Arms Around ASD at Asheville Mall.",
+     "source": "scripts/apply-parks-rec-december-2026-12-11.mjs"
+    },
+    {
      "date": "Dec 9 2026",
      "what": "Community Action: Life Works, Mountain Projects, and weatherization updated",
      "detail": "New listings for Community Action Opportunities' Life Works coaching program (Buncombe and Henderson) and Mountain Projects, Haywood County's Community Action agency. The CAO weatherization listing now covers renters, who gets priority and who may qualify.",
