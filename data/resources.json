@@ -42,7 +42,7 @@
   ],
   "file": "resources.json",
   "note": "One object per resource. `needs` are SNIFF question keys, `src` names where the fact came from. `alt` is an optional backup route, shown as \"If this doesn't work\".",
-  "count": 720,
+  "count": 721,
   "merged": {
    "kaleidoscope-play-learn-2": "kaleidoscope-play-learn",
    "asheville-city-schools-2": "asheville-city-schools",
@@ -20227,6 +20227,37 @@
     "V:8a"
    ],
    "src": "Community Action family handout (Buncombe, Henderson and Haywood), shared by Skylar Belt 9 Dec 2026",
+   "new": true
+  },
+  {
+   "id": "arms-around-asd",
+   "n": "Arms Around ASD (Asheville Mall): low-cost self-care, classes and coaching for autistic people and families",
+   "pp": "",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "828-424-7604",
+   "em": "armsaroundasd@gmail.com",
+   "w": "armsaroundasd.org",
+   "a": "Asheville Mall, 3 Tunnel Rd, Suite L-40, Asheville NC 28805",
+   "d": "A volunteer-run nonprofit for autistic people of all ages and abilities and the people who care for or work with them: families, caregivers, teachers and therapists. Low-cost or free massage and bodywork, reiki, acupuncture, foot rubs, chair yoga and dance, health and dental screenings, executive functioning coaching, mindfulness and support groups, social groups, stop-motion animation workshops, a transitions navigator, and the Big Hug Boutique, where autistic adults can sell art and get work experience. No one is turned away for inability to pay.",
+   "h": "Closed Dec 20, 2026 to Jan 9, 2027",
+   "os": "",
+   "t": "Free or low cost, All ages, Family support",
+   "lv": "",
+   "vb": "",
+   "note": "Most group classes can be booked online from the website's Sign Up/Calendar page; other services are by appointment through the office. Its events page has no dates until 2027.",
+   "sec": "IX",
+   "secs": [
+    "IX",
+    "IV"
+   ],
+   "needs": [
+    "IX:*",
+    "IV:*",
+    "IV:4a",
+    "IV:7a"
+   ],
+   "src": "armsaroundasd.org (home, contact, services, sign-up and events pages), read 11 Dec 2026; Skylar asked for its events",
    "new": true
   }
  ]

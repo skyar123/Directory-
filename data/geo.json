@@ -1364,6 +1364,11 @@
    "lat": 35.506147,
    "lon": -82.965037,
    "matched": "2177 ASHEVILLE RD, WAYNESVILLE, NC, 28786"
+  },
+  "arms-around-asd": {
+   "lat": 35.597546,
+   "lon": -82.535887,
+   "matched": "3 TUNNEL RD, ASHEVILLE, NC, 28805"
   }
  }
 }
