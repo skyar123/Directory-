@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Dec 12 2026",
+     "what": "Town events around Buncombe: Waynesville, Hendersonville, Balsam, Cherokee, Haywood Ice Fest",
+     "detail": "Waynesville's Smoky Mountain Christmas Celebration (Dec 12), Hendersonville's Holly Jolly Train Rides (Dec 19), Balsam Mountain Inn's free light show and Santa photos, Cherokee's free Enchanted Island of Lights, and Haywood County's Ice Fest Weekend (Jan 28 to 31). docs/event-sources.md now has a yearly list of town events by county.",
+     "source": "scripts/apply-town-events-2026-12-12.mjs"
+    },
+    {
+     "date": "Dec 12 2026",
      "what": "Christmas parades on Dec 12: Marshall, Fairview, Hot Springs; Santa on the Chimney",
      "detail": "The parades still ahead this season in the directory's area, from the 828newsNOW and WNC Times parade guides. docs/event-sources.md now lists where town parades, tree lightings and other family events come from, so they are checked every year.",
      "source": "scripts/apply-parades-2026-12-12.mjs"
