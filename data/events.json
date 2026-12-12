@@ -3119,6 +3119,67 @@
    "src": "Asheville Parks & Recreation, 2026 Holly Jolly Holidays Event Guide (ashevillenc.gov), read 11 Dec 2026",
    "w": "https://www.ashevillenc.gov/news/asheville-holiday-events-2026/",
    "note": "Advance registration required. Sign up at ashevillenc.gov (Parks & Recreation, Register Online) or call the community center."
+  },
+  {
+   "id": "marshall-christmas-parade-2026-12-12",
+   "date": "2026-12-12",
+   "time": "11am",
+   "kind": "event",
+   "what": "Marshall Christmas Parade",
+   "where": "Downtown Marshall (Main Street)",
+   "detail": "Madison County's annual Christmas parade through downtown Marshall. Free.",
+   "note": "The ROAR Really Really Free Market is in Marshall the next day (Sun Dec 13, 2 to 5pm).",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "828newsNOW 2026 Christmas parade and tree-lighting schedule, read 12 Dec 2026; WNC Times 2026 county-by-county guide to WNC Christmas parades, read 12 Dec 2026",
+   "w": "https://828newsnow.com/news/228822-christmas-parades-and-tree-lighting-ceremonies-in-asheville-and-wnc-2026-schedule/"
+  },
+  {
+   "id": "fairview-holiday-parade-2026-12-12",
+   "date": "2026-12-12",
+   "time": "10am",
+   "kind": "event",
+   "what": "Fairview Holiday Parade",
+   "where": "Starts at TE Connectivity, 1396 Charlotte Hwy, Fairview, heading west past Fairview Library and Fairview Elementary",
+   "detail": "Fairview's holiday parade along Charlotte Highway. Free.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "828newsNOW 2026 Christmas parade and tree-lighting schedule, read 12 Dec 2026; WNC Times 2026 county-by-county guide to WNC Christmas parades, read 12 Dec 2026",
+   "w": "https://828newsnow.com/news/228822-christmas-parades-and-tree-lighting-ceremonies-in-asheville-and-wnc-2026-schedule/"
+  },
+  {
+   "id": "hot-springs-holiday-parade-2026-12-12",
+   "date": "2026-12-12",
+   "time": "4pm",
+   "kind": "event",
+   "what": "Hot Springs Holiday Parade",
+   "where": "Downtown Hot Springs",
+   "detail": "Hot Springs' holiday parade through downtown. Free.",
+   "note": "Only one guide lists it: check with the Town of Hot Springs before driving out.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "WNC Times 2026 county-by-county guide to WNC Christmas parades, read 12 Dec 2026",
+   "w": "https://wnctimes.com/article/sleigh-bells-and-main-streets-your-complete-2026-county-by-county-guide-to-wnc-christmas-parades"
+  },
+  {
+   "id": "chimney-rock-santa-on-the-chimney-2026-12-12",
+   "date": "2026-12-12",
+   "time": "From 11am",
+   "kind": "event",
+   "what": "Santa on the Chimney: Santa rappels down Chimney Rock",
+   "where": "Chimney Rock State Park, Chimney Rock",
+   "detail": "Santa climbs down the rock face, with holiday activities for kids. Park admission applies.",
+   "note": "From a web search, not the park's own page: check times and tickets with the park before going.",
+   "tags": [
+    "Kids"
+   ],
+   "src": "Web search of holiday guides, 12 Dec 2026"
   }
  ]
 }
