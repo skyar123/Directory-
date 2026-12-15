@@ -42,7 +42,7 @@
   ],
   "file": "resources.json",
   "note": "One object per resource. `needs` are SNIFF question keys, `src` names where the fact came from. `alt` is an optional backup route, shown as \"If this doesn't work\".",
-  "count": 721,
+  "count": 722,
   "merged": {
    "kaleidoscope-play-learn-2": "kaleidoscope-play-learn",
    "asheville-city-schools-2": "asheville-city-schools",
@@ -7595,8 +7595,8 @@
    "spd": "Not stated in the source. Ask when you call.",
    "ph": "",
    "em": "",
-   "w": "google.com",
-   "d": "calendar.google.com (search \"free food WNC\")",
+   "w": "https://calendar.google.com/calendar/r?cid=ZnJlZWZvb2R3bmNAZ21haWwuY29t",
+   "d": "A Google Calendar of free food happening each day across WNC: distributions, pantries, free meals and markets. Open the link to add it to a Google Calendar, or view it day by day.",
    "a": "",
    "h": "",
    "os": "3.1 Find Food Fast",
@@ -7608,8 +7608,8 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: the guide's links section (Oct 2026 edition)",
-   "note": "Linked from the WNC Free Food & Supplies guide (tiny.cc/freeinwnc) as its calendar of free food distributions; the calendar itself could not be opened from here.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: the guide's links section (Oct 2026 edition); subscribe link shared by skylar belt, 15 dec 2026",
+   "note": "Kept by the WNC Free Food & Supplies guide (tiny.cc/freeinwnc). Times change: check the day's entry before going.",
    "new": false
   },
   {
@@ -15032,9 +15032,9 @@
    "pp": "",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source. Ask when you call.",
-   "ph": "",
+   "ph": "828-761-2008 (Pet Helpline)",
    "em": "",
-   "w": "ashevillehumane.org",
+   "w": "ashevillehumane.org/get-help/pet-helpline/",
    "d": "Pet food, behavior support, resource navigation, and emergency short-term boarding information; confirm current availability.",
    "a": "",
    "h": "",
@@ -15046,8 +15046,8 @@
    "needs": [
     "X:*"
    ],
-   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details",
-   "note": "",
+   "src": "Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; Directory-listed; confirm current details; Pet Helpline number and website from ashevillehumane.org via web search, 15 Dec 2026",
+   "note": "The Humane Society's own pages disagree on whether the Pet Helpline number is still answered or is voicemail only; its online forms (Get Help on the website) are the surest way in. It also points people to partner food pantries for pet food.",
    "new": true
   },
   {
@@ -19153,14 +19153,14 @@
   },
   {
    "id": "mutual-aid-signal-group-a",
-   "n": "Mutual aid group chat A (public Signal group)",
+   "n": "Mutual aid pet resource chat (public Signal group)",
    "pp": "",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source.",
    "ph": "",
    "em": "",
    "w": "https://signal.group/#CjQKIF2Is5nUWSY4ObZjnTscYPthzJCNIbe9a4s_5HURQr34EhDoUQdGrrNm5WA4kZ9zp4kQ",
-   "d": "A public Signal group chat for mutual aid that anyone can join: neighbors posting what they need and what they can share. Open the link on a phone with the Signal app installed to join. There are two such chats in this directory (A and B) and a separate free resource chat.",
+   "d": "A public Signal group chat for pet mutual aid: neighbors share and ask for pet food, supplies and pet help. Open the link on a phone with the Signal app installed to join. Good for someone who is struggling to feed a dog or cat.",
    "a": "",
    "h": "",
    "os": "Community group chats",
@@ -19169,7 +19169,7 @@
    "vb": "",
    "sec": "VIII",
    "needs": [],
-   "src": "Link shared by Skylar Belt, 23 Nov 2026; described by Skylar on 24 Nov 2026 as a public mutual aid group chat anyone can join; invite tip from Skylar Belt, 25 Nov 2026; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)",
+   "src": "Link shared by Skylar Belt, 23 Nov 2026; described by Skylar on 24 Nov 2026 as a public mutual aid group chat anyone can join; invite tip from Skylar Belt, 25 Nov 2026; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs); identified as the mutual aid pet resource chat, shared by skylar belt, 15 dec 2026",
    "note": "The group's name and moderators could not be checked from here: Signal group links only open in the app. Members can see each other's Signal names, so a family may want a profile name they are comfortable sharing. To invite someone: in Signal, tap the chat name, then scroll down to add members, or further down to copy the invite link.",
    "new": true
   },
@@ -20258,6 +20258,28 @@
     "IV:7a"
    ],
    "src": "armsaroundasd.org (home, contact, services, sign-up and events pages), read 11 Dec 2026; Skylar asked for its events",
+   "new": true
+  },
+  {
+   "id": "pet-food-pantries-list",
+   "n": "Pet food pantries list (WNC community list)",
+   "pp": "",
+   "sp": "⚪ Not listed - ask",
+   "spd": "Not stated in the source. Ask when you call.",
+   "ph": "",
+   "em": "",
+   "w": "https://drive.proton.me/urls/YFBGJW21MC#eKKuIRyMftZ5",
+   "a": "",
+   "h": "",
+   "d": "A volunteer-kept list of free pet food pantries in Western North Carolina: where to get free dog and cat food. A companion to the WNC Free Food & Supplies guide (tiny.cc/freeinwnc). Opens in a browser from the link.",
+   "os": "",
+   "t": "Free",
+   "lv": "",
+   "vb": "",
+   "note": "Pair it with the mutual aid pet resource chat on Signal and the Asheville Humane Society Pet Helpline.",
+   "sec": "VIII",
+   "needs": [],
+   "src": "Shared by Skylar Belt, 15 Dec 2026",
    "new": true
   }
  ]
