@@ -3271,6 +3271,76 @@
    ],
    "src": "Visit Haywood, Ice Fest Weekend 2027, read 12 Dec 2026",
    "w": "https://www.visithaywood.com/events/details/ice-fest-weekend-2027"
+  },
+  {
+   "id": "cse-resilience-center-last-day-2026-12-17",
+   "date": "2026-12-17",
+   "time": "1-7pm",
+   "kind": "event",
+   "what": "LGBTQ+ Resilience and Resource Center, last day (Campaign for Southern Equality)",
+   "where": "Campaign for Southern Equality, 20 Oak St, Asheville",
+   "detail": "Everything is free and for all ages. Chair massage and a pop-up salon and barbershop (1 to 7pm), Reiki (1 to 4pm), Dungeons & Dragons (2 to 7pm), oracle readings (12 to 2pm), help from Pisgah Legal, WNCCHS and OurVoice (1 to 4pm), garland making (1 to 7pm), a hot lunch (3 to 5pm), tea with Aflorar Herbal Collective and a flower stand from Little Farm (1 to 5pm).",
+   "note": "A Spanish interpreter is there. Dec 17 is the resource center's last day.",
+   "tags": [
+    "Free",
+    "Spanish available"
+   ],
+   "rid": "campaign-for-southern-equality",
+   "src": "Flyer shared by Skylar Belt, 17 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/cse-resilience-center-2026-12-17.jpg",
+     "w": 950,
+     "h": 1170,
+     "label": "En español"
+    }
+   ]
+  },
+  {
+   "id": "walnut-propane-exchange-2026-12-17",
+   "date": "2026-12-17",
+   "time": "10am",
+   "kind": "event",
+   "what": "Free propane exchange (Walnut Community Center)",
+   "where": "Walnut Community Center, 46 School Rd, Marshall",
+   "detail": "Bring empty 20 lb tanks to swap for full ones, free. Limit 2 tanks per family.",
+   "note": "Call 252-732-5692 to reserve a spot.",
+   "ph": "252-732-5692",
+   "tags": [
+    "Free",
+    "RSVP requested"
+   ],
+   "src": "Flyer shared by Skylar Belt, 17 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/walnut-propane-exchange-2026-12-17.jpg",
+     "w": 847,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "id": "manna-community-market-wolftown-2026-12-17",
+   "date": "2026-12-17",
+   "time": "11:30am-1:30pm",
+   "kind": "event",
+   "what": "MANNA Community Market: free groceries (Cherokee)",
+   "where": "Wolftown Gym, 27 Long Branch Rd, Cherokee 28719",
+   "detail": "Free grocery staples, produce and other perishables from MANNA FoodBank, open to all community members, until 1:30pm or the food runs out. Bring your own bags if you can.",
+   "note": "Questions: 828-359-6939.",
+   "ph": "828-359-6939",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "src": "Flyer shared by Skylar Belt, 17 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/manna-market-wolftown-2026-12-17.jpg",
+     "w": 954,
+     "h": 1200
+    }
+   ]
   }
  ]
 }
