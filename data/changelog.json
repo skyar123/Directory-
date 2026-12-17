@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Dec 17 2026",
+     "what": "Dec 17 flyers: CSE resource center's last day, Walnut propane exchange, MANNA market in Cherokee",
+     "detail": "Campaign for Southern Equality's LGBTQ+ Resilience and Resource Center's free last day (20 Oak St, 1 to 7pm), Walnut Community Center's free propane tank exchange in Marshall (10am, call to reserve), and a free MANNA Community Market at Wolftown Gym in Cherokee (11:30am to 1:30pm), with their flyers.",
+     "source": "scripts/apply-dec17-flyers-2026-12-17.mjs"
+    },
+    {
      "date": "Dec 15 2026",
      "what": "Pet food help: pantry list, pet resource chat, Pet Helpline number; free food calendar link",
      "detail": "A new listing for the WNC pet food pantries list. \"Mutual aid group chat A\" is now named for what it is, the mutual aid pet resource chat. The Free Food WNC calendar has its real link, and the Asheville Humane Society has its Pet Helpline number.",
