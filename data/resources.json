@@ -17273,16 +17273,16 @@
   },
   {
    "id": "holy-cow-food-truck-haywood",
-   "n": "Holy Cow Food Truck free hot meals (Waynesville and Cruso)",
+   "n": "Holy Cow Food Truck free hot meals (Haywood County)",
    "pp": "",
    "sp": "⚪ Not listed - ask",
    "spd": "Not stated in the source. Ask when you call.",
    "ph": "",
    "em": "",
    "w": "haywoodpathwayscenter.org",
-   "d": "Free hot meals from a food truck linked to Haywood Pathways Center: Tuesday to Saturday evenings on Hemlock St in Waynesville, and Tuesday evenings at Cruso United Methodist.",
-   "a": "179 Hemlock St, Waynesville; Cruso UMC, 11653 Cruso Rd, Canton",
-   "h": "Truck paused (June 2026); Pathways To-Go meals: Cruso UMC Thu 4:30-5pm, Fines Creek Community Center Wed 4:30-5pm, Pathways dining hall nightly 6:30pm",
+   "d": "Free hot meals from Haywood Pathways Center's food truck, at a different church each weekday. January 2027: Maggie Valley UMC (most Fridays and some Tuesdays, 4-6pm), Antioch Baptist on Iron Duff Rd (Mondays, 4-6pm), Plains Methodist (Tuesdays, 4-6pm), First Presbyterian and First United Methodist in Waynesville (Wednesdays, 4-6pm), and New Covenant (Thursdays, 11am-1pm). Closed weekends, Jan 15 and Jan 18. Each date is on the calendar. Pathways also serves free to-go meals and a nightly dinner at its dining hall, 179 Hemlock St, Waynesville.",
+   "a": "Different church each day (see the calendar); Haywood Pathways Center, 179 Hemlock St, Waynesville",
+   "h": "Mon to Fri, mostly 4-6pm (Thursdays 11am-1pm); closed weekends. Schedule posted monthly by @holycowHPC",
    "os": "Community food guide (Oct 2026)",
    "t": "Free, Evening / weekend",
    "lv": "",
@@ -17292,8 +17292,8 @@
     "VIII:*",
     "VIII:5a"
    ],
-   "src": "WNC Free Food & Supplies community guide (tiny.cc/freeinwnc, updated 2 Oct 2026), shared again by Skylar Belt 17 Nov 2026; review 23 Nov 2026: Haywood Pathways Center post (June 2026) and Smoky Mountain News",
-   "note": "Haywood Pathways said in June 2026 that the Holy Cow truck is getting a reset with no return date; its free to-go meals continue at Cruso UMC (Thu 4:30-5pm), Fines Creek Community Center (Wed 4:30-5pm) and nightly at 6:30pm at the Pathways dining hall, no questions asked.",
+   "src": "WNC Free Food & Supplies community guide (tiny.cc/freeinwnc, updated 2 Oct 2026), shared again by Skylar Belt 17 Nov 2026; review 23 Nov 2026: Haywood Pathways Center post (June 2026) and Smoky Mountain News; Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026 (scripts/apply-holy-cow-january-2026-12-31.mjs)",
+   "note": "The truck was paused from June 2026 and is back on a monthly schedule from January 2027 (posted by @holycowHPC). Pathways' own to-go meals and nightly 6:30pm dinner at the dining hall were listed in June 2026; confirm they still run. Plains Methodist and New Covenant addresses are not on the flyer.",
    "new": true
   },
   {

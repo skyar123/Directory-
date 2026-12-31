@@ -155,6 +155,12 @@
    "entries": [
     {
      "date": "Dec 31 2026",
+     "what": "Holy Cow Food Truck is back: January 2027 free meal stops in Haywood County",
+     "detail": "19 free hot meal stops in January at Maggie Valley UMC, Antioch Baptist, Plains Methodist, First Presbyterian and First United Methodist in Waynesville, and New Covenant, with the schedule picture. The listing no longer says the truck is paused.",
+     "source": "scripts/apply-holy-cow-january-2026-12-31.mjs"
+    },
+    {
+     "date": "Dec 31 2026",
      "what": "Eblen Charities: rent and utility help changes for 2027",
      "detail": "No rent or utility applications Jan 1 to 17, 2027; from Jan 18, in person only at 23 Hamilton St with all documents in hand; no more email requests; no more rental security deposits. The old 52 Westgate Pkwy address conflict is settled. Both dates are on the calendar.",
      "source": "scripts/apply-eblen-2027-changes-2026-12-31.mjs"
