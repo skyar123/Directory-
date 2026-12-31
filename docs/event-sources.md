@@ -32,6 +32,15 @@ This is the list to work through. Each source says when to check it.
 - **Explore Asheville family-friendly events** (exploreasheville.com/events/family-friendly). This environment couldn't read it in Dec 2026.
 - **Hendersonville's family events calendar** (hendersonville.com/events/family-friendly). It loads in the browser only, so it needs a different way to read it.
 
+- **Libraries outside Buncombe (found missing 31 Dec 2026):** the directory has no storytimes from these:
+  - Haywood County Public Library (Waynesville and Canton; county calendar at hhsa.haywoodcountync.gov/calendar.aspx);
+  - Henderson County Public Library (hendersoncountync.gov/library/page/calendar, sign-up at hendersonpl.libcal.com; branch storytimes at Edneyville, Etowah, Fletcher, Green River, Mills River);
+  - Madison County libraries (madisoncountylibrary.libcal.com: Marshall, Mars Hill, Hot Springs);
+  - Transylvania County Library (Brevard).
+- **Family support groups with no listing yet:** Family Support Network of WNC (parent to parent support), WNC Down Syndrome Alliance (wncdsa.org, Buddy Walk), Safe Kids Buncombe (car seat checks), Mountain Area Child and Family Center, Asheville Community Theatre youth classes.
+- **Wider family calendars:** WNC Parent's weekly "things to do with kids" column, asheville.com family calendar, and Kids Fest (Buncombe Partnership for Children with Parks & Rec, every April).
+- **Monthly food truck and pantry schedules** shared as pictures, such as Holy Cow Food Truck (@holycowHPC, Haywood County). Ask for each new month's picture.
+
 ## Yearly town events by county
 
 These are the 2026 dates; next year's will be close. Add them to the calendar ahead of time each year, once the town or the parade guides confirm the date.
