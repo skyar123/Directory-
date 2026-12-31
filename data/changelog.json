@@ -154,6 +154,12 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Dec 31 2026",
+     "what": "Eblen Charities: rent and utility help changes for 2027",
+     "detail": "No rent or utility applications Jan 1 to 17, 2027; from Jan 18, in person only at 23 Hamilton St with all documents in hand; no more email requests; no more rental security deposits. The old 52 Westgate Pkwy address conflict is settled. Both dates are on the calendar.",
+     "source": "scripts/apply-eblen-2027-changes-2026-12-31.mjs"
+    },
+    {
      "date": "Dec 17 2026",
      "what": "Dec 17 flyers: CSE resource center's last day, Walnut propane exchange, MANNA market in Cherokee",
      "detail": "Campaign for Southern Equality's LGBTQ+ Resilience and Resource Center's free last day (20 Oak St, 1 to 7pm), Walnut Community Center's free propane tank exchange in Marshall (10am, call to reserve), and a free MANNA Community Market at Wolftown Gym in Cherokee (11:30am to 1:30pm), with their flyers.",

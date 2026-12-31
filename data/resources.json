@@ -3378,11 +3378,11 @@
    "ph": "828-255-3066",
    "em": "",
    "w": "eblencharities.org",
-   "d": "Gas vouchers for medical trips (828-255-3066). At Christmas it runs the Saint Nicholas Project toy store and in November a Thanksgiving meal giveaway with Ingles. For a utility or rent appointment, send the documents first (the account holder attestation for utility bills, and income proof or a no-income self-attestation) in person or to info@eblencharities.org at least 3 business days ahead. Emergency rent, mortgage, utilities, prescriptions, gas vouchers for medical trips, eyeglasses. Administers LIEAP/CIP intake for Buncombe. Book appointment online at eblencharities.org and submit documents at least 3 business days ahead.",
-   "a": "23 Hamilton St",
+   "d": "Emergency rent, mortgage and utility help, prescriptions, eyeglasses, and gas vouchers for medical trips (828-255-3066). Administers LIEAP/CIP intake for Buncombe. RENT AND UTILITY HELP CHANGES IN 2027: no applications Jan 1 to Jan 17, 2027. From Jan 18, 2027, families apply in person at 23 Hamilton St, Asheville 28801, and must bring ALL the required documents (listed on eblencharities.org) to be seen by a caseworker. Requests by email are no longer accepted. Eblen no longer pays rental security deposits as of Jan 1, 2027. At Christmas it runs the Saint Nicholas Project toy store and in November a Thanksgiving meal giveaway with Ingles.",
+   "a": "23 Hamilton St, Asheville 28801",
    "h": "",
    "os": "PART 15: TRANSPORTATION",
-   "t": "Verified 8/2026. CONFLICT: an older internal guide lists 52 Westgate Pkwy. Confirm the address before sending a family.",
+   "t": "Verified 8/2026; 2027 changes from Eblen's own notice, Dec 2026.",
    "lv": "2026-08-01",
    "vb": "SB",
    "sec": "VIII",
@@ -3393,10 +3393,10 @@
     "VIII:14a",
     "VIII:1a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; backup route adapted from the OK Computer navigator build (shared 17 Nov 2026), phones from this directory; appointment documents, address conflict and holiday closures from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; merged 17 Nov 2026 from 2 rows (eblen-charities, eblen-charities-2); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs)",
-   "note": "Some mid-2026 county lists give 52 Westgate Pkwy; Eblen's own 2026 pages use 23 Hamilton St. Call 828-255-3066 before sending anyone. The winter guide says Eblen is closed Dec 23-25 and Dec 30 to Jan 1. Another listing of this program gave the address 52 Westgate Pkwy.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; also listed in the Buncombe County Family Resource Directory, Public Edition: Buncombe Partnership for Children family-resource directory (buncombepfc.org/for-families/family-resources), checked 7 Nov 2026; backup route adapted from the OK Computer navigator build (shared 17 Nov 2026), phones from this directory; appointment documents, address conflict and holiday closures from the Buncombe County Winter 2026-2027 Holiday Stabilization and Resource Guide, shared by Skylar Belt 17 Nov 2026; merged 17 Nov 2026 from 2 rows (eblen-charities, eblen-charities-2); cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)",
+   "note": "Eblen's notice (Dec 2026) gives 23 Hamilton St as its office, so the older 52 Westgate Pkwy address is out of date. Gather every document on Eblen's list with the family before Jan 18; without them the family will not be seen. The notice is about rent and utility applications: call 828-255-3066 to ask whether LIEAP/CIP intake and gas vouchers follow the same pause. The winter guide says Eblen is closed Dec 30 to Jan 1.",
    "new": false,
-   "alt": "ABCCM Crisis Ministry (828-259-5300) or Buncombe DSS emergency assistance (828-250-6330)."
+   "alt": "Jan 1 to 17, 2027, and for security deposits: ABCCM Crisis Ministry (828-259-5300) or Buncombe DSS emergency assistance (828-250-6330). For heat or power bills, Buncombe DSS CIP (828-250-6330)."
   },
   {
    "id": "modivcare-medicaid-non-emergency-medical-tra",
@@ -8372,7 +8372,7 @@
    "a": "23 Hamilton St",
    "h": "",
    "os": "4.2 Baby Gear, Clothing, School Supplies",
-   "t": "Free | Verified 8/2026. CONFLICT: an older internal guide lists 52 Westgate Pkwy. Confirm the address before sending a family.",
+   "t": "Free | Verified 8/2026. Address 23 Hamilton St confirmed by Eblen's Dec 2026 notice.",
    "lv": "2026-08-01",
    "vb": "SB",
    "sec": "VIII",
@@ -8380,8 +8380,8 @@
     "VIII:*",
     "VIII:12a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: WLOS (2026 Winter Coat Giveaway) and Eblen's assistance appointment form; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); filing review from Skylar Belt's screenshots, 30 Nov 2026 (scripts/apply-filing-fix-2026-11-30.mjs): filing corrected; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)",
-   "note": "Eblen's 13th Winter Coat Giveaway (2026) is first come, first served with no registration. For appointment-based help Eblen asks for all documents 3 business days before the appointment and household income for everyone.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; review 23 Nov 2026: WLOS (2026 Winter Coat Giveaway) and Eblen's assistance appointment form; cleaned 30 Nov 2026: programs combined in one listing separated, fields holding the wrong thing fixed (scripts/apply-listing-cleanup-2026-11-30.mjs); filing review from Skylar Belt's screenshots, 30 Nov 2026 (scripts/apply-filing-fix-2026-11-30.mjs): filing corrected; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs); Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)",
+   "note": "Eblen's 13th Winter Coat Giveaway (2026) is first come, first served with no registration. Rent and utility help moves to in person only from Jan 18, 2027, with all documents in hand (see the Eblen Charities listing).",
    "new": false
   },
   {
@@ -9035,7 +9035,7 @@
    "a": "23 Hamilton St",
    "h": "",
    "os": "5.4 Hurricane Helene Recovery",
-   "t": "Verified 8/2026. CONFLICT: an older internal guide lists 52 Westgate Pkwy. Confirm the address before sending a family.",
+   "t": "Verified 8/2026. Address 23 Hamilton St confirmed by Eblen's Dec 2026 notice.",
    "lv": "2026-08-01",
    "vb": "SB",
    "sec": "VIII",
@@ -9044,8 +9044,8 @@
     "VIII:1a",
     "VIII:6a"
    ],
-   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; VIII:6a tag added 17 Nov 2026 from the row's own name or description (tag audit); review 23 Nov 2026: WFAE (2024) and Renew NC program pages (2025-26); filing review from Skylar Belt's screenshots, 30 Nov 2026 (scripts/apply-filing-fix-2026-11-30.mjs): filing corrected; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs)",
-   "note": "No 2026 announcement of an Eblen Helene rebuilding program was found; state Renew NC programs (1-888-791-0207) cover Helene repairs, and Eblen's general rent help continues by phone, 828-255-3066.",
+   "src": "WNC_Family_Resources_SNIFF_v19_Aug2026.xlsx, ALL RESOURCES tab; VIII:6a tag added 17 Nov 2026 from the row's own name or description (tag audit); review 23 Nov 2026: WFAE (2024) and Renew NC program pages (2025-26); filing review from Skylar Belt's screenshots, 30 Nov 2026 (scripts/apply-filing-fix-2026-11-30.mjs): filing corrected; whole-directory filing review, 30 Nov 2026 (scripts/apply-filing-review-all-2026-11-30.mjs); Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)",
+   "note": "No 2026 announcement of an Eblen Helene rebuilding program was found; state Renew NC programs (1-888-791-0207) cover Helene repairs, and Eblen's general rent help pauses Jan 1 to 17, 2027, then is in person only at 23 Hamilton St (see the Eblen Charities listing).",
    "new": false
   },
   {

@@ -3341,6 +3341,30 @@
      "h": 1200
     }
    ]
+  },
+  {
+   "id": "eblen-rent-utility-pause-2027-01-01",
+   "date": "2027-01-01",
+   "end": "2027-01-17",
+   "kind": "deadline",
+   "what": "Eblen Charities: no rent or utility applications Jan 1 to 17",
+   "detail": "Eblen takes no rental or utility assistance applications from Jan 1 through Jan 17, 2027, and stops paying rental security deposits on Jan 1. Use ABCCM Crisis Ministry (828-259-5300) or Buncombe DSS emergency assistance (828-250-6330) in the meantime.",
+   "ph": "828-255-3066",
+   "w": "eblencharities.org",
+   "rid": "eblen-charities",
+   "src": "Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)"
+  },
+  {
+   "id": "eblen-in-person-applications-2027-01-18",
+   "date": "2027-01-18",
+   "kind": "deadline",
+   "what": "Eblen Charities rent and utility help: in person only from today",
+   "where": "Eblen Charities, 23 Hamilton St, Asheville 28801",
+   "detail": "Apply in person at Eblen's office. Bring ALL the required documents (listed on eblencharities.org) or a caseworker cannot see you. Email requests are no longer accepted.",
+   "ph": "828-255-3066",
+   "w": "eblencharities.org",
+   "rid": "eblen-charities",
+   "src": "Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)"
   }
  ]
 }
