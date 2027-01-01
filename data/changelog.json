@@ -154,6 +154,24 @@
    "label": "ADDED THIS ROUND",
    "entries": [
     {
+     "date": "Jan 1 2027",
+     "what": "37 listings and 13 events from the deep research on missing sources",
+     "detail": "Library storytimes and kids' programs in Madison, Haywood, Yancey, Henderson, Transylvania, McDowell, Rutherford and Jackson; family support groups (Region A, HOPE, Parent to Parent, WNC Down Syndrome Alliance, Postpartum AVL, nurse home visiting in the Foothills and Cherokee, car seat checks, kinship legal clinics); concrete help outside Buncombe (baby supplies, utility help, food, free tax help, sliding scale dental); 2027 festival dates; and the free haircuts and career workshops from the Jan 1 digest. Only rows the research confirmed; anything unconfirmed says call first.",
+     "source": "scripts/apply-deep-research-2027-01-01.mjs"
+    },
+    {
+     "date": "Dec 31 2026",
+     "what": "Holy Cow Food Truck is back: January 2027 free meal stops in Haywood County",
+     "detail": "19 free hot meal stops in January at Maggie Valley UMC, Antioch Baptist, Plains Methodist, First Presbyterian and First United Methodist in Waynesville, and New Covenant, with the schedule picture. The listing no longer says the truck is paused.",
+     "source": "scripts/apply-holy-cow-january-2026-12-31.mjs"
+    },
+    {
+     "date": "Dec 31 2026",
+     "what": "Eblen Charities: rent and utility help changes for 2027",
+     "detail": "No rent or utility applications Jan 1 to 17, 2027; from Jan 18, in person only at 23 Hamilton St with all documents in hand; no more email requests; no more rental security deposits. The old 52 Westgate Pkwy address conflict is settled. Both dates are on the calendar.",
+     "source": "scripts/apply-eblen-2027-changes-2026-12-31.mjs"
+    },
+    {
      "date": "Dec 17 2026",
      "what": "Dec 17 flyers: CSE resource center's last day, Walnut propane exchange, MANNA market in Cherokee",
      "detail": "Campaign for Southern Equality's LGBTQ+ Resilience and Resource Center's free last day (20 Oak St, 1 to 7pm), Walnut Community Center's free propane tank exchange in Marshall (10am, call to reserve), and a free MANNA Community Market at Wolftown Gym in Cherokee (11:30am to 1:30pm), with their flyers.",

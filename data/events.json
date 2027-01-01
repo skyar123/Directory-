@@ -3341,6 +3341,651 @@
      "h": 1200
     }
    ]
+  },
+  {
+   "id": "eblen-rent-utility-pause-2027-01-01",
+   "date": "2027-01-01",
+   "end": "2027-01-17",
+   "kind": "deadline",
+   "what": "Eblen Charities: no rent or utility applications Jan 1 to 17",
+   "detail": "Eblen takes no rental or utility assistance applications from Jan 1 through Jan 17, 2027, and stops paying rental security deposits on Jan 1. Use ABCCM Crisis Ministry (828-259-5300) or Buncombe DSS emergency assistance (828-250-6330) in the meantime.",
+   "ph": "828-255-3066",
+   "w": "eblencharities.org",
+   "rid": "eblen-charities",
+   "src": "Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)"
+  },
+  {
+   "id": "eblen-in-person-applications-2027-01-18",
+   "date": "2027-01-18",
+   "kind": "deadline",
+   "what": "Eblen Charities rent and utility help: in person only from today",
+   "where": "Eblen Charities, 23 Hamilton St, Asheville 28801",
+   "detail": "Apply in person at Eblen's office. Bring ALL the required documents (listed on eblencharities.org) or a caseworker cannot see you. Email requests are no longer accepted.",
+   "ph": "828-255-3066",
+   "w": "eblencharities.org",
+   "rid": "eblen-charities",
+   "src": "Eblen Charities' notice of procedure changes effective Jan 1, 2027, shared by Skylar Belt 31 Dec 2026 (scripts/apply-eblen-2027-changes-2026-12-31.mjs)"
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-01",
+   "date": "2027-01-01",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-04",
+   "date": "2027-01-04",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Antioch Baptist Church",
+   "where": "Antioch Baptist Church, 542 Iron Duff Rd, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-05",
+   "date": "2027-01-05",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Plains Methodist",
+   "where": "Plains Methodist (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-06",
+   "date": "2027-01-06",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at First Presbyterian Waynesville",
+   "where": "First Presbyterian Church, 305 N Main St, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-07",
+   "date": "2027-01-07",
+   "time": "11am-1pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at New Covenant",
+   "where": "New Covenant (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-08",
+   "date": "2027-01-08",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-11",
+   "date": "2027-01-11",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Antioch Baptist Church",
+   "where": "Antioch Baptist Church, 542 Iron Duff Rd, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-12",
+   "date": "2027-01-12",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-13",
+   "date": "2027-01-13",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at First United Methodist Waynesville",
+   "where": "First United Methodist Church, 566 S Haywood St, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-14",
+   "date": "2027-01-14",
+   "time": "11am-1pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at New Covenant",
+   "where": "New Covenant (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-19",
+   "date": "2027-01-19",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Plains Methodist",
+   "where": "Plains Methodist (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-20",
+   "date": "2027-01-20",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at First Presbyterian Waynesville",
+   "where": "First Presbyterian Church, 305 N Main St, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-21",
+   "date": "2027-01-21",
+   "time": "11am-1pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at New Covenant",
+   "where": "New Covenant (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-22",
+   "date": "2027-01-22",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-25",
+   "date": "2027-01-25",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Antioch Baptist Church",
+   "where": "Antioch Baptist Church, 542 Iron Duff Rd, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-26",
+   "date": "2027-01-26",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-27",
+   "date": "2027-01-27",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at First United Methodist Waynesville",
+   "where": "First United Methodist Church, 566 S Haywood St, Waynesville",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-28",
+   "date": "2027-01-28",
+   "time": "11am-1pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at New Covenant",
+   "where": "New Covenant (Haywood County; ask Haywood Pathways for the address)",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "holy-cow-food-truck-2027-01-29",
+   "date": "2027-01-29",
+   "time": "4-6pm",
+   "kind": "event",
+   "what": "Holy Cow Food Truck free meal at Maggie Valley United Methodist Church",
+   "where": "Maggie Valley United Methodist Church, 4192 Soco Rd, Maggie Valley",
+   "detail": "Free hot meal from Haywood Pathways Center's Holy Cow food truck. No questions asked; a donation is welcome but not needed.",
+   "tags": [
+    "Free",
+    "Food"
+   ],
+   "rid": "holy-cow-food-truck-haywood",
+   "src": "Holy Cow Food Truck's January 2027 schedule, shared by Skylar Belt 31 Dec 2026",
+   "img": [
+    {
+     "f": "flyers/holy-cow-food-truck-2027-01.jpg",
+     "w": 1018,
+     "h": 608,
+     "label": "January 2027"
+    }
+   ]
+  },
+  {
+   "id": "pack-library-free-haircuts-2027-01-04",
+   "date": "2027-01-04",
+   "time": "12-3pm",
+   "kind": "event",
+   "what": "Free haircuts at Pack Memorial Library",
+   "where": "Pack Memorial Library, 67 Haywood St, Asheville",
+   "detail": "Free haircuts for all ages.",
+   "tags": [
+    "Free"
+   ],
+   "rid": "pack-library-free-haircuts",
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: Facebook post in Skylar Belt's digest, 1 Jan 2027"
+  },
+  {
+   "id": "abtech-amerihealth-career-workshop-2027-01-05",
+   "date": "2027-01-05",
+   "time": "9am-12pm",
+   "kind": "event",
+   "what": "Free career workshop (A-B Tech and AmeriHealth)",
+   "where": "216 Asheland Ave, Asheville, or on Zoom",
+   "detail": "A free career workshop from A-B Tech and AmeriHealth Caritas, in person or online.",
+   "tags": [
+    "Free",
+    "Online"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: Facebook post in Skylar Belt's digest, 1 Jan 2027"
+  },
+  {
+   "id": "ncworks-career-workshop-2027-01-07",
+   "date": "2027-01-07",
+   "time": "10am-12pm",
+   "kind": "event",
+   "what": "Free NCWorks career workshop, recruiters after",
+   "where": "216 Asheland Ave, Asheville",
+   "detail": "A free NCWorks career workshop, with employer recruiters there from noon to 1pm.",
+   "tags": [
+    "Free"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: Facebook post in Skylar Belt's digest, 1 Jan 2027"
+  },
+  {
+   "id": "chimney-rock-first-day-hike-2027-01-01",
+   "date": "2027-01-01",
+   "time": "8-10am",
+   "kind": "event",
+   "what": "First Day Hike at Chimney Rock State Park",
+   "where": "Temporary bridge, 355 Main St, Chimney Rock",
+   "detail": "Walk, hike or bike the 3.2 mile park road with no cars. Free, no registration. Dress for cold.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: greattrailsnc.com Chimney Rock First Day Hike"
+  },
+  {
+   "id": "transylvania-library-winter-challenge-2027",
+   "date": "2027-01-01",
+   "end": "2027-01-30",
+   "time": "Library hours",
+   "kind": "event",
+   "what": "Winter reading challenge and take-and-make kits (Transylvania County Library)",
+   "where": "212 S Gaston St, Brevard",
+   "detail": "Winter reading challenge sheets with prizes, and free take-home craft kits for kids, one per child per visit while supplies last.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "rid": "transylvania-county-library-storytime",
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: Transylvania County Library winter take and makes listing"
+  },
+  {
+   "id": "hendersonville-petite-rex-parade-2027-02-06",
+   "date": "2027-02-06",
+   "time": "2pm",
+   "kind": "event",
+   "what": "Mardi Gras Petite Rex Parade (Hendersonville)",
+   "where": "Main Street, Hendersonville (starts at the Welcome Center)",
+   "detail": "A sidewalk parade of miniature Mardi Gras floats, free to watch.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: hendersonvillenc.gov/events/hendersonville-mardi-gras-petite-rex-parade"
+  },
+  {
+   "id": "greening-up-the-mountains-2027-04-24",
+   "date": "2027-04-24",
+   "time": "10am-4pm",
+   "kind": "event",
+   "what": "Greening Up the Mountains Festival (Sylva)",
+   "where": "Main Street and Bridge Park, downtown Sylva",
+   "detail": "Spring street festival with heritage arts, music stages, vendors and children's activities. Free entry.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: Town of Sylva resolution on the 2027 festival"
+  },
+  {
+   "id": "white-squirrel-weekend-2027-05-28",
+   "date": "2027-05-28",
+   "end": "2027-05-30",
+   "time": "Fri 5-10pm, Sat 10am-10pm, Sun 10am-9pm",
+   "kind": "event",
+   "what": "White Squirrel Weekend (Brevard)",
+   "where": "Downtown Brevard",
+   "detail": "Free street festival with live music, vendors and family activities. Times tentative.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: brevardnc.org/event/white-squirrel-weekend-2"
+  },
+  {
+   "id": "garden-jubilee-2027-05-29",
+   "date": "2027-05-29",
+   "end": "2027-05-30",
+   "time": "Daytime",
+   "kind": "event",
+   "what": "Garden Jubilee (Hendersonville)",
+   "where": "Main Street, downtown Hendersonville",
+   "detail": "Garden festival and street fair with plant vendors and speakers. Free entry.",
+   "tags": [
+    "Free"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: hendersonvillenc.gov/events/garden-jubilee"
+  },
+  {
+   "id": "marion-livermush-festival-2027-06-05",
+   "date": "2027-06-05",
+   "time": "5-9pm",
+   "kind": "event",
+   "what": "Livermush Festival (Marion)",
+   "where": "Main Street, Marion",
+   "detail": "Street festival with a live band, free children's activities, craft vendors and food trucks.",
+   "tags": [
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: marionlivermushfestival.com/activities.php",
+   "note": "Admission not stated: confirm before sending a family."
+  },
+  {
+   "id": "nc-mountain-state-fair-2027",
+   "date": "2027-09-10",
+   "end": "2027-09-19",
+   "time": "Hours to be announced",
+   "kind": "event",
+   "what": "NC Mountain State Fair",
+   "where": "WNC Agricultural Center, 1301 Fanning Bridge Rd, Fletcher",
+   "detail": "Rides, livestock, exhibits and entertainment, with discount days. Paid admission; watch for a canned-food free day like 2026's.",
+   "tags": [
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: ncagr.gov press release, 21 Sep 2026"
+  },
+  {
+   "id": "apple-harvest-festival-waynesville-2027-10-16",
+   "date": "2027-10-16",
+   "time": "10am-5pm",
+   "kind": "event",
+   "what": "Apple Harvest Festival (Waynesville)",
+   "where": "Main Street, downtown Waynesville",
+   "detail": "Street festival with apples, crafts, food and entertainment, over 180 vendors. Free entry.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: visithaywood.com/events/apple-festival"
+  },
+  {
+   "id": "brevard-halloweenfest-2027-10-30",
+   "date": "2027-10-30",
+   "time": "10am-5pm",
+   "kind": "event",
+   "what": "Halloweenfest (Brevard)",
+   "where": "Main Street, downtown Brevard",
+   "detail": "Costume parade and contest, trick or treating, bounce houses and family activities. Free.",
+   "tags": [
+    "Free",
+    "Kids"
+   ],
+   "src": "Deep research report, WNC Family Directory: Missing Resources and Events 2027, read 31 Dec 2026, shared by Skylar Belt 1 Jan 2027 (scripts/apply-deep-research-2027-01-01.mjs); source: brevardnc.org/event/halloweenfest"
   }
  ]
 }
