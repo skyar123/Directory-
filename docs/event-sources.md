@@ -41,6 +41,8 @@ This is the list to work through. Each source says when to check it.
 - **Wider family calendars:** WNC Parent's weekly "things to do with kids" column, asheville.com family calendar, and Kids Fest (Buncombe Partnership for Children with Parks & Rec, every April).
 - **Monthly food truck and pantry schedules** shared as pictures, such as Holy Cow Food Truck (@holycowHPC, Haywood County). Ask for each new month's picture.
 
+- **Imported 1 Jan 2027** from the deep research report: library storytimes in Madison, Haywood, Yancey, Henderson, Transylvania, McDowell, Rutherford and Jackson, and 2027 festival dates. Its monthly check list (county library calendars, Foothills Food Hub, Rutherford Food Council newsletter, AARP and IRS tax locators, AVL GO, wncwhat.com calendar guide) is the list to check each month. Folkmoot in Waynesville has ended as a festival: do not list it.
+
 ## Yearly town events by county
 
 These are the 2026 dates; next year's will be close. Add them to the calendar ahead of time each year, once the town or the parade guides confirm the date.
